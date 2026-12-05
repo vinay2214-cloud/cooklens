@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    c2b1b44f-eb5b-4c40-837a-bac9b170ede1: a8661c09-4071-6a66-13d4-d2c41ca5ae70/15b8ccd23282054d79543a46c5e56575/Data/resize.png
+  Assets:
+    - !<FileTexture/c2b1b44f-eb5b-4c40-837a-bac9b170ede1>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1036
+        Width: 64
+        Height: 64
+  SourceHash: 15b8ccd23282054d79543a46c5e56575
+  FileHash: dbcb30a718844e894d0e1290dbaf7c82
+  NativePackageItems:
+    []

@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a0309544-7bb3-e5eb-958f-bc3ae588c5da/989013c3e0c9d806d15471d5c418c060/Data/68f119c42bc13b129aca96485dbe7a50/Sphere_c.js
+  ModuleFilePathRelCache: a0309544-7bb3-e5eb-958f-bc3ae588c5da/989013c3e0c9d806d15471d5c418c060/Data/f35909226666c4fee2be67cd50375795/Sphere.js
+  SourceMapFilePathRelCache: a0309544-7bb3-e5eb-958f-bc3ae588c5da/989013c3e0c9d806d15471d5c418c060/Data/f325d10baf94972b03b32fce4f1d0074/Sphere.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+  SourceHash: 989013c3e0c9d806d15471d5c418c060
+  ScriptType: Component

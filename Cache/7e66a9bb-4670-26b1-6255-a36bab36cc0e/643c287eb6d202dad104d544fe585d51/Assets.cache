@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    01602689-62d8-4fcb-962f-1d655141f675: 7e66a9bb-4670-26b1-6255-a36bab36cc0e/643c287eb6d202dad104d544fe585d51/Data/arrowhead-left.png
+  Assets:
+    - !<FileTexture/01602689-62d8-4fcb-962f-1d655141f675>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 634
+        Width: 64
+        Height: 64
+  SourceHash: 643c287eb6d202dad104d544fe585d51
+  FileHash: 70daabc463eb79da7d8771f77bd22237
+  NativePackageItems:
+    []

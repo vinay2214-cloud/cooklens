@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    0fe2a8b8-f76f-4d5f-8d31-be040032bee0: c1eff6c9-13ac-fbea-8770-7f46c827a6ba/763006053c7b9be13ee6dab11dae0445/Data/TriggerEndAudioTrack.wav
+  Assets:
+    - !<FileAudioTrack/0fe2a8b8-f76f-4d5f-8d31-be040032bee0>
+      PackagePath: ""
+  SourceHash: 763006053c7b9be13ee6dab11dae0445
+  FileHash: 77b8447fda067bf277c08f4f3f210572
+  NativePackageItems:
+    []

@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    37d12991-eafe-473f-8c88-cf3b25c4e271: 5a7fa39c-05af-e8ee-d76b-faf7ec433053/08b2814f1dc84711099c6802f8b3b14a/Data/cup.png
+  Assets:
+    - !<FileTexture/37d12991-eafe-473f-8c88-cf3b25c4e271>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 864
+        Width: 64
+        Height: 64
+  SourceHash: 08b2814f1dc84711099c6802f8b3b14a
+  FileHash: 0f296ede8d6f9c7944b489b3507eb117
+  NativePackageItems:
+    []

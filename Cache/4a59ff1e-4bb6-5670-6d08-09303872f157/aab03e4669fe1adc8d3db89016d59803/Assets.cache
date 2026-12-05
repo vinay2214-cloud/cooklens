@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    d56e41cc-e189-4ada-9ef1-0ac7f361e4bd: 4a59ff1e-4bb6-5670-6d08-09303872f157/aab03e4669fe1adc8d3db89016d59803/Data/spy.png
+  Assets:
+    - !<FileTexture/d56e41cc-e189-4ada-9ef1-0ac7f361e4bd>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 868
+        Width: 64
+        Height: 64
+  SourceHash: aab03e4669fe1adc8d3db89016d59803
+  FileHash: 341022ffce72c87b0b9b40d64ad7af22
+  NativePackageItems:
+    []

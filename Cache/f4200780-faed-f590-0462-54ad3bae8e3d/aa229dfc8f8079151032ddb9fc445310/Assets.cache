@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    72a17275-5892-4a1c-b1ef-467c2e9b80ba: f4200780-faed-f590-0462-54ad3bae8e3d/aa229dfc8f8079151032ddb9fc445310/Data/picture-in-picture.png
+  Assets:
+    - !<FileTexture/72a17275-5892-4a1c-b1ef-467c2e9b80ba>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 546
+        Width: 64
+        Height: 64
+  SourceHash: aa229dfc8f8079151032ddb9fc445310
+  FileHash: d744723715b1e0895f754ce4ab46a50e
+  NativePackageItems:
+    []

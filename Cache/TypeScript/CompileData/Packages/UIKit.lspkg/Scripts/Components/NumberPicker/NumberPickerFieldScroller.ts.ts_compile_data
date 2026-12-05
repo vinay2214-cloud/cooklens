@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 5f99f564-a8fb-edee-30ff-0752f9610ef0/4db84efe82e9d7d35fbb3ee123f5da72/Data/936e2d4b20e3c5ffa82278ccf2be010c/NumberPickerFieldScroller_c.js
+  ModuleFilePathRelCache: 5f99f564-a8fb-edee-30ff-0752f9610ef0/4db84efe82e9d7d35fbb3ee123f5da72/Data/56d848d412ad1af63b7d22dc19300a56/NumberPickerFieldScroller.js
+  SourceMapFilePathRelCache: 5f99f564-a8fb-edee-30ff-0752f9610ef0/4db84efe82e9d7d35fbb3ee123f5da72/Data/665c54335ee576d0b01bda5362b49e1a/NumberPickerFieldScroller.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> a84421c9-a09c-40b7-af82-1365a75cdad7
+    - !<reference> 78d4d77f-2f3f-49cf-b14e-21544c4ef441
+    - !<reference> b29a42d3-5a9d-4163-89ac-b1c48f4f1ea2
+  SourceHash: 4db84efe82e9d7d35fbb3ee123f5da72
+  ScriptType: Module

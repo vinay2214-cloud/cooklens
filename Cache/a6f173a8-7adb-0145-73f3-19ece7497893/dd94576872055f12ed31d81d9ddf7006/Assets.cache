@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    c0a17d30-d398-4713-a487-d8047917b5db: a6f173a8-7adb-0145-73f3-19ece7497893/dd94576872055f12ed31d81d9ddf7006/Data/grid-view.png
+  Assets:
+    - !<FileTexture/c0a17d30-d398-4713-a487-d8047917b5db>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 486
+        Width: 64
+        Height: 64
+  SourceHash: dd94576872055f12ed31d81d9ddf7006
+  FileHash: 753848d8e9010719d3caacd332d6e4c3
+  NativePackageItems:
+    []

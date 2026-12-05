@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    1c85cab9-4d4c-4249-b6a2-1e1449048dad: f4bc55a6-7afa-4ebf-2960-dfd83d0f8bdb/ab400beb5386c11187a9b567f219c3f4/Data/animal.png
+  Assets:
+    - !<FileTexture/1c85cab9-4d4c-4249-b6a2-1e1449048dad>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1026
+        Width: 64
+        Height: 64
+  SourceHash: ab400beb5386c11187a9b567f219c3f4
+  FileHash: 24b4a3ddeffa5fae8c123afbe6fb7049
+  NativePackageItems:
+    []

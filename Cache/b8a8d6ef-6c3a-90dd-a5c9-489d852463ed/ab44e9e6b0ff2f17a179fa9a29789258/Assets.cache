@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    569676ea-be14-4f08-89a0-300da9ce9f9b: b8a8d6ef-6c3a-90dd-a5c9-489d852463ed/ab44e9e6b0ff2f17a179fa9a29789258/Data/people.png
+  Assets:
+    - !<FileTexture/569676ea-be14-4f08-89a0-300da9ce9f9b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 881
+        Width: 64
+        Height: 64
+  SourceHash: ab44e9e6b0ff2f17a179fa9a29789258
+  FileHash: a97d26be04ec96fb55317c5449ff6d12
+  NativePackageItems:
+    []

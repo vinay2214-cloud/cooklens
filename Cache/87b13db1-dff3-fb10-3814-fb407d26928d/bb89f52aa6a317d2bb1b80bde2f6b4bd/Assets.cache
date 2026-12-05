@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    aa1b24f4-0e17-4153-9bf1-34aa72cee509: 87b13db1-dff3-fb10-3814-fb407d26928d/bb89f52aa6a317d2bb1b80bde2f6b4bd/Data/SpinnerVertex.customCode
+  Assets:
+    - !<CustomCodeNodeAsset/aa1b24f4-0e17-4153-9bf1-34aa72cee509>
+      PackagePath: ""
+  SourceHash: bb89f52aa6a317d2bb1b80bde2f6b4bd
+  FileHash: 930439af9f0398899727beb47dc1cb57
+  NativePackageItems:
+    []

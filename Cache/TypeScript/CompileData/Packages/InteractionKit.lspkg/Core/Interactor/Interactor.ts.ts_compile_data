@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 1fa8426e-b8dc-1177-5961-84436e90ca55/b20ce3d869c724be6fb53c83fcfed6d4/Data/936e2d4b20e3c5ffa82278ccf2be010c/Interactor_c.js
+  ModuleFilePathRelCache: 1fa8426e-b8dc-1177-5961-84436e90ca55/b20ce3d869c724be6fb53c83fcfed6d4/Data/a129ea9054eb01544072e77b9aa6374d/Interactor.js
+  SourceMapFilePathRelCache: 1fa8426e-b8dc-1177-5961-84436e90ca55/b20ce3d869c724be6fb53c83fcfed6d4/Data/52ae707fecda3732bab056a3cd2d5553/Interactor.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 1af4a132-2a7c-4ce8-9cf0-6d4c3a862bd2
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: b20ce3d869c724be6fb53c83fcfed6d4
+  ScriptType: Module

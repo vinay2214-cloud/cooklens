@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b013df72-1999-4d75-a940-38919f191183: 615e44ab-88fd-9f90-89d0-a061a823805a/2efdc0f2e82b81a78566b283756174cb/Data/sparkles-alt.png
+  Assets:
+    - !<FileTexture/b013df72-1999-4d75-a940-38919f191183>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 760
+        Width: 64
+        Height: 64
+  SourceHash: 2efdc0f2e82b81a78566b283756174cb
+  FileHash: 966a5cc5281c480ff7747718c2ee2a85
+  NativePackageItems:
+    []

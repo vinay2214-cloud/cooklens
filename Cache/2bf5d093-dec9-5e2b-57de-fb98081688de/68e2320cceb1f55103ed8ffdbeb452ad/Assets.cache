@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    98ee826d-a769-4e86-b18f-255f3336122d: 2bf5d093-dec9-5e2b-57de-fb98081688de/68e2320cceb1f55103ed8ffdbeb452ad/Data/arrowhead-up.png
+  Assets:
+    - !<FileTexture/98ee826d-a769-4e86-b18f-255f3336122d>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 557
+        Width: 64
+        Height: 64
+  SourceHash: 68e2320cceb1f55103ed8ffdbeb452ad
+  FileHash: 3f66aea6cd51e9f69d7d3cf61a93adaf
+  NativePackageItems:
+    []

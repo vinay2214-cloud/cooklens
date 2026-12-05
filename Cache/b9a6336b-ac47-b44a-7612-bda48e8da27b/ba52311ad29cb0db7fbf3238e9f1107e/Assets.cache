@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    3c1f0a72-9b44-4e8a-a1d2-5f60c9b7e410: b9a6336b-ac47-b44a-7612-bda48e8da27b/ba52311ad29cb0db7fbf3238e9f1107e/Data/LoadingBarVertex.customCode
+  Assets:
+    - !<CustomCodeNodeAsset/3c1f0a72-9b44-4e8a-a1d2-5f60c9b7e410>
+      PackagePath: ""
+  SourceHash: ba52311ad29cb0db7fbf3238e9f1107e
+  FileHash: 21f3aec46e4b8ad327f3e23d61e53349
+  NativePackageItems:
+    []

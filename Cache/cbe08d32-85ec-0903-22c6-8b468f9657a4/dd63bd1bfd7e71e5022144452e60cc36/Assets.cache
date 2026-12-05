@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    2947dcb3-3b28-4fbf-b7de-d8a7aba75092: cbe08d32-85ec-0903-22c6-8b468f9657a4/dd63bd1bfd7e71e5022144452e60cc36/Data/map-pin.png
+  Assets:
+    - !<FileTexture/2947dcb3-3b28-4fbf-b7de-d8a7aba75092>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 930
+        Width: 64
+        Height: 64
+  SourceHash: dd63bd1bfd7e71e5022144452e60cc36
+  FileHash: 43f3ec6b252735d08b780cf1c1e32420
+  NativePackageItems:
+    []

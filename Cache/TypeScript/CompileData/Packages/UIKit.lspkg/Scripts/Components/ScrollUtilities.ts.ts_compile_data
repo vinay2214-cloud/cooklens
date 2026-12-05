@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 2e6e93e3-dcfb-90a6-ea12-bffd4e497dbd/22bf234fa6da2044a918e87d5d173870/Data/936e2d4b20e3c5ffa82278ccf2be010c/ScrollUtilities_c.js
+  ModuleFilePathRelCache: 2e6e93e3-dcfb-90a6-ea12-bffd4e497dbd/22bf234fa6da2044a918e87d5d173870/Data/b5ef2b943a4edd8cd2ee1cd34fb674ee/ScrollUtilities.js
+  SourceMapFilePathRelCache: 2e6e93e3-dcfb-90a6-ea12-bffd4e497dbd/22bf234fa6da2044a918e87d5d173870/Data/334bd30b7b1a7187bee6d7dc17d08b58/ScrollUtilities.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> a84421c9-a09c-40b7-af82-1365a75cdad7
+  SourceHash: 22bf234fa6da2044a918e87d5d173870
+  ScriptType: Module

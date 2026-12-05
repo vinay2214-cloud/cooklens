@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 13250432-51f7-bd3a-5e02-319ca16779fd/94178915f3e61e9fb998e56b19a434f6/Data/936e2d4b20e3c5ffa82278ccf2be010c/ConeOverlap_c.js
+  ModuleFilePathRelCache: 13250432-51f7-bd3a-5e02-319ca16779fd/94178915f3e61e9fb998e56b19a434f6/Data/3ba85a90c4ea0e0461728dc36ce214a6/ConeOverlap.js
+  SourceMapFilePathRelCache: 13250432-51f7-bd3a-5e02-319ca16779fd/94178915f3e61e9fb998e56b19a434f6/Data/4cd70c7ecfacc31c7393f807ec19ef4f/ConeOverlap.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 3f76adcc-3ad5-4aac-b295-c7ed9a665970
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 89710f9f-2627-4585-989a-fd8f7720dcad
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 7086d3b2-7004-4ea9-8675-7df51dbe3b82
+  SourceHash: 94178915f3e61e9fb998e56b19a434f6
+  ScriptType: Module

@@ -1,0 +1,127 @@
+//SG_REFLECTION_BEGIN(200)
+//attribute vec4 boneData 5
+//attribute vec3 blendShape0Pos 6
+//attribute vec3 blendShape0Normal 12
+//attribute vec3 blendShape1Pos 7
+//attribute vec3 blendShape1Normal 13
+//attribute vec3 blendShape2Pos 8
+//attribute vec3 blendShape2Normal 14
+//attribute vec3 blendShape3Pos 9
+//attribute vec3 blendShape4Pos 10
+//attribute vec3 blendShape5Pos 11
+//attribute vec4 position 0
+//attribute vec3 normal 1
+//attribute vec4 tangent 2
+//attribute vec2 texture0 3
+//attribute vec2 texture1 4
+//attribute vec4 color 18
+//output vec4 sc_FragData0 0
+//sampler sampler backgroundTextureSmpSC 0:19
+//sampler sampler intensityTextureSmpSC 0:20
+//sampler sampler sc_ScreenTextureSmpSC 0:25
+//texture texture2D backgroundTexture 0:0:0:19
+//texture texture2D intensityTexture 0:1:0:20
+//texture texture2D sc_ScreenTexture 0:13:0:25
+//ubo float sc_BonesUBO 2:6:96  {
+//sc_Bone_t sc_Bones 0:[1]:96
+//float4 sc_Bones.boneMatrix 0:[3]:16
+//float4 sc_Bones.normalMatrix 48:[3]:16
+//}
+//ubo float sc_CameraUBO 1:1:1920  {
+//float4 sc_Time 0
+//float4 sc_UniformConstants 16
+//float4x4 sc_ViewProjectionMatrixArray 32:[4]:64
+//float4x4 sc_ProjectionMatrixArray 544:[4]:64
+//float4x4 sc_ViewMatrixArray 1056:[4]:64
+//float4x4 sc_PrevFrameViewProjectionMatrixArray 1568:[4]:64
+//float4 sc_CurrentRenderTargetDims 1824
+//float4 sc_StereoClipPlanes 1856:[2]:16
+//sc_Camera_t sc_Camera 1888
+//float3 sc_Camera.position 0
+//float sc_Camera.aspect 16
+//float2 sc_Camera.clipPlanes 24
+//}
+//ubo float sc_DrawCallUBO 2:3:320  {
+//float4x4 sc_ModelMatrix 0
+//float4x4 sc_ModelMatrixInverse 64
+//float3x3 sc_NormalMatrix 128
+//float sc_ShadowDensity 176
+//float4 sc_ShadowColor 192
+//float4 weights0 272
+//float4 weights1 288
+//int sc_ViewMask 304
+//}
+//ubo float UserUniforms 2:0:656  {
+//float2 sc_TAAJitterOffset 0
+//float4x4 sc_PrevFrameModelMatrix 16
+//float4 voxelization_params_0 80
+//float4 voxelization_params_frustum_lrbt 96
+//float4 voxelization_params_frustum_nf 112
+//float3 voxelization_params_camera_pos 128
+//float4x4 sc_ModelMatrixVoxelization 144
+//float correctedIntensity 208
+//float3x3 intensityTextureTransform 224
+//float4 intensityTextureUvMinMax 272
+//float4 intensityTextureBorderColor 288
+//int PreviewEnabled 304
+//float alphaTestThreshold 308
+//float2 size 312
+//float cornerRadius 320
+//float2 uvSize 336
+//float3x3 backgroundTextureTransform 352
+//float4 backgroundTextureUvMinMax 400
+//float4 backgroundTextureBorderColor 416
+//float useTexture 432
+//float2 textureMode 440
+//float textureWrap 448
+//float4 backgroundColor 464
+//float4 colors 480:[6]:16
+//float percents 576:[6]:4
+//float stops 600
+//float linearGradientStart 604
+//float linearGradientLength 608
+//float sinLinearGradientAngle 612
+//float cosLinearGradientAngle 616
+//float2 gradientStartPosition 624
+//float radialGradientLength 632
+//float gradientType 636
+//float opacityFactor 640
+//}
+//spec_const bool ENABLE_STIPPLE_PATTERN_TEST 0 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_backgroundTexture 1 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_intensityTexture 2 0
+//spec_const bool SC_USE_UV_MIN_MAX_backgroundTexture 3 0
+//spec_const bool SC_USE_UV_MIN_MAX_intensityTexture 4 0
+//spec_const bool SC_USE_UV_TRANSFORM_backgroundTexture 5 0
+//spec_const bool SC_USE_UV_TRANSFORM_intensityTexture 6 0
+//spec_const bool backgroundTextureHasSwappedViews 7 0
+//spec_const bool intensityTextureHasSwappedViews 8 0
+//spec_const bool sc_BlendMode_Custom 9 0
+//spec_const bool sc_DepthOnly 10 0
+//spec_const bool sc_FramebufferFetch 11 0
+//spec_const bool sc_MotionVectorsPass 12 0
+//spec_const bool sc_OutputBounds 13 0
+//spec_const bool sc_ProjectiveShadowsCaster 14 0
+//spec_const bool sc_RenderAlphaToColor 15 0
+//spec_const bool sc_ScreenTextureHasSwappedViews 16 0
+//spec_const bool sc_TAAEnabled 17 0
+//spec_const bool sc_VertexBlendingUseNormals 18 0
+//spec_const bool sc_VertexBlending 19 0
+//spec_const bool sc_Voxelization 20 0
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_backgroundTexture 21 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_intensityTexture 22 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_backgroundTexture 23 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_intensityTexture 24 -1
+//spec_const int backgroundTextureLayout 25 0
+//spec_const int intensityTextureLayout 26 0
+//spec_const int sc_BlendMode 27 0
+//spec_const int sc_DepthBufferMode 28 0
+//spec_const int sc_RenderingSpace 29 -1
+//spec_const int sc_ScreenTextureLayout 30 0
+//spec_const int sc_ShaderCacheConstant 31 0
+//spec_const int sc_SimulatedShadingRate 32 0
+//spec_const int sc_SkinBonesCount 33 0
+//spec_const int sc_SoftwareBlendMode 34 0
+//spec_const int sc_StereoRenderingMode 35 0
+//spec_const int sc_StereoRendering_IsClipDistanceEnabled 36 0
+//SG_REFLECTION_END

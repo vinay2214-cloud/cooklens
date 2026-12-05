@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a788ff62-d148-338a-fa9b-30d3550c431c/f23327a82e2c3e93d79b101bcc41fb3c/Data/936e2d4b20e3c5ffa82278ccf2be010c/FrameParameters_c.js
+  ModuleFilePathRelCache: a788ff62-d148-338a-fa9b-30d3550c431c/f23327a82e2c3e93d79b101bcc41fb3c/Data/4fd91b94015e037e0a4ffde938e78ea4/FrameParameters.js
+  SourceMapFilePathRelCache: a788ff62-d148-338a-fa9b-30d3550c431c/f23327a82e2c3e93d79b101bcc41fb3c/Data/112045bcbd1af3b6e1ddd3fa249908fb/FrameParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+  SourceHash: f23327a82e2c3e93d79b101bcc41fb3c
+  ScriptType: Module

@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 16b95227-52d9-4002-e1e5-54f9acd120dc/1753af9658e033409540a9cfc9c346e0/Data/936e2d4b20e3c5ffa82278ccf2be010c/CapsuleButtonParameters_c.js
+  ModuleFilePathRelCache: 16b95227-52d9-4002-e1e5-54f9acd120dc/1753af9658e033409540a9cfc9c346e0/Data/1ce143a05a0e58d9a5a1f40da03f9c11/CapsuleButtonParameters.js
+  SourceMapFilePathRelCache: 16b95227-52d9-4002-e1e5-54f9acd120dc/1753af9658e033409540a9cfc9c346e0/Data/0bd81dc2e5ef833aeec43b279f111c3c/CapsuleButtonParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> eaf7f1aa-efd6-47bb-b903-be1eeb6db5f5
+    - !<reference> 6853348e-b820-4959-8593-ddaf55f6ed49
+    - !<reference> 0a4173ad-c86f-4f27-bc3b-219dca2f6253
+  SourceHash: 1753af9658e033409540a9cfc9c346e0
+  ScriptType: Module

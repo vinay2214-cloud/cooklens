@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 14d39247-97f5-0a41-c1c9-b94d1ed74e91/eed7a9d1f08467e068fc094b966bfe2f/Data/936e2d4b20e3c5ffa82278ccf2be010c/HighlightRenderer_c.js
+  ModuleFilePathRelCache: 14d39247-97f5-0a41-c1c9-b94d1ed74e91/eed7a9d1f08467e068fc094b966bfe2f/Data/ec4404a1fce6c2f3042e1701b0cb1808/HighlightRenderer.js
+  SourceMapFilePathRelCache: 14d39247-97f5-0a41-c1c9-b94d1ed74e91/eed7a9d1f08467e068fc094b966bfe2f/Data/fc22c8d71c9760daeff1509bb68f299d/HighlightRenderer.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> f3ed1746-e430-4bff-8c36-be339e3302ff
+    - !<reference> 7881b474-218c-4aca-8e17-e83ebd7175bb
+  SourceHash: eed7a9d1f08467e068fc094b966bfe2f
+  ScriptType: Module

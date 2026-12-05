@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 49cd714a-0e8a-5536-70bd-ef18eec6a29e/5a6a6597219370addefadb69c7da2cb1/Data/936e2d4b20e3c5ffa82278ccf2be010c/TimeScalarContainer_c.js
+  ModuleFilePathRelCache: 49cd714a-0e8a-5536-70bd-ef18eec6a29e/5a6a6597219370addefadb69c7da2cb1/Data/8390b392ce7e18b7d1bace3370ebae0b/TimeScalarContainer.js
+  SourceMapFilePathRelCache: 49cd714a-0e8a-5536-70bd-ef18eec6a29e/5a6a6597219370addefadb69c7da2cb1/Data/1a7eea13bff9b19ad77bcdae6f0017bf/TimeScalarContainer.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0173f5e9-d0ac-4901-bb9a-752a82e50408
+    - !<reference> b61d269e-e66c-497b-a5da-ae692f767e2c
+  SourceHash: 5a6a6597219370addefadb69c7da2cb1
+  ScriptType: Module

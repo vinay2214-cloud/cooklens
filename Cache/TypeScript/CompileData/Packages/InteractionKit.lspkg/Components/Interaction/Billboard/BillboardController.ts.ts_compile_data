@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 09735ac9-6f44-81ac-db1d-0e5d2b7c516d/f4516ba0f8307f3133b8c30a43d0d84b/Data/936e2d4b20e3c5ffa82278ccf2be010c/BillboardController_c.js
+  ModuleFilePathRelCache: 09735ac9-6f44-81ac-db1d-0e5d2b7c516d/f4516ba0f8307f3133b8c30a43d0d84b/Data/6c3b71675b9a7ac88d06b15b3cff3786/BillboardController.js
+  SourceMapFilePathRelCache: 09735ac9-6f44-81ac-db1d-0e5d2b7c516d/f4516ba0f8307f3133b8c30a43d0d84b/Data/40a9f7c3f11ee0dae8a3c486909f2721/BillboardController.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+    - !<reference> e2ee2cc7-9100-4965-ab9e-bcfd313cf01a
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: f4516ba0f8307f3133b8c30a43d0d84b
+  ScriptType: Module

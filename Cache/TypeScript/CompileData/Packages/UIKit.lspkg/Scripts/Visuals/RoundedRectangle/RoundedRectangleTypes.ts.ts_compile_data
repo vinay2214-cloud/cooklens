@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: bdaa364a-b1d0-2902-993d-f6227b69367c/897f3812289c842cfd26ee675ec2cfb4/Data/936e2d4b20e3c5ffa82278ccf2be010c/RoundedRectangleTypes_c.js
+  ModuleFilePathRelCache: bdaa364a-b1d0-2902-993d-f6227b69367c/897f3812289c842cfd26ee675ec2cfb4/Data/67ae3f00c977cefc5e5c4e08b7430554/RoundedRectangleTypes.js
+  SourceMapFilePathRelCache: bdaa364a-b1d0-2902-993d-f6227b69367c/897f3812289c842cfd26ee675ec2cfb4/Data/ecec580062c822228eb8bd43d4e0caba/RoundedRectangleTypes.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+  SourceHash: 897f3812289c842cfd26ee675ec2cfb4
+  ScriptType: Module

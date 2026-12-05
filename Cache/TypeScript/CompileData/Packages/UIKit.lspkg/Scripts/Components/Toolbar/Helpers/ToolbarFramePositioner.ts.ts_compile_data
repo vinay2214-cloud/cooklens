@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 7c8527cd-e6e2-a65e-3a17-0946ddd88532/50f462fdb3e80111f8ca6b667d154a64/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarFramePositioner_c.js
+  ModuleFilePathRelCache: 7c8527cd-e6e2-a65e-3a17-0946ddd88532/50f462fdb3e80111f8ca6b667d154a64/Data/ecbbd703502631e2e325e7ec7907106a/ToolbarFramePositioner.js
+  SourceMapFilePathRelCache: 7c8527cd-e6e2-a65e-3a17-0946ddd88532/50f462fdb3e80111f8ca6b667d154a64/Data/11124bc7789df84273d17f1a44d7bdf6/ToolbarFramePositioner.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 3b46d829-f6db-432a-914c-3551904d3994
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+  SourceHash: 50f462fdb3e80111f8ca6b667d154a64
+  ScriptType: Module

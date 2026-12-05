@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3461e3ad-100d-83c7-6267-a45df55996ff/44dc450da3d5dfa37f8b89151641f085/Data/936e2d4b20e3c5ffa82278ccf2be010c/DragAdjustUtilities_c.js
+  ModuleFilePathRelCache: 3461e3ad-100d-83c7-6267-a45df55996ff/44dc450da3d5dfa37f8b89151641f085/Data/b53621fa5e6dfff17600a873f5a70e97/DragAdjustUtilities.js
+  SourceMapFilePathRelCache: 3461e3ad-100d-83c7-6267-a45df55996ff/44dc450da3d5dfa37f8b89151641f085/Data/b9dbf5ee40966d354ac6602512a0337f/DragAdjustUtilities.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 44dc450da3d5dfa37f8b89151641f085
+  ScriptType: Module

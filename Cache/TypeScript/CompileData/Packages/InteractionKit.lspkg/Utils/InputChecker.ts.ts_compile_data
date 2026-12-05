@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a67e7bd1-d3ab-6c35-24d9-efba244fc409/59cd75256415d25cdd63f3ec2f746b9c/Data/936e2d4b20e3c5ffa82278ccf2be010c/InputChecker_c.js
+  ModuleFilePathRelCache: a67e7bd1-d3ab-6c35-24d9-efba244fc409/59cd75256415d25cdd63f3ec2f746b9c/Data/2e0a95052df2fc6290483b6be84b47d2/InputChecker.js
+  SourceMapFilePathRelCache: a67e7bd1-d3ab-6c35-24d9-efba244fc409/59cd75256415d25cdd63f3ec2f746b9c/Data/825b8ee9669903259fd9312a6809aade/InputChecker.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 658b2257-3a32-4916-8779-d07201ffb0e7
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+  SourceHash: 59cd75256415d25cdd63f3ec2f746b9c
+  ScriptType: Module

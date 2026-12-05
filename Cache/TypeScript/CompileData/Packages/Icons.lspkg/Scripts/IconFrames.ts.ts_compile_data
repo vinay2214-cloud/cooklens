@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3fd23778-c52e-e023-ac6d-8119b001b4a9/4d39f0f4167fcf3645c395611a73c3e2/Data/936e2d4b20e3c5ffa82278ccf2be010c/IconFrames_c.js
+  ModuleFilePathRelCache: 3fd23778-c52e-e023-ac6d-8119b001b4a9/4d39f0f4167fcf3645c395611a73c3e2/Data/2e1ee5b64489b0f85b170a55c7572b26/IconFrames.js
+  SourceMapFilePathRelCache: 3fd23778-c52e-e023-ac6d-8119b001b4a9/4d39f0f4167fcf3645c395611a73c3e2/Data/9b1f064594bce990b21cf068cffc9689/IconFrames.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 4d39f0f4167fcf3645c395611a73c3e2
+  ScriptType: Module

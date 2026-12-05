@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 9c89d55c-0e81-c387-33e6-edbe41b687bd/7f64bece04d939adee7fea5aecdf5762/Data/89a4e2afdcf5db951171e4b6d69a92c5/FlexItem_c.js
+  ModuleFilePathRelCache: 9c89d55c-0e81-c387-33e6-edbe41b687bd/7f64bece04d939adee7fea5aecdf5762/Data/f66516c1a87ed8476c6a9d8c98507127/FlexItem.js
+  SourceMapFilePathRelCache: 9c89d55c-0e81-c387-33e6-edbe41b687bd/7f64bece04d939adee7fea5aecdf5762/Data/0723c3713f23715e1057eea11f11bccc/FlexItem.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 83b09dd0-6dca-43db-be9e-1a7556a90196
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+    - !<reference> 207549ac-0cea-40a0-82d4-09ce9c81f6e1
+  SourceHash: 7f64bece04d939adee7fea5aecdf5762
+  ScriptType: Component

@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: d32a2377-e3a7-e462-370d-040c4ab32c1a/b4eee0d6f2cfe278196b311e212ebac1/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarFlexMapping_c.js
+  ModuleFilePathRelCache: d32a2377-e3a7-e462-370d-040c4ab32c1a/b4eee0d6f2cfe278196b311e212ebac1/Data/a739de9df749d21aa130f9a7f980c5f1/ToolbarFlexMapping.js
+  SourceMapFilePathRelCache: d32a2377-e3a7-e462-370d-040c4ab32c1a/b4eee0d6f2cfe278196b311e212ebac1/Data/8818c467fd6e5f2fb3779ab4817f4609/ToolbarFlexMapping.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0e6a8ace-409a-4da1-b91f-e6ea643e337a
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+  SourceHash: b4eee0d6f2cfe278196b311e212ebac1
+  ScriptType: Module

@@ -1,0 +1,29 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: dcb17554-fde1-7218-f05e-eb8fbd0faa62/4b498fc77051713df7b87640fcd8e4f5/Data/c75569a4b7788da174ff91da9c580313/ElementGroup_c.js
+  ModuleFilePathRelCache: dcb17554-fde1-7218-f05e-eb8fbd0faa62/4b498fc77051713df7b87640fcd8e4f5/Data/a418596b8897fe00195b389bafe567ce/ElementGroup.js
+  SourceMapFilePathRelCache: dcb17554-fde1-7218-f05e-eb8fbd0faa62/4b498fc77051713df7b87640fcd8e4f5/Data/f45db09acf8426b4a1a8f9f2a441d904/ElementGroup.js.map
+  CustomComponentTypes:
+    - caption: ScrollWindow
+      typeName: AssignableType_1
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> f609c5df-7947-491f-9a33-f47aa7a84e6a
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> a48e38ff-d1d9-44a8-bd1b-07dc11888095
+    - !<reference> 5d929657-de39-40fa-8229-62238d18c68d
+    - !<reference> 207549ac-0cea-40a0-82d4-09ce9c81f6e1
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> 8ca0ce82-b275-4551-8560-820c44a54276
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> b384ee14-9d1b-475d-8a28-893d3a54871b
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+    - !<reference> 83b09dd0-6dca-43db-be9e-1a7556a90196
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+  SourceHash: 4b498fc77051713df7b87640fcd8e4f5
+  ScriptType: Component

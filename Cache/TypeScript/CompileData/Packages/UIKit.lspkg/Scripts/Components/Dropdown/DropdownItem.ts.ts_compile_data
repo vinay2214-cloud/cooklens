@@ -1,0 +1,19 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 383e933b-3f51-f392-0af9-c56df2540f16/aec1c1c89818a81b1544f3a35b3670de/Data/bf8b6225bd1ce4d3cd6703cfa1572dc7/DropdownItem_c.js
+  ModuleFilePathRelCache: 383e933b-3f51-f392-0af9-c56df2540f16/aec1c1c89818a81b1544f3a35b3670de/Data/f80c29a31564681fb3eab51cd377caf6/DropdownItem.js
+  SourceMapFilePathRelCache: 383e933b-3f51-f392-0af9-c56df2540f16/aec1c1c89818a81b1544f3a35b3670de/Data/0559f29dae1da71eb78295f1b69b9f74/DropdownItem.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    - !<reference> 5d929657-de39-40fa-8229-62238d18c68d
+  CompilerDependencies:
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 5d929657-de39-40fa-8229-62238d18c68d
+    - !<reference> 207549ac-0cea-40a0-82d4-09ce9c81f6e1
+    - !<reference> 5412b966-f949-4c79-8443-9df046e39b3c
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+  SourceHash: aec1c1c89818a81b1544f3a35b3670de
+  ScriptType: Component

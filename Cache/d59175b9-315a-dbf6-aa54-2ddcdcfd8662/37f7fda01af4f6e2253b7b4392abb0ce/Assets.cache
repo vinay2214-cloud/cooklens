@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    cf1b795e-6eb6-4c7c-93da-179456c693c1: d59175b9-315a-dbf6-aa54-2ddcdcfd8662/37f7fda01af4f6e2253b7b4392abb0ce/Data/plane.png
+  Assets:
+    - !<FileTexture/cf1b795e-6eb6-4c7c-93da-179456c693c1>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 869
+        Width: 64
+        Height: 64
+  SourceHash: 37f7fda01af4f6e2253b7b4392abb0ce
+  FileHash: 24385ec751b87fcc51956680d8c38a38
+  NativePackageItems:
+    []

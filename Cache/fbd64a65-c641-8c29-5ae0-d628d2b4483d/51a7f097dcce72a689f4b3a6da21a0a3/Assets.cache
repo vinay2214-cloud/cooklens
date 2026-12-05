@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    80573c5c-4f87-4f2c-a223-2b4929568e2b: fbd64a65-c641-8c29-5ae0-d628d2b4483d/51a7f097dcce72a689f4b3a6da21a0a3/Data/123.png
+  Assets:
+    - !<FileTexture/80573c5c-4f87-4f2c-a223-2b4929568e2b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 792
+        Width: 64
+        Height: 64
+  SourceHash: 51a7f097dcce72a689f4b3a6da21a0a3
+  FileHash: a7fbbe17c92bdd8f2c7093e7b193c952
+  NativePackageItems:
+    []

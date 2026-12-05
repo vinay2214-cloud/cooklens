@@ -1,0 +1,36 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a515de42-db53-dea0-65eb-00b562024754/d11b61cd7abd8de236e387b3908444b9/Data/3411435e35b1fea033a31f49d15f309e/Calendar_c.js
+  ModuleFilePathRelCache: a515de42-db53-dea0-65eb-00b562024754/d11b61cd7abd8de236e387b3908444b9/Data/e196768626d660d2f5fe1c846b17b800/Calendar.js
+  SourceMapFilePathRelCache: a515de42-db53-dea0-65eb-00b562024754/d11b61cd7abd8de236e387b3908444b9/Data/456f36679b0ade07359c624b1f27d9a3/Calendar.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> 6853348e-b820-4959-8593-ddaf55f6ed49
+    - !<reference> 25bb7e9e-56fe-45cb-86da-e24df4462732
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> c74eb6f4-6231-44ee-8336-d4d1f802da42
+    - !<reference> f80a101f-9d1f-4eef-b06c-3e9c388e66be
+    - !<reference> b5b6c5b6-72c3-4c7f-976c-004d52949bd0
+    - !<reference> 2042991c-0b15-4f76-8737-eb5d889fb703
+    - !<reference> 75e6c49f-0973-44f3-995c-7af16bdc6d52
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> e555bc25-aea4-42c5-8c37-e66a23267f17
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+    - !<reference> aec738a7-9fd1-478e-a9d8-5d08fd30720b
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+  SourceHash: d11b61cd7abd8de236e387b3908444b9
+  ScriptType: Component

@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: b3e60192-51e1-4643-e1b7-1a3b76627649/aec14ce0f88bc404916f17480d85f221/Data/fee6952f1859ebd9a31eaf90899bf1bf/InteractableSquishFeedback_c.js
+  ModuleFilePathRelCache: b3e60192-51e1-4643-e1b7-1a3b76627649/aec14ce0f88bc404916f17480d85f221/Data/3a6d1406ece0da3aa86eac83ddc99e3e/InteractableSquishFeedback.js
+  SourceMapFilePathRelCache: b3e60192-51e1-4643-e1b7-1a3b76627649/aec14ce0f88bc404916f17480d85f221/Data/ba2d9b132c738a41eedcd7e8c4bb60a4/InteractableSquishFeedback.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: aec14ce0f88bc404916f17480d85f221
+  ScriptType: Component

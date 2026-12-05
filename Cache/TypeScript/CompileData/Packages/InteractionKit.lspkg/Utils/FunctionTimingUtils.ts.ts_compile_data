@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 9deb8681-7522-a8a1-222e-db74e94bb672/9ad93ba99b1e2fdbf15053f96f27e4fb/Data/936e2d4b20e3c5ffa82278ccf2be010c/FunctionTimingUtils_c.js
+  ModuleFilePathRelCache: 9deb8681-7522-a8a1-222e-db74e94bb672/9ad93ba99b1e2fdbf15053f96f27e4fb/Data/318ff6f53030e5de718b8f6bc7b7e148/FunctionTimingUtils.js
+  SourceMapFilePathRelCache: 9deb8681-7522-a8a1-222e-db74e94bb672/9ad93ba99b1e2fdbf15053f96f27e4fb/Data/9aebfd8b98e6f92efa3741fc0fb69e40/FunctionTimingUtils.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+  SourceHash: 9ad93ba99b1e2fdbf15053f96f27e4fb
+  ScriptType: Module

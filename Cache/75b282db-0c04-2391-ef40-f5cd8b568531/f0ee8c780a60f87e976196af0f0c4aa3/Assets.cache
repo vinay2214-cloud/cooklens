@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    4154732b-87a5-498f-b8a5-c69c701ce9c3: 75b282db-0c04-2391-ef40-f5cd8b568531/f0ee8c780a60f87e976196af0f0c4aa3/Data/battery-25.png
+  Assets:
+    - !<FileTexture/4154732b-87a5-498f-b8a5-c69c701ce9c3>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 517
+        Width: 64
+        Height: 64
+  SourceHash: f0ee8c780a60f87e976196af0f0c4aa3
+  FileHash: 777d53110dcf19ccd6a54528a97ef9d6
+  NativePackageItems:
+    []

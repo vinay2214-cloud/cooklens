@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    af17706f-5641-5db1-a1b5-c71536d3b76c: bc03ab5c-8264-2da3-d651-f4e6f88c62cc/499bd9881455aff424e3e08ee184a0ff/Data/cheat-sheet.md
+  Assets:
+    - !<MarkdownAsset/af17706f-5641-5db1-a1b5-c71536d3b76c>
+      PackagePath: ""
+  SourceHash: 499bd9881455aff424e3e08ee184a0ff
+  FileHash: 5455f3292211fc9bf4924770be1eff80
+  NativePackageItems:
+    []

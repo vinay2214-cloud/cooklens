@@ -1,0 +1,19 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 6f42e367-26a2-e3c6-a659-6ca2d04a62fe/ce0f5e19463ace6352997457c8ef9664/Data/936e2d4b20e3c5ffa82278ccf2be010c/DepthBehavior_c.js
+  ModuleFilePathRelCache: 6f42e367-26a2-e3c6-a659-6ca2d04a62fe/ce0f5e19463ace6352997457c8ef9664/Data/fba7c364062d2b616b2da5cbc58d73b8/DepthBehavior.js
+  SourceMapFilePathRelCache: 6f42e367-26a2-e3c6-a659-6ca2d04a62fe/ce0f5e19463ace6352997457c8ef9664/Data/c98430e6d4bec0da94d0e9e9a5cfe4e9/DepthBehavior.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 9a7bba85-47d8-41cd-a925-b0840ca23f2e
+    - !<reference> e7db66d2-51ec-4d14-aac7-b59ff1f53caa
+    - !<reference> 9f723443-8483-4d55-a93b-fa077f6772ad
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: ce0f5e19463ace6352997457c8ef9664
+  ScriptType: Module

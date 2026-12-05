@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    976f4774-7851-4053-a0d4-7609341ffb72: 911cf989-9e25-9b39-6063-2a7ed5c4e702/daa7ce376a172418fe7edccad7dfde66/Data/line.png
+  Assets:
+    - !<FileTexture/976f4774-7851-4053-a0d4-7609341ffb72>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 541
+        Width: 64
+        Height: 64
+  SourceHash: daa7ce376a172418fe7edccad7dfde66
+  FileHash: ae538fa3568f005f319b031d3c18fce0
+  NativePackageItems:
+    []

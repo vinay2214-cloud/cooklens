@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 626ab1e7-122a-738b-1c2a-5c0dfbfb12c6/7015d763762a6213c2778dcb488855d2/Data/936e2d4b20e3c5ffa82278ccf2be010c/FrameInputClassification_c.js
+  ModuleFilePathRelCache: 626ab1e7-122a-738b-1c2a-5c0dfbfb12c6/7015d763762a6213c2778dcb488855d2/Data/7b4d2a14389717cf9be35e7e8514ea39/FrameInputClassification.js
+  SourceMapFilePathRelCache: 626ab1e7-122a-738b-1c2a-5c0dfbfb12c6/7015d763762a6213c2778dcb488855d2/Data/efb94db3ff070b5cc821dbcfeaa11c90/FrameInputClassification.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 7c878cfd-ee9f-468e-8b94-57f5c57052fd
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 897cd062-4ccf-4434-aa04-7b24bbf6b615
+  SourceHash: 7015d763762a6213c2778dcb488855d2
+  ScriptType: Module

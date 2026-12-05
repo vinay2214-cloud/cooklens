@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: b20c421f-337c-3f5b-359d-25f801623c04/e39e7e9ea6e7aad87d3684b76f0108a0/Data/936e2d4b20e3c5ffa82278ccf2be010c/StateMachine_c.js
+  ModuleFilePathRelCache: b20c421f-337c-3f5b-359d-25f801623c04/e39e7e9ea6e7aad87d3684b76f0108a0/Data/f7699a5f0ec36278497b44dc5a6bf64e/StateMachine.js
+  SourceMapFilePathRelCache: b20c421f-337c-3f5b-359d-25f801623c04/e39e7e9ea6e7aad87d3684b76f0108a0/Data/b9da7c65ba728b5f36e672d92b639854/StateMachine.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> a2a29fa0-0719-46b3-a93f-4e8f92a91df6
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+  SourceHash: e39e7e9ea6e7aad87d3684b76f0108a0
+  ScriptType: Module

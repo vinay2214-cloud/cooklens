@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 2a9aed71-6386-4391-4fe1-6da9de47cfa5/f3921dd56439316755eb83425b612575/Data/936e2d4b20e3c5ffa82278ccf2be010c/InteractionRegistrar_c.js
+  ModuleFilePathRelCache: 2a9aed71-6386-4391-4fe1-6da9de47cfa5/f3921dd56439316755eb83425b612575/Data/4d9d60d3f9bd11abf2dbb93db0694c4f/InteractionRegistrar.js
+  SourceMapFilePathRelCache: 2a9aed71-6386-4391-4fe1-6da9de47cfa5/f3921dd56439316755eb83425b612575/Data/b1536f595ed99c3449b207d609df2807/InteractionRegistrar.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> fcc465fd-631f-4b42-8d67-cfae31b36f04
+    - !<reference> 5b954421-c81b-45b3-8142-692e357729ee
+  SourceHash: f3921dd56439316755eb83425b612575
+  ScriptType: Module

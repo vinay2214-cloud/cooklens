@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    8a4a9470-8fe3-4d98-8c1d-0db6b3a39505: 3bb73955-16bb-9a32-e729-10fda9ecb2c5/3829ae585e076d7029abdc853bfd231b/Data/u-turn.png
+  Assets:
+    - !<FileTexture/8a4a9470-8fe3-4d98-8c1d-0db6b3a39505>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 735
+        Width: 64
+        Height: 64
+  SourceHash: 3829ae585e076d7029abdc853bfd231b
+  FileHash: dd9d7a138dcd0461e647f200db85099c
+  NativePackageItems:
+    []

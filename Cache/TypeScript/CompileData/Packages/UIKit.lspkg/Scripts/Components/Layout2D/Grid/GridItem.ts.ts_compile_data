@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 6b5972c9-857a-9512-c259-14106e00c454/236f712a8ffba1a92a153f1a76eb002d/Data/3027f8cc7c03dd3393710a46d33f34b4/GridItem_c.js
+  ModuleFilePathRelCache: 6b5972c9-857a-9512-c259-14106e00c454/236f712a8ffba1a92a153f1a76eb002d/Data/c7fd5dbc3942c3d4b92dd209edbf0040/GridItem.js
+  SourceMapFilePathRelCache: 6b5972c9-857a-9512-c259-14106e00c454/236f712a8ffba1a92a153f1a76eb002d/Data/1bdfff4404e3b962f8b40a1c623119f8/GridItem.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+    - !<reference> 75e6c49f-0973-44f3-995c-7af16bdc6d52
+    - !<reference> 83b09dd0-6dca-43db-be9e-1a7556a90196
+  SourceHash: 236f712a8ffba1a92a153f1a76eb002d
+  ScriptType: Component

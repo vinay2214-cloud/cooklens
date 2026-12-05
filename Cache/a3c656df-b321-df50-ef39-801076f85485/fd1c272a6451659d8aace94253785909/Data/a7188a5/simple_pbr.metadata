@@ -1,0 +1,9 @@
+[
+{
+	"type": "BackendFlags",
+	"flags":
+	{
+		"NGS_FLAG_SHADER_TYPE": [ "Mesh3d" ]
+	}
+}
+]

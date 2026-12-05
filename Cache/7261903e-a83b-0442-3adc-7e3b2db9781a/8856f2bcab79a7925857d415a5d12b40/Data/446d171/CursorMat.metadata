@@ -1,0 +1,14 @@
+[
+
+	{
+		"type": "ReferencedId",
+		"id": "12405135415134537144:10015882626601364506",
+		"isUsed": true
+	},{
+	"type": "BackendFlags",
+	"flags":
+	{
+		"NGS_FLAG_SHADER_TYPE": [ "Mesh3d" ]
+	}
+}
+]

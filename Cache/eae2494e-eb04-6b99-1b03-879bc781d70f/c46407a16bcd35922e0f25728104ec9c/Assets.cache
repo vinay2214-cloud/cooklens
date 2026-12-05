@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    25b843b0-9dbd-4045-a1d1-38ea5fdc46fe: eae2494e-eb04-6b99-1b03-879bc781d70f/c46407a16bcd35922e0f25728104ec9c/Data/mobile-keyboard-activity-1.png
+  Assets:
+    - !<FileTexture/25b843b0-9dbd-4045-a1d1-38ea5fdc46fe>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 783
+        Width: 64
+        Height: 64
+  SourceHash: c46407a16bcd35922e0f25728104ec9c
+  FileHash: fdcdad0241700e8d00f73c7a24a222db
+  NativePackageItems:
+    []

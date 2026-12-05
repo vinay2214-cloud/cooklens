@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 0e40d099-048b-eb62-4bca-b144b1764510/2e8c99b190921ebc4c39cf1c125443a7/Data/7d5a3b76be457afb0aa87004e24e6be4/InteractableColorFeedback_c.js
+  ModuleFilePathRelCache: 0e40d099-048b-eb62-4bca-b144b1764510/2e8c99b190921ebc4c39cf1c125443a7/Data/971308ebbd3df703bf930be2542597a9/InteractableColorFeedback.js
+  SourceMapFilePathRelCache: 0e40d099-048b-eb62-4bca-b144b1764510/2e8c99b190921ebc4c39cf1c125443a7/Data/a0f4ecc0340bc3e31fd5fb4a531c08a8/InteractableColorFeedback.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+  SourceHash: 2e8c99b190921ebc4c39cf1c125443a7
+  ScriptType: Component

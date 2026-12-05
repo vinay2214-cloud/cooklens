@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 42440152-5240-3ac3-9beb-27c0f8f7f024/021eaff2e31aa94784b94fcb6029ff50/Data/936e2d4b20e3c5ffa82278ccf2be010c/validate_c.js
+  ModuleFilePathRelCache: 42440152-5240-3ac3-9beb-27c0f8f7f024/021eaff2e31aa94784b94fcb6029ff50/Data/bac5d864a2d7ec72547029cafcd4dca1/validate.js
+  SourceMapFilePathRelCache: 42440152-5240-3ac3-9beb-27c0f8f7f024/021eaff2e31aa94784b94fcb6029ff50/Data/90eb85d66315fdb63cb43ef31f266ac4/validate.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 021eaff2e31aa94784b94fcb6029ff50
+  ScriptType: Module

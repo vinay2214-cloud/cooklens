@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3b93a274-5e7b-bf6d-68ac-3d3892dc57fa/6319f98fa176a234734e858b17a0533b/Data/936e2d4b20e3c5ffa82278ccf2be010c/CursorPresentationStrategy_c.js
+  ModuleFilePathRelCache: 3b93a274-5e7b-bf6d-68ac-3d3892dc57fa/6319f98fa176a234734e858b17a0533b/Data/83f7c7dfb78a7f3c93a1e1b84d1f34fb/CursorPresentationStrategy.js
+  SourceMapFilePathRelCache: 3b93a274-5e7b-bf6d-68ac-3d3892dc57fa/6319f98fa176a234734e858b17a0533b/Data/9225502a1e0340ce539688c8d7205930/CursorPresentationStrategy.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 5b954421-c81b-45b3-8142-692e357729ee
+    - !<reference> e5f74e85-df79-4c16-bfa5-27b254fc3132
+  SourceHash: 6319f98fa176a234734e858b17a0533b
+  ScriptType: Module

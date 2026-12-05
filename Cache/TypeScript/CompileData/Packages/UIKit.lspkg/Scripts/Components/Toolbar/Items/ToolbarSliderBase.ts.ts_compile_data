@@ -1,0 +1,19 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 57cfc942-1ca5-bc6a-fcc1-a2f36b3f6890/dcb0118bc0876152c350973eafd1d52b/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarSliderBase_c.js
+  ModuleFilePathRelCache: 57cfc942-1ca5-bc6a-fcc1-a2f36b3f6890/dcb0118bc0876152c350973eafd1d52b/Data/0562e4b28302f083dcece0c29cf61e6e/ToolbarSliderBase.js
+  SourceMapFilePathRelCache: 57cfc942-1ca5-bc6a-fcc1-a2f36b3f6890/dcb0118bc0876152c350973eafd1d52b/Data/5be7ab37a687a15a17f28798bf30e9d7/ToolbarSliderBase.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+    - !<reference> 585fe530-c944-4f18-8ef9-ea90dc744e78
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+    - !<reference> ee2b4edd-54ac-4f39-8286-240d9badf622
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+  SourceHash: dcb0118bc0876152c350973eafd1d52b
+  ScriptType: Module

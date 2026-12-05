@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 1d9d93c0-0223-43ad-38a4-0717705ffb18/550e20fc366b5972a90df3454c420ea6/Data/936e2d4b20e3c5ffa82278ccf2be010c/HeadlockRotationCalculator_c.js
+  ModuleFilePathRelCache: 1d9d93c0-0223-43ad-38a4-0717705ffb18/550e20fc366b5972a90df3454c420ea6/Data/759426b616208f9feb91de766eca7f9d/HeadlockRotationCalculator.js
+  SourceMapFilePathRelCache: 1d9d93c0-0223-43ad-38a4-0717705ffb18/550e20fc366b5972a90df3454c420ea6/Data/caf74876eb6657995f52c77cdcb210df/HeadlockRotationCalculator.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> b7e8d346-3268-4731-bb2f-3be1cae73a76
+  SourceHash: 550e20fc366b5972a90df3454c420ea6
+  ScriptType: Module

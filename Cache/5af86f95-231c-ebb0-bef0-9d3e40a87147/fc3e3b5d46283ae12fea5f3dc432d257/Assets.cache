@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    1bfaa0ed-c061-4952-a7fc-f00364fd0ed9: 5af86f95-231c-ebb0-bef0-9d3e40a87147/fc3e3b5d46283ae12fea5f3dc432d257/Data/left-hand-controller.png
+  Assets:
+    - !<FileTexture/1bfaa0ed-c061-4952-a7fc-f00364fd0ed9>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 908
+        Width: 64
+        Height: 64
+  SourceHash: fc3e3b5d46283ae12fea5f3dc432d257
+  FileHash: d957a4132b05249698b90ea18185211c
+  NativePackageItems:
+    []

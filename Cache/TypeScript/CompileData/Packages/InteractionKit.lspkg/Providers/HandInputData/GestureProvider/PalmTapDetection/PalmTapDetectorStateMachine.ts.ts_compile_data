@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 80362e15-536a-93fd-93a6-e7a140f5629f/c7269f5bbc0d6f720740ec3663bf4dfd/Data/936e2d4b20e3c5ffa82278ccf2be010c/PalmTapDetectorStateMachine_c.js
+  ModuleFilePathRelCache: 80362e15-536a-93fd-93a6-e7a140f5629f/c7269f5bbc0d6f720740ec3663bf4dfd/Data/64533d65b0e3a4e26eb1eba140bd6512/PalmTapDetectorStateMachine.js
+  SourceMapFilePathRelCache: 80362e15-536a-93fd-93a6-e7a140f5629f/c7269f5bbc0d6f720740ec3663bf4dfd/Data/f2dff16eb50cc8c27a7334dd7125771d/PalmTapDetectorStateMachine.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> e26edccc-c912-4e98-aafb-8c44a87a468a
+    - !<reference> 3330c392-cedc-49d4-baed-6d268b073cac
+    - !<reference> fa13ac9b-502c-4008-a5fc-20a14022726a
+    - !<reference> a2a29fa0-0719-46b3-a93f-4e8f92a91df6
+  SourceHash: c7269f5bbc0d6f720740ec3663bf4dfd
+  ScriptType: Module

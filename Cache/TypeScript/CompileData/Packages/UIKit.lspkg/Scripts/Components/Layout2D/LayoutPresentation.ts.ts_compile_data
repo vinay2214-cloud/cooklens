@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 69bc1497-0b9f-a446-bb75-45fb05eb0c0e/f70b551b00b9e4def2ec681359c5a1e4/Data/936e2d4b20e3c5ffa82278ccf2be010c/LayoutPresentation_c.js
+  ModuleFilePathRelCache: 69bc1497-0b9f-a446-bb75-45fb05eb0c0e/f70b551b00b9e4def2ec681359c5a1e4/Data/6c9ff0bad427a4556b7b611300a07bd1/LayoutPresentation.js
+  SourceMapFilePathRelCache: 69bc1497-0b9f-a446-bb75-45fb05eb0c0e/f70b551b00b9e4def2ec681359c5a1e4/Data/ea7dc5a0b3f0eda5a507d69ecc11aa65/LayoutPresentation.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 83b09dd0-6dca-43db-be9e-1a7556a90196
+  SourceHash: f70b551b00b9e4def2ec681359c5a1e4
+  ScriptType: Module

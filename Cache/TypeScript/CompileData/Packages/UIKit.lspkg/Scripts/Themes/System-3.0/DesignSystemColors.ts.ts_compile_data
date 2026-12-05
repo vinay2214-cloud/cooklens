@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: cebdcb56-b3f2-19b6-be5d-1503d437d997/1f8d2a9cfc1f5c500611f5bb1a261f81/Data/936e2d4b20e3c5ffa82278ccf2be010c/DesignSystemColors_c.js
+  ModuleFilePathRelCache: cebdcb56-b3f2-19b6-be5d-1503d437d997/1f8d2a9cfc1f5c500611f5bb1a261f81/Data/35cdcb3e29a3d5a89ea980e04cd2af84/DesignSystemColors.js
+  SourceMapFilePathRelCache: cebdcb56-b3f2-19b6-be5d-1503d437d997/1f8d2a9cfc1f5c500611f5bb1a261f81/Data/3b0a56a104306c141065c30f1fa1293d/DesignSystemColors.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 1f8d2a9cfc1f5c500611f5bb1a261f81
+  ScriptType: Module

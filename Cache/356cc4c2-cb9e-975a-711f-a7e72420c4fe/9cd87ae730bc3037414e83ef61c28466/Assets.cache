@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    89a9db40-f2ce-410f-a302-c27c94ec8922: 356cc4c2-cb9e-975a-711f-a7e72420c4fe/9cd87ae730bc3037414e83ef61c28466/Data/pencil-slash.png
+  Assets:
+    - !<FileTexture/89a9db40-f2ce-410f-a302-c27c94ec8922>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 839
+        Width: 64
+        Height: 64
+  SourceHash: 9cd87ae730bc3037414e83ef61c28466
+  FileHash: 741e4b7c0969b729d29dda0c0414c90d
+  NativePackageItems:
+    []

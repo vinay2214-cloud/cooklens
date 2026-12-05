@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: ebaaa631-0c28-701d-ddf0-2f0de9e0aaef/c750ab1ddeb6f270c1fc03b25b1ba4d9/Data/a2a2d7077c6dea99b308e07bcbe340de/SwitchToggleGroup_c.js
+  ModuleFilePathRelCache: ebaaa631-0c28-701d-ddf0-2f0de9e0aaef/c750ab1ddeb6f270c1fc03b25b1ba4d9/Data/89aa75f0a2ac751e951ad39804f07fa3/SwitchToggleGroup.js
+  SourceMapFilePathRelCache: ebaaa631-0c28-701d-ddf0-2f0de9e0aaef/c750ab1ddeb6f270c1fc03b25b1ba4d9/Data/4c357ba29b03b91d8217c50614adf23e/SwitchToggleGroup.js.map
+  CustomComponentTypes:
+    - caption: "Switch[]"
+      typeName: AssignableType_1
+  AncestorComponents:
+    - !<reference> afbe5c03-dd4c-4383-aef5-2d880a0996fa
+  CompilerDependencies:
+    - !<reference> a14f4a47-ac92-4d69-b68e-57bb756969dd
+    - !<reference> afbe5c03-dd4c-4383-aef5-2d880a0996fa
+    - !<reference> 5412b966-f949-4c79-8443-9df046e39b3c
+  SourceHash: c750ab1ddeb6f270c1fc03b25b1ba4d9
+  ScriptType: Component

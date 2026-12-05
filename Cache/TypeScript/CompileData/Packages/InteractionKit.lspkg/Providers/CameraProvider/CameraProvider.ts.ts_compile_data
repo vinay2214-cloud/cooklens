@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c1c84f0c-94c8-37ca-760b-b0e152f8e909/70fa62b70a4041ba8884af28bcf6895c/Data/936e2d4b20e3c5ffa82278ccf2be010c/CameraProvider_c.js
+  ModuleFilePathRelCache: c1c84f0c-94c8-37ca-760b-b0e152f8e909/70fa62b70a4041ba8884af28bcf6895c/Data/a297d149560bd51ab82c6e722a3ddefb/CameraProvider.js
+  SourceMapFilePathRelCache: c1c84f0c-94c8-37ca-760b-b0e152f8e909/70fa62b70a4041ba8884af28bcf6895c/Data/36c16a9b6fb0f511c1f9a354331dab77/CameraProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 70fa62b70a4041ba8884af28bcf6895c
+  ScriptType: Module

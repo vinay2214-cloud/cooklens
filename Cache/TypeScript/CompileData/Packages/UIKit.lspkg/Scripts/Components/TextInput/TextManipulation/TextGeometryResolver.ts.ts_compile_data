@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 4ed8f788-4121-2f53-c4fb-032a7c000afe/0de78c6e3afec15f2241faa38c873ff3/Data/936e2d4b20e3c5ffa82278ccf2be010c/TextGeometryResolver_c.js
+  ModuleFilePathRelCache: 4ed8f788-4121-2f53-c4fb-032a7c000afe/0de78c6e3afec15f2241faa38c873ff3/Data/87f915eb9fd979e546f3c07ecd1ad784/TextGeometryResolver.js
+  SourceMapFilePathRelCache: 4ed8f788-4121-2f53-c4fb-032a7c000afe/0de78c6e3afec15f2241faa38c873ff3/Data/04f10954f71d8174eaaf6bb1f767dbe6/TextGeometryResolver.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 7881b474-218c-4aca-8e17-e83ebd7175bb
+  SourceHash: 0de78c6e3afec15f2241faa38c873ff3
+  ScriptType: Module

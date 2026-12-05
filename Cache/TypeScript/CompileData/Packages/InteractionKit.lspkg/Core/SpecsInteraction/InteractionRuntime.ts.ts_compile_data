@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 4f9e8620-66ec-657e-aee4-3b0deea5eecc/3e3173f6dea38de2a70894d52d14a1c8/Data/936e2d4b20e3c5ffa82278ccf2be010c/InteractionRuntime_c.js
+  ModuleFilePathRelCache: 4f9e8620-66ec-657e-aee4-3b0deea5eecc/3e3173f6dea38de2a70894d52d14a1c8/Data/973c215ffdaca2fc5f0c0b4af7df6b33/InteractionRuntime.js
+  SourceMapFilePathRelCache: 4f9e8620-66ec-657e-aee4-3b0deea5eecc/3e3173f6dea38de2a70894d52d14a1c8/Data/0760dd4e7fe8868f7953ea6d41f9c1ca/InteractionRuntime.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+  SourceHash: 3e3173f6dea38de2a70894d52d14a1c8
+  ScriptType: Module

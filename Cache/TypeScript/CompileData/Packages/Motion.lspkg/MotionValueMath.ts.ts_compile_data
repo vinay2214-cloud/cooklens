@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: d8409a55-2ecb-bfc4-4d50-c100d98a6dc2/42fb05c2c5cfdc361365f0622f854d95/Data/936e2d4b20e3c5ffa82278ccf2be010c/MotionValueMath_c.js
+  ModuleFilePathRelCache: d8409a55-2ecb-bfc4-4d50-c100d98a6dc2/42fb05c2c5cfdc361365f0622f854d95/Data/24d2bcb0442118110ebf0dfb5414d9ca/MotionValueMath.js
+  SourceMapFilePathRelCache: d8409a55-2ecb-bfc4-4d50-c100d98a6dc2/42fb05c2c5cfdc361365f0622f854d95/Data/4e2d0d7a7ffc7b8620bb802a3e30aa3c/MotionValueMath.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+  SourceHash: 42fb05c2c5cfdc361365f0622f854d95
+  ScriptType: Module

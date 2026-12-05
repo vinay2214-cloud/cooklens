@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    6edfd562-ccc8-4550-87a8-82c7155fd97c: a0f66f02-ad3d-8e9e-d8d0-47dee0bd4fa8/04eec99c5b090c162f6312633d3f9073/Data/symmetry.png
+  Assets:
+    - !<FileTexture/6edfd562-ccc8-4550-87a8-82c7155fd97c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 736
+        Width: 64
+        Height: 64
+  SourceHash: 04eec99c5b090c162f6312633d3f9073
+  FileHash: 18bb2f3f93528454d0384cd602be5cc5
+  NativePackageItems:
+    []

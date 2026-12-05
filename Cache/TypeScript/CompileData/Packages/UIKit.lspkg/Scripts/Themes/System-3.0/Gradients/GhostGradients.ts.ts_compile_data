@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c99b6bfd-e926-4283-ba08-8893d678f9b2/a50dd75b5df7bf16e537cff7d995318e/Data/936e2d4b20e3c5ffa82278ccf2be010c/GhostGradients_c.js
+  ModuleFilePathRelCache: c99b6bfd-e926-4283-ba08-8893d678f9b2/a50dd75b5df7bf16e537cff7d995318e/Data/8b20f15b0110fde97e522ee0648d20f5/GhostGradients.js
+  SourceMapFilePathRelCache: c99b6bfd-e926-4283-ba08-8893d678f9b2/a50dd75b5df7bf16e537cff7d995318e/Data/f0058e61cdfcb2f63b6adf0f56d522af/GhostGradients.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6a835c78-74a9-4201-b4e6-b1dd5a786d66
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+  SourceHash: a50dd75b5df7bf16e537cff7d995318e
+  ScriptType: Module

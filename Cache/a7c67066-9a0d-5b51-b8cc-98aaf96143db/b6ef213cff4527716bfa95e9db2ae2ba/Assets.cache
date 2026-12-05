@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    d94b3f18-2a6c-47e1-b035-8ce4f1a97d26: a7c67066-9a0d-5b51-b8cc-98aaf96143db/b6ef213cff4527716bfa95e9db2ae2ba/Data/LoadingBarFragment.customCode
+  Assets:
+    - !<CustomCodeNodeAsset/d94b3f18-2a6c-47e1-b035-8ce4f1a97d26>
+      PackagePath: ""
+  SourceHash: b6ef213cff4527716bfa95e9db2ae2ba
+  FileHash: 88199f3155ea062d5979399f0585844f
+  NativePackageItems:
+    []

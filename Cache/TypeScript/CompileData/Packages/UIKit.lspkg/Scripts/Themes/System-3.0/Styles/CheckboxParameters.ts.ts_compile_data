@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 7fd5950c-11e1-4506-b7bf-91f81a5baeb0/2d916e01d6a2c980f865ea846654e64c/Data/936e2d4b20e3c5ffa82278ccf2be010c/CheckboxParameters_c.js
+  ModuleFilePathRelCache: 7fd5950c-11e1-4506-b7bf-91f81a5baeb0/2d916e01d6a2c980f865ea846654e64c/Data/2215f0dc2c0b0c902b2eaf97fa38dda6/CheckboxParameters.js
+  SourceMapFilePathRelCache: 7fd5950c-11e1-4506-b7bf-91f81a5baeb0/2d916e01d6a2c980f865ea846654e64c/Data/c17f799eb73a8a512716437fcec4e06c/CheckboxParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> eaf7f1aa-efd6-47bb-b903-be1eeb6db5f5
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+  SourceHash: 2d916e01d6a2c980f865ea846654e64c
+  ScriptType: Module

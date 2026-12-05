@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 9c096503-d7e9-30e2-f48a-c76b80bd0b95/fb50001109827158d4ac8af0b6945ac4/Data/936e2d4b20e3c5ffa82278ccf2be010c/RayProvider_c.js
+  ModuleFilePathRelCache: 9c096503-d7e9-30e2-f48a-c76b80bd0b95/fb50001109827158d4ac8af0b6945ac4/Data/e41e27db8d72f3c44ea442dca6fbea45/RayProvider.js
+  SourceMapFilePathRelCache: 9c096503-d7e9-30e2-f48a-c76b80bd0b95/fb50001109827158d4ac8af0b6945ac4/Data/8585227ec2d01d4fb6ac145a0d7ed95b/RayProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: fb50001109827158d4ac8af0b6945ac4
+  ScriptType: Module

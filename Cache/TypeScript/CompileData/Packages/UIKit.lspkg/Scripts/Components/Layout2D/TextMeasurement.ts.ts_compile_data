@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: b6d412a4-e0ca-226f-1474-db2182114a29/56555c5dfc99dc2d589b05ba876c822a/Data/936e2d4b20e3c5ffa82278ccf2be010c/TextMeasurement_c.js
+  ModuleFilePathRelCache: b6d412a4-e0ca-226f-1474-db2182114a29/56555c5dfc99dc2d589b05ba876c822a/Data/f994ef3e5b4644715aa203c06182aba7/TextMeasurement.js
+  SourceMapFilePathRelCache: b6d412a4-e0ca-226f-1474-db2182114a29/56555c5dfc99dc2d589b05ba876c822a/Data/6bd1caba830021dbf9e38f66c334fc99/TextMeasurement.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 56555c5dfc99dc2d589b05ba876c822a
+  ScriptType: Module

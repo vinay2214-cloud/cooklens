@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 026c683f-c6ad-5119-0ea5-6192383000ab/1e725f98aea07916c7f3ebe25a3346d7/Data/936e2d4b20e3c5ffa82278ccf2be010c/DragProvider_c.js
+  ModuleFilePathRelCache: 026c683f-c6ad-5119-0ea5-6192383000ab/1e725f98aea07916c7f3ebe25a3346d7/Data/78bc6d102f8fa50b938904ecb12e3634/DragProvider.js
+  SourceMapFilePathRelCache: 026c683f-c6ad-5119-0ea5-6192383000ab/1e725f98aea07916c7f3ebe25a3346d7/Data/362af3f857305d51a58dc14c36d26f91/DragProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 1e725f98aea07916c7f3ebe25a3346d7
+  ScriptType: Module

@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    c2e443e0-20ae-48d8-beec-804df443d72e: f78a7ac3-6ce5-179a-192c-92ac16552cdc/21fea9b221966cd21e6b9e994c37e60d/Data/ruler.png
+  Assets:
+    - !<FileTexture/c2e443e0-20ae-48d8-beec-804df443d72e>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 811
+        Width: 64
+        Height: 64
+  SourceHash: 21fea9b221966cd21e6b9e994c37e60d
+  FileHash: 8e34a9996ec0a81af4e98a5f80e09dbf
+  NativePackageItems:
+    []

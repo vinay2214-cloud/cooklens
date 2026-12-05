@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 16ea10c8-5b3c-4deb-3546-3771f299a98f/85017df6129bc203ac72c9b449fde495/Data/936e2d4b20e3c5ffa82278ccf2be010c/Spatial_c.js
+  ModuleFilePathRelCache: 16ea10c8-5b3c-4deb-3546-3771f299a98f/85017df6129bc203ac72c9b449fde495/Data/c37e02165f32377b0d6d34cdcb30d849/Spatial.js
+  SourceMapFilePathRelCache: 16ea10c8-5b3c-4deb-3546-3771f299a98f/85017df6129bc203ac72c9b449fde495/Data/06b466703bc2fdf2535bb24ed712dd3f/Spatial.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 02b7fcec-d37e-4083-9576-6f705fa1c4a3
+  SourceHash: 85017df6129bc203ac72c9b449fde495
+  ScriptType: Module

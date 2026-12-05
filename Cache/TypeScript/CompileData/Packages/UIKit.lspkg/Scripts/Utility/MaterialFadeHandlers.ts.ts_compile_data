@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 314cc6a2-baad-7e92-f5e6-c9bad133a0e5/7204bae0fad80005c03f66b0ee3d7c7e/Data/936e2d4b20e3c5ffa82278ccf2be010c/MaterialFadeHandlers_c.js
+  ModuleFilePathRelCache: 314cc6a2-baad-7e92-f5e6-c9bad133a0e5/7204bae0fad80005c03f66b0ee3d7c7e/Data/fc2f794e44be6de4806ad1d4ece48bda/MaterialFadeHandlers.js
+  SourceMapFilePathRelCache: 314cc6a2-baad-7e92-f5e6-c9bad133a0e5/7204bae0fad80005c03f66b0ee3d7c7e/Data/4364fc1da70e61bcf245c77143746bd4/MaterialFadeHandlers.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 7204bae0fad80005c03f66b0ee3d7c7e
+  ScriptType: Module

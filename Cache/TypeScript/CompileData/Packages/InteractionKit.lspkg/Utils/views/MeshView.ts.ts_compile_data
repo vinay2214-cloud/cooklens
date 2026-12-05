@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 5a12585d-58d8-30f3-9231-de3bda892b22/3593db541504bf146a14a23bb9681478/Data/936e2d4b20e3c5ffa82278ccf2be010c/MeshView_c.js
+  ModuleFilePathRelCache: 5a12585d-58d8-30f3-9231-de3bda892b22/3593db541504bf146a14a23bb9681478/Data/566942b81bec65f098b1bd5a14fe164e/MeshView.js
+  SourceMapFilePathRelCache: 5a12585d-58d8-30f3-9231-de3bda892b22/3593db541504bf146a14a23bb9681478/Data/15a51b974c2eacd2259d4d0ca55e5d0d/MeshView.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6a835c78-74a9-4201-b4e6-b1dd5a786d66
+    - !<reference> 7a5eb07c-78a7-4475-9228-dd875379aef5
+    - !<reference> 02b7fcec-d37e-4083-9576-6f705fa1c4a3
+    - !<reference> adb50705-0403-4476-a192-8eb3a5b780d1
+  SourceHash: 3593db541504bf146a14a23bb9681478
+  ScriptType: Module

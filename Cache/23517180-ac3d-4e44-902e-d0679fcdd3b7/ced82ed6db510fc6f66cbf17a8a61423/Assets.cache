@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    571e33e5-9966-4560-8c76-be04a0990695: 23517180-ac3d-4e44-902e-d0679fcdd3b7/ced82ed6db510fc6f66cbf17a8a61423/Data/TriggerStartAudioTrack.wav
+  Assets:
+    - !<FileAudioTrack/571e33e5-9966-4560-8c76-be04a0990695>
+      PackagePath: ""
+  SourceHash: ced82ed6db510fc6f66cbf17a8a61423
+  FileHash: 824c17ae843b15ffcc47cfaeb620d407
+  NativePackageItems:
+    []

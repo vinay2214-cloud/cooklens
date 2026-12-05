@@ -1,0 +1,18 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: ee25e653-8ab9-2a97-6b2c-df4166c48fc1/7e18d460c7d00daa20e51b1984617770/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarItem_c.js
+  ModuleFilePathRelCache: ee25e653-8ab9-2a97-6b2c-df4166c48fc1/7e18d460c7d00daa20e51b1984617770/Data/22225f3bb2ecefd5e67a4de0b479f547/ToolbarItem.js
+  SourceMapFilePathRelCache: ee25e653-8ab9-2a97-6b2c-df4166c48fc1/7e18d460c7d00daa20e51b1984617770/Data/0cf1b0832f01a5c079958a332fd1455c/ToolbarItem.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> d8c963c2-20b4-4172-b52d-d32a975fad28
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 4af089fa-0837-4bba-888d-f12046ccf47b
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+  SourceHash: 7e18d460c7d00daa20e51b1984617770
+  ScriptType: Module

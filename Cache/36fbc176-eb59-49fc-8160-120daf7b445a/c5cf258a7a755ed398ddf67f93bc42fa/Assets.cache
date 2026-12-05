@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    96c53e95-b4a4-47cf-88e6-8e5742cc7ea8: 36fbc176-eb59-49fc-8160-120daf7b445a/c5cf258a7a755ed398ddf67f93bc42fa/Data/stopwatch.png
+  Assets:
+    - !<FileTexture/96c53e95-b4a4-47cf-88e6-8e5742cc7ea8>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 936
+        Width: 64
+        Height: 64
+  SourceHash: c5cf258a7a755ed398ddf67f93bc42fa
+  FileHash: c09d00ffa2b439c03d3ab2f73ebc5131
+  NativePackageItems:
+    []

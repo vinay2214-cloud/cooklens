@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    d3181354-9dbd-431e-869b-e0667249ea4f: bb807c20-520c-ca79-dd53-120de1660f86/d03d865d28f937f6630531570f234366/Data/cloud-sync.png
+  Assets:
+    - !<FileTexture/d3181354-9dbd-431e-869b-e0667249ea4f>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 949
+        Width: 64
+        Height: 64
+  SourceHash: d03d865d28f937f6630531570f234366
+  FileHash: 70fdb4f47c525f980dee2c4e947f281e
+  NativePackageItems:
+    []

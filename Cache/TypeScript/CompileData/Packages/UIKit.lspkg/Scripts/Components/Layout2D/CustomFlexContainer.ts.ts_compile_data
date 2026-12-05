@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 4be1c6fe-d394-abe9-3698-ad865e2732fe/418bfad1dc6334ad128e25eac03c7699/Data/936e2d4b20e3c5ffa82278ccf2be010c/CustomFlexContainer_c.js
+  ModuleFilePathRelCache: 4be1c6fe-d394-abe9-3698-ad865e2732fe/418bfad1dc6334ad128e25eac03c7699/Data/199b1253eef6f5a2ce6207323dfe8708/CustomFlexContainer.js
+  SourceMapFilePathRelCache: 4be1c6fe-d394-abe9-3698-ad865e2732fe/418bfad1dc6334ad128e25eac03c7699/Data/aede4aad45da1d5d20e259c9678bd8e5/CustomFlexContainer.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 83b09dd0-6dca-43db-be9e-1a7556a90196
+  SourceHash: 418bfad1dc6334ad128e25eac03c7699
+  ScriptType: Module

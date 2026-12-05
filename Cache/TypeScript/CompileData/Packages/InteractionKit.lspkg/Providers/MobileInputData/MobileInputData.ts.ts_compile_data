@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 029fb22b-393a-e7cc-b14a-62520fb6f884/483f0fa7bd02bb0e85a46e050b9ff158/Data/936e2d4b20e3c5ffa82278ccf2be010c/MobileInputData_c.js
+  ModuleFilePathRelCache: 029fb22b-393a-e7cc-b14a-62520fb6f884/483f0fa7bd02bb0e85a46e050b9ff158/Data/e1b01fce7e8c7868e84d00301717bd8d/MobileInputData.js
+  SourceMapFilePathRelCache: 029fb22b-393a-e7cc-b14a-62520fb6f884/483f0fa7bd02bb0e85a46e050b9ff158/Data/5e73cf9f005abcc22622cc1931b4d3fd/MobileInputData.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0c57ed2f-1eea-468a-b2c1-0e931f668e96
+    - !<reference> 2e9c01cd-cd8e-471e-a243-e5d0b96e7332
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 2db5369f-fb5e-4e88-a587-1a596a152921
+  SourceHash: 483f0fa7bd02bb0e85a46e050b9ff158
+  ScriptType: Module

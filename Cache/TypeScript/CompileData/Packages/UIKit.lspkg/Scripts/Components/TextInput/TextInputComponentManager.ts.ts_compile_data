@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 33d4240c-b6bf-5cc3-758d-a862f0882392/90b3a53198e1d26dcd99aedf2dc4d189/Data/936e2d4b20e3c5ffa82278ccf2be010c/TextInputComponentManager_c.js
+  ModuleFilePathRelCache: 33d4240c-b6bf-5cc3-758d-a862f0882392/90b3a53198e1d26dcd99aedf2dc4d189/Data/4b8b3dec4e7ca82ff2db05082abc405c/TextInputComponentManager.js
+  SourceMapFilePathRelCache: 33d4240c-b6bf-5cc3-758d-a862f0882392/90b3a53198e1d26dcd99aedf2dc4d189/Data/de9e7d90079e8ea47c0a574c5a68e18c/TextInputComponentManager.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2e9c01cd-cd8e-471e-a243-e5d0b96e7332
+    - !<reference> 7dd8182d-1be5-4cbb-b311-caa1ac599152
+    - !<reference> b850585c-7dbf-495b-a5ce-cfcf327a0601
+    - !<reference> e76d984c-0228-4dc7-a69b-e65cd7157c8a
+  SourceHash: 90b3a53198e1d26dcd99aedf2dc4d189
+  ScriptType: Module

@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    ced15099-9232-4e08-8ecd-6b4517e612e2: 8b58307c-5b63-2050-1545-8b3144273bea/9bd506ef0bdc930c1a2a7559d92a95ce/Data/moon.png
+  Assets:
+    - !<FileTexture/ced15099-9232-4e08-8ecd-6b4517e612e2>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 863
+        Width: 64
+        Height: 64
+  SourceHash: 9bd506ef0bdc930c1a2a7559d92a95ce
+  FileHash: 6d570d4fa171bafc7b03bdb3f2cba444
+  NativePackageItems:
+    []

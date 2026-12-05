@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 9770a83e-554b-dce4-056a-1fcfbd117a19/6957166df2ec76b99a4628ce15f9fb2e/Data/936e2d4b20e3c5ffa82278ccf2be010c/CursorDebugDraw_c.js
+  ModuleFilePathRelCache: 9770a83e-554b-dce4-056a-1fcfbd117a19/6957166df2ec76b99a4628ce15f9fb2e/Data/55ee6b8b5996d7d614f14fd69e7fdafc/CursorDebugDraw.js
+  SourceMapFilePathRelCache: 9770a83e-554b-dce4-056a-1fcfbd117a19/6957166df2ec76b99a4628ce15f9fb2e/Data/d237c6c8fad364ab031ec8223a3656e6/CursorDebugDraw.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 89710f9f-2627-4585-989a-fd8f7720dcad
+    - !<reference> 428e2175-0ba0-4355-9ee2-054c71689bae
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  SourceHash: 6957166df2ec76b99a4628ce15f9fb2e
+  ScriptType: Module

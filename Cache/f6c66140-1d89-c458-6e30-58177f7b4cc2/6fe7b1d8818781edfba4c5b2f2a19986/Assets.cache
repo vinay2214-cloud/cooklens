@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    2f4181c8-c7be-458c-8739-4c4a9962c537: f6c66140-1d89-c458-6e30-58177f7b4cc2/6fe7b1d8818781edfba4c5b2f2a19986/Data/loop-once.png
+  Assets:
+    - !<FileTexture/2f4181c8-c7be-458c-8739-4c4a9962c537>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 898
+        Width: 64
+        Height: 64
+  SourceHash: 6fe7b1d8818781edfba4c5b2f2a19986
+  FileHash: 2b86504772c42cfe7047c87c68ec22af
+  NativePackageItems:
+    []

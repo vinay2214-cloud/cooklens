@@ -1,0 +1,22 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 94317b8f-3794-cf1e-a4e1-b37b1e3ca5f3/ef514b6ccdc148048c375c56c2cb7889/Data/0cc439911fcd86c34b37d9ec72d56f87/ToolbarTextField_c.js
+  ModuleFilePathRelCache: 94317b8f-3794-cf1e-a4e1-b37b1e3ca5f3/ef514b6ccdc148048c375c56c2cb7889/Data/12160ce6a92f6fcf4a0299eafc751352/ToolbarTextField.js
+  SourceMapFilePathRelCache: 94317b8f-3794-cf1e-a4e1-b37b1e3ca5f3/ef514b6ccdc148048c375c56c2cb7889/Data/eacaf84862135e79d70b08e89cb9650b/ToolbarTextField.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> e76d984c-0228-4dc7-a69b-e65cd7157c8a
+    - !<reference> af79fabe-6fbd-46c3-8b98-0fd7b687282c
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+    - !<reference> ee2b4edd-54ac-4f39-8286-240d9badf622
+    - !<reference> b850585c-7dbf-495b-a5ce-cfcf327a0601
+    - !<reference> c8bd3a5c-5dfc-421f-bbd4-4ff21ed4f9ae
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+  SourceHash: ef514b6ccdc148048c375c56c2cb7889
+  ScriptType: Component

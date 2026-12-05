@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c912c51b-cb9b-18fe-dbfd-a29d1a4f7e63/8ca44c8b579fca3dfe0fcfb18dd3e849/Data/936e2d4b20e3c5ffa82278ccf2be010c/MotionTokens_c.js
+  ModuleFilePathRelCache: c912c51b-cb9b-18fe-dbfd-a29d1a4f7e63/8ca44c8b579fca3dfe0fcfb18dd3e849/Data/865e69e35a0920b3dd2647eb5ecba5dd/MotionTokens.js
+  SourceMapFilePathRelCache: c912c51b-cb9b-18fe-dbfd-a29d1a4f7e63/8ca44c8b579fca3dfe0fcfb18dd3e849/Data/3ad7751036906dae1d89319ecbfbe146/MotionTokens.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2b60dd8f-a058-4ee3-92ec-a692755296ff
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+    - !<reference> 6814cc1b-1801-4fd6-bea6-a2b39b4145be
+  SourceHash: 8ca44c8b579fca3dfe0fcfb18dd3e849
+  ScriptType: Module

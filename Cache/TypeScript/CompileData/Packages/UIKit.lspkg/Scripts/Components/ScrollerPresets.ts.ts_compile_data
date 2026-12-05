@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: bc11cf27-ee2c-454b-283e-6fcc92c26608/5ac6e27731d8f76d1e0f278051570ffe/Data/936e2d4b20e3c5ffa82278ccf2be010c/ScrollerPresets_c.js
+  ModuleFilePathRelCache: bc11cf27-ee2c-454b-283e-6fcc92c26608/5ac6e27731d8f76d1e0f278051570ffe/Data/0d05bfc54c8396ef89329d51fc9d71bf/ScrollerPresets.js
+  SourceMapFilePathRelCache: bc11cf27-ee2c-454b-283e-6fcc92c26608/5ac6e27731d8f76d1e0f278051570ffe/Data/362b041a26abce1d8b9337103e6e39ce/ScrollerPresets.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> a84421c9-a09c-40b7-af82-1365a75cdad7
+  SourceHash: 5ac6e27731d8f76d1e0f278051570ffe
+  ScriptType: Module

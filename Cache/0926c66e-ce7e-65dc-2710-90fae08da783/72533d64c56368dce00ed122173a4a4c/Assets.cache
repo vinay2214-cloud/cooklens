@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    bb907161-7548-4b7b-b2a8-a1da311d9690: 0926c66e-ce7e-65dc-2710-90fae08da783/72533d64c56368dce00ed122173a4a4c/Data/incognito.png
+  Assets:
+    - !<FileTexture/bb907161-7548-4b7b-b2a8-a1da311d9690>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 903
+        Width: 64
+        Height: 64
+  SourceHash: 72533d64c56368dce00ed122173a4a4c
+  FileHash: 049ff2bdc66c4cfe411e8b01cc743261
+  NativePackageItems:
+    []

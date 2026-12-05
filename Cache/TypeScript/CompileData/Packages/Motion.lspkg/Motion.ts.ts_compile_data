@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 98361a50-00ef-f9f3-7635-3196cabb655e/fc181ee1bdc3f68797e0b16fcc4a1e94/Data/936e2d4b20e3c5ffa82278ccf2be010c/Motion_c.js
+  ModuleFilePathRelCache: 98361a50-00ef-f9f3-7635-3196cabb655e/fc181ee1bdc3f68797e0b16fcc4a1e94/Data/bc905aed8103aeaa5b3eeaf3bc19d934/Motion.js
+  SourceMapFilePathRelCache: 98361a50-00ef-f9f3-7635-3196cabb655e/fc181ee1bdc3f68797e0b16fcc4a1e94/Data/ae6f0ec2a0e4e189c0906a9db1a41a6d/Motion.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> a46a75fc-35ad-4440-8128-604f9f3045b7
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+    - !<reference> 05eb2c6e-6df7-4671-83b6-8446e34fb6f9
+    - !<reference> e2955f19-31b9-49fd-a0cc-8fc61b9b171d
+  SourceHash: fc181ee1bdc3f68797e0b16fcc4a1e94
+  ScriptType: Module

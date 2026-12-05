@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    3d42d6c3-b3d1-4fe7-ab7f-9759cbe20975: 3bf03ed9-e2a5-7602-d9fe-a8dbc75f2ef0/070120c37610e49e232b1bee8b6748dc/Data/push-pin.png
+  Assets:
+    - !<FileTexture/3d42d6c3-b3d1-4fe7-ab7f-9759cbe20975>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 753
+        Width: 64
+        Height: 64
+  SourceHash: 070120c37610e49e232b1bee8b6748dc
+  FileHash: dc60b8e7dede6b6dce338be24b1532ef
+  NativePackageItems:
+    []

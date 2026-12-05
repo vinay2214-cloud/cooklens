@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 573f9cc3-479a-127a-cc2e-d27453fa9dc1/db4d59737aac85fe0f9459ce8bfec865/Data/936e2d4b20e3c5ffa82278ccf2be010c/LogLevel_c.js
+  ModuleFilePathRelCache: 573f9cc3-479a-127a-cc2e-d27453fa9dc1/db4d59737aac85fe0f9459ce8bfec865/Data/18172cb9edcddcbdd4045d4d49dd98d8/LogLevel.js
+  SourceMapFilePathRelCache: 573f9cc3-479a-127a-cc2e-d27453fa9dc1/db4d59737aac85fe0f9459ce8bfec865/Data/6b4a8d7b533fa7fbb23f3ae09d8f5e47/LogLevel.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: db4d59737aac85fe0f9459ce8bfec865
+  ScriptType: Module

@@ -1,0 +1,36 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 608dd37e-a267-64eb-f684-76c67c3600e6/ab53e3312f868d9022abe08d3cfc30f2/Data/936e2d4b20e3c5ffa82278ccf2be010c/BaseTextInputComponent_c.js
+  ModuleFilePathRelCache: 608dd37e-a267-64eb-f684-76c67c3600e6/ab53e3312f868d9022abe08d3cfc30f2/Data/91f5f4a89e8a93314cb7796960d86db1/BaseTextInputComponent.js
+  SourceMapFilePathRelCache: 608dd37e-a267-64eb-f684-76c67c3600e6/ab53e3312f868d9022abe08d3cfc30f2/Data/a00ab6688c38bc0ac586dbf729182339/BaseTextInputComponent.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 1739fc36-a344-4263-b87d-2c9bc1c878fb
+    - !<reference> 257a2f88-2be8-40d8-ab18-b15bf2bf4372
+    - !<reference> 25bb7e9e-56fe-45cb-86da-e24df4462732
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+    - !<reference> b8d45244-462f-41ca-98f6-05dc8b889f08
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 3b46d829-f6db-432a-914c-3551904d3994
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> 3db67188-699a-4ba5-8520-1f4f00cb31ce
+    - !<reference> 0f83c039-875c-40ae-b12f-6e85954d00c9
+    - !<reference> e76d984c-0228-4dc7-a69b-e65cd7157c8a
+    - !<reference> 9e20985a-9b2c-4007-9cda-12b75bf90fae
+    - !<reference> 8613b906-adb4-433e-9103-6fe3a1a6f442
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> f8b8eec9-cf67-4c91-860b-91ab6700c299
+    - !<reference> aec738a7-9fd1-478e-a9d8-5d08fd30720b
+  SourceHash: ab53e3312f868d9022abe08d3cfc30f2
+  ScriptType: Module

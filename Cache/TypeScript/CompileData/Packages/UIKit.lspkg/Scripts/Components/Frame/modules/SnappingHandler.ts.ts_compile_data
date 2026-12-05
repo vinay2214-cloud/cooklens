@@ -1,0 +1,26 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3ba2732d-a94b-4a1d-8c49-7ea65c60e987/50952519228db178517e4413139a54fa/Data/936e2d4b20e3c5ffa82278ccf2be010c/SnappingHandler_c.js
+  ModuleFilePathRelCache: 3ba2732d-a94b-4a1d-8c49-7ea65c60e987/50952519228db178517e4413139a54fa/Data/dfbeac230eca0d4350ba61f83458ff5f/SnappingHandler.js
+  SourceMapFilePathRelCache: 3ba2732d-a94b-4a1d-8c49-7ea65c60e987/50952519228db178517e4413139a54fa/Data/7b61b4d47d2a5e4c1461076bae87fd14/SnappingHandler.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 1f2a542f-ff59-43f6-899a-8111d5a36056
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 69634732-79d2-4160-a816-ad44e4e36798
+    - !<reference> 6a835c78-74a9-4201-b4e6-b1dd5a786d66
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 3b46d829-f6db-432a-914c-3551904d3994
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+    - !<reference> 312b82b6-c537-4361-ab52-e61850275188
+  SourceHash: 50952519228db178517e4413139a54fa
+  ScriptType: Module

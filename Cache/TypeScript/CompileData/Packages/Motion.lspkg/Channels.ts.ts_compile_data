@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 7e08035b-60c7-dc18-1857-5dd3181df8ec/288159a226ece485c3b58676551ef887/Data/936e2d4b20e3c5ffa82278ccf2be010c/Channels_c.js
+  ModuleFilePathRelCache: 7e08035b-60c7-dc18-1857-5dd3181df8ec/288159a226ece485c3b58676551ef887/Data/ac9c6dbf4ea10c0a7be911797dc48223/Channels.js
+  SourceMapFilePathRelCache: 7e08035b-60c7-dc18-1857-5dd3181df8ec/288159a226ece485c3b58676551ef887/Data/5ff73d879dbfb311a0d8d881dd2f24da/Channels.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+  SourceHash: 288159a226ece485c3b58676551ef887
+  ScriptType: Module

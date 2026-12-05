@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a3afca0d-d27c-6208-e19f-e57c97585d21/138ec4466c3540901ce1e3220fccfb71/Data/936e2d4b20e3c5ffa82278ccf2be010c/Toggleable_c.js
+  ModuleFilePathRelCache: a3afca0d-d27c-6208-e19f-e57c97585d21/138ec4466c3540901ce1e3220fccfb71/Data/df818a505fa09c192f42bf62b52a3e65/Toggleable.js
+  SourceMapFilePathRelCache: a3afca0d-d27c-6208-e19f-e57c97585d21/138ec4466c3540901ce1e3220fccfb71/Data/9174789f15a7a334379ce6a30649c767/Toggleable.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: 138ec4466c3540901ce1e3220fccfb71
+  ScriptType: Module

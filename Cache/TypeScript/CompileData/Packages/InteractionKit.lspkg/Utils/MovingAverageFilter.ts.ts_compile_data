@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 5ffca795-f633-13af-6fa6-36c8ca7aca30/8ef83d6795bb1eaf6c810367b784b8e5/Data/936e2d4b20e3c5ffa82278ccf2be010c/MovingAverageFilter_c.js
+  ModuleFilePathRelCache: 5ffca795-f633-13af-6fa6-36c8ca7aca30/8ef83d6795bb1eaf6c810367b784b8e5/Data/f7f3af3437c851ae69116d45b6e34f46/MovingAverageFilter.js
+  SourceMapFilePathRelCache: 5ffca795-f633-13af-6fa6-36c8ca7aca30/8ef83d6795bb1eaf6c810367b784b8e5/Data/ce54586f9ced9941a8415c07ed682ef7/MovingAverageFilter.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 7f060c0c-3b4e-42e2-93f3-3ea96fb7d914
+  SourceHash: 8ef83d6795bb1eaf6c810367b784b8e5
+  ScriptType: Module

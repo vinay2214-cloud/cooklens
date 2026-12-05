@@ -1,0 +1,384 @@
+//SG_REFLECTION_BEGIN(200)
+//attribute vec4 boneData 5
+//attribute vec3 blendShape0Pos 6
+//attribute vec3 blendShape0Normal 12
+//attribute vec3 blendShape1Pos 7
+//attribute vec3 blendShape1Normal 13
+//attribute vec3 blendShape2Pos 8
+//attribute vec3 blendShape2Normal 14
+//attribute vec3 blendShape3Pos 9
+//attribute vec3 blendShape4Pos 10
+//attribute vec3 blendShape5Pos 11
+//attribute vec4 position 0
+//attribute vec3 normal 1
+//attribute vec4 tangent 2
+//attribute vec2 texture0 3
+//attribute vec2 texture1 4
+//attribute vec4 color 18
+//output vec4 sc_FragData0 0
+//output uvec4 sc_RayTracingPositionAndMask 0
+//output uvec4 sc_RayTracingNormalAndMore 1
+//sampler sampler InnerEdgeTexSmpSC 0:31
+//sampler sampler backCapTexSmpSC 0:32
+//sampler sampler frontCapTexSmpSC 0:33
+//sampler sampler intensityTextureSmpSC 0:34
+//sampler sampler outerEdgeTexSmpSC 0:35
+//sampler sampler sc_EnvmapDiffuseSmpSC 0:36
+//sampler sampler sc_EnvmapSpecularSmpSC 0:37
+//sampler sampler sc_RayTracingGlobalIlluminationSmpSC 0:39
+//sampler sampler sc_RayTracingHitCasterIdAndBarycentricSmpSC 0:40
+//sampler sampler sc_RayTracingRayDirectionSmpSC 0:41
+//sampler sampler sc_RayTracingReflectionsSmpSC 0:42
+//sampler sampler sc_RayTracingShadowsSmpSC 0:43
+//sampler sampler sc_SSAOTextureSmpSC 0:44
+//sampler sampler sc_ScreenTextureSmpSC 0:45
+//sampler sampler sc_ShadowTextureSmpSC 0:48
+//sampler sampler sc_SpecularCubemapSmpSC 0:49
+//sampler samplerShadow sc_ShadowMapTextureSmpSC 0:47
+//texture texture2D InnerEdgeTex 0:4:0:31
+//texture texture2D backCapTex 0:5:0:32
+//texture texture2D frontCapTex 0:6:0:33
+//texture texture2D intensityTexture 0:7:0:34
+//texture texture2D outerEdgeTex 0:8:0:35
+//texture texture2D sc_EnvmapDiffuse 0:9:0:36
+//texture texture2D sc_EnvmapSpecular 0:10:0:37
+//texture texture2D sc_RayTracingGlobalIllumination 0:19:0:39
+//texture utexture2D sc_RayTracingHitCasterIdAndBarycentric 0:20:0:40
+//texture texture2D sc_RayTracingRayDirection 0:21:0:41
+//texture texture2D sc_RayTracingReflections 0:22:0:42
+//texture texture2D sc_RayTracingShadows 0:23:0:43
+//texture texture2D sc_SSAOTexture 0:24:0:44
+//texture texture2D sc_ScreenTexture 0:25:0:45
+//texture texture2D sc_ShadowMapTexture 0:27:0:47
+//texture texture2D sc_ShadowTexture 0:28:0:48
+//texture textureCube sc_SpecularCubemap 0:29:0:49
+//ubo float sc_BonesUBO 2:6:96  {
+//sc_Bone_t sc_Bones 0:[1]:96
+//float4 sc_Bones.boneMatrix 0:[3]:16
+//float4 sc_Bones.normalMatrix 48:[3]:16
+//}
+//ubo float sc_CameraUBO 1:1:1920  {
+//float4 sc_Time 0
+//float4 sc_UniformConstants 16
+//float4x4 sc_ViewProjectionMatrixArray 32:[4]:64
+//float4x4 sc_ProjectionMatrixArray 544:[4]:64
+//float4x4 sc_ViewMatrixArray 1056:[4]:64
+//float4x4 sc_PrevFrameViewProjectionMatrixArray 1568:[4]:64
+//float4 sc_CurrentRenderTargetDims 1824
+//float4 sc_StereoClipPlanes 1856:[2]:16
+//sc_Camera_t sc_Camera 1888
+//float3 sc_Camera.position 0
+//float sc_Camera.aspect 16
+//float2 sc_Camera.clipPlanes 24
+//}
+//ubo float sc_DrawCallUBO 2:3:320  {
+//float4x4 sc_ModelMatrix 0
+//float4x4 sc_ModelMatrixInverse 64
+//float3x3 sc_NormalMatrix 128
+//float sc_ShadowDensity 176
+//float4 sc_ShadowColor 192
+//float4x4 sc_ProjectorMatrix 208
+//float4 weights0 272
+//float4 weights1 288
+//int sc_ViewMask 304
+//}
+//ubo float sc_LightingUBO 1:0:1536  {
+//sc_PointLight_t sc_PointLights 0:[5]:80
+//float sc_PointLights.falloffRangeSqr 0
+//float sc_PointLights.falloffRangeNegInvSqrSqr 4
+//float sc_PointLights.angleScale 8
+//float sc_PointLights.angleOffset 12
+//float3 sc_PointLights.direction 16
+//float3 sc_PointLights.position 32
+//float4 sc_PointLights.color 48
+//int sc_PointLights.shadowMapParamsIndex 64
+//sc_DirectionalLight_t sc_DirectionalLights 400:[3]:48
+//float3 sc_DirectionalLights.direction 0
+//float4 sc_DirectionalLights.color 16
+//int sc_DirectionalLights.shadowMapParamsIndex 32
+//sc_AmbientLight_t sc_AmbientLights 544:[3]:32
+//float3 sc_AmbientLights.color 0
+//float sc_AmbientLights.intensity 16
+//sc_LightEstimationData_t sc_LightEstimationData 640
+//sc_SphericalGaussianLight_t sc_LightEstimationData.sg 0:[12]:48
+//float3 sc_LightEstimationData.sg.color 0
+//float sc_LightEstimationData.sg.sharpness 16
+//float3 sc_LightEstimationData.sg.axis 32
+//float3 sc_LightEstimationData.ambientLight 576
+//float3 sc_EnvmapRotation 1232
+//float2 sc_EnvmapRotationSinCos 1248
+//float sc_EnvmapExposure 1256
+//float3 sc_Sh 1264:[9]:16
+//float sc_ShIntensity 1408
+//float4 sc_EnvmapDiffuseSize 1424
+//float4 sc_EnvmapSpecularSize 1472
+//}
+//ubo int sc_RTCasterUBO 2:5:80  {
+//uint4 sc_RayTracingCasterConfiguration 0
+//uint4 sc_RayTracingCasterOffsetPNTC 16
+//uint4 sc_RayTracingCasterOffsetTexture 32
+//uint4 sc_RayTracingCasterFormatPNTC 48
+//uint4 sc_RayTracingCasterFormatTexture 64
+//}
+//ubo int sc_RTReceiverUBO 2:4:80  {
+//int sc_RayTracingReceiverEffectsMask 0
+//float3 sc_RayTracingOriginScale 16
+//uint sc_RayTracingReceiverMask 32
+//float3 sc_RayTracingOriginOffset 48
+//uint sc_RayTracingReceiverId 64
+//}
+//ubo float UserUniforms 0:3:1824  {
+//ShadowMapParams_t sc_ShadowMapParams 0:[1]:192
+//float4x4 sc_ShadowMapParams.params 0
+//float4x4 sc_ShadowMapParams.lightSpaceMatrix 64
+//float4x4 sc_ShadowMapParams.invLightSpaceMatrix 128
+//float2 sc_TAAJitterOffset 192
+//float4x4 sc_PrevFrameModelMatrix 208
+//float4 sc_ShadowMapTextureSize 272
+//float4 voxelization_params_0 288
+//float4 voxelization_params_frustum_lrbt 304
+//float4 voxelization_params_frustum_nf 320
+//float3 voxelization_params_camera_pos 336
+//float4x4 sc_ModelMatrixVoxelization 352
+//float correctedIntensity 416
+//float3x3 intensityTextureTransform 432
+//float4 intensityTextureUvMinMax 480
+//float4 intensityTextureBorderColor 496
+//int PreviewEnabled 512
+//float alphaTestThreshold 516
+//float3x3 backCapTexTransform 528
+//float4 backCapTexUvMinMax 576
+//float4 backCapTexBorderColor 592
+//float2 backCapTexScale 608
+//float2 backCapTexOffset 616
+//float4 backCapStartingColor 624
+//float4 backCapEndingColor 640
+//float backCapGradientRamp 656
+//float backCapMetallic 660
+//float backCapRoughness 664
+//float3x3 frontCapTexTransform 672
+//float4 frontCapTexUvMinMax 720
+//float4 frontCapTexBorderColor 736
+//float2 frontCapTexScale 752
+//float2 frontCapTexOffset 760
+//float4 frontCapStartingColor 768
+//float4 frontCapEndingColor 784
+//float frontCapGradientRamp 800
+//float frontCapMetallic 804
+//float frontCapRoughness 808
+//float3x3 outerEdgeTexTransform 816
+//float4 outerEdgeTexUvMinMax 864
+//float4 outerEdgeTexBorderColor 880
+//float2 outerEdgeTexScale 896
+//float2 outerEdgeTexOffset 904
+//float4 outerEdgeStartingColor 912
+//float4 outerEdgeEndingColor 928
+//float outerEdgeGradientRamp 944
+//float outerEdgeMetallic 948
+//float outerRoughness 952
+//float3x3 InnerEdgeTexTransform 960
+//float4 InnerEdgeTexUvMinMax 1008
+//float4 InnerEdgeTexBorderColor 1024
+//float2 InnerEdgeTexScale 1040
+//float2 InnerEdgeTexOffset 1048
+//float4 InnerEdgeStartingColor 1056
+//float4 InnerEdgeEndingColor 1072
+//float InnerEdgeGradientRamp 1088
+//float InnerEdgeMetallic 1092
+//float InnerEdgeRoughness 1096
+//float Port_Input0_N143 1100
+//float Port_Input1_N143 1104
+//float Port_RangeMinA_N132 1108
+//float Port_RangeMaxA_N132 1112
+//float Port_RangeMinB_N132 1116
+//float Port_RangeMaxB_N132 1120
+//float2 Port_Import_N133 1128
+//float2 Port_Center_N134 1136
+//float2 Port_Import_N135 1144
+//float Port_RangeMinA_N164 1152
+//float Port_RangeMaxA_N164 1156
+//float Port_RangeMinB_N164 1160
+//float Port_RangeMaxB_N164 1164
+//float Port_Input1_N142 1168
+//float Port_Input2_N142 1172
+//float4 Port_Default_N146 1184
+//float Port_Opacity_N149 1200
+//float3 Port_Emissive_N149 1232
+//float3 Port_AO_N149 1248
+//float3 Port_SpecularAO_N149 1264
+//float Port_Input0_N112 1280
+//float Port_Input1_N112 1284
+//float Port_RangeMinA_N101 1288
+//float Port_RangeMaxA_N101 1292
+//float Port_RangeMinB_N101 1296
+//float Port_RangeMaxB_N101 1300
+//float2 Port_Import_N102 1304
+//float2 Port_Center_N103 1312
+//float2 Port_Import_N104 1320
+//float Port_RangeMinA_N160 1328
+//float Port_RangeMaxA_N160 1332
+//float Port_RangeMinB_N160 1336
+//float Port_RangeMaxB_N160 1340
+//float Port_Input1_N111 1344
+//float Port_Input2_N111 1348
+//float4 Port_Default_N010 1360
+//float Port_Opacity_N118 1376
+//float3 Port_Emissive_N118 1408
+//float3 Port_AO_N118 1424
+//float3 Port_SpecularAO_N118 1440
+//float Port_Input1_N054 1456
+//float Port_Input0_N066 1460
+//float Port_Input1_N066 1464
+//float Port_RangeMinA_N033 1468
+//float Port_RangeMaxA_N033 1472
+//float Port_RangeMinB_N033 1476
+//float Port_RangeMaxB_N033 1480
+//float2 Port_Import_N017 1488
+//float2 Port_Center_N047 1496
+//float2 Port_Import_N058 1504
+//float Port_RangeMinA_N153 1512
+//float Port_RangeMaxA_N153 1516
+//float Port_RangeMinB_N153 1520
+//float Port_RangeMaxB_N153 1524
+//float Port_Input1_N065 1528
+//float Port_Input2_N065 1532
+//float4 Port_Default_N046 1536
+//float Port_Opacity_N057 1552
+//float3 Port_Emissive_N057 1584
+//float3 Port_AO_N057 1600
+//float3 Port_SpecularAO_N057 1616
+//float Port_Input0_N035 1632
+//float Port_Input1_N035 1636
+//float Port_RangeMinA_N023 1640
+//float Port_RangeMaxA_N023 1644
+//float Port_RangeMinB_N023 1648
+//float Port_RangeMaxB_N023 1652
+//float2 Port_Import_N024 1656
+//float2 Port_Center_N025 1664
+//float2 Port_Import_N026 1672
+//float Port_RangeMinA_N155 1680
+//float Port_RangeMaxA_N155 1684
+//float Port_RangeMinB_N155 1688
+//float Port_RangeMaxB_N155 1692
+//float Port_Input1_N034 1696
+//float Port_Input2_N034 1700
+//float4 Port_Default_N077 1712
+//float Port_Opacity_N080 1728
+//float3 Port_Emissive_N080 1760
+//float3 Port_AO_N080 1776
+//float3 Port_SpecularAO_N080 1792
+//float Port_Input1_N043 1808
+//float Port_Input1_N014 1812
+//float depthRef 1816
+//}
+//ssbo int sc_RayTracingCasterIndexBuffer 0:0:4  {
+//uint sc_RayTracingCasterTriangles 0:[1]:4
+//}
+//ssbo float sc_RayTracingCasterNonAnimatedVertexBuffer 0:2:4  {
+//float sc_RayTracingCasterNonAnimatedVertices 0:[1]:4
+//}
+//ssbo float sc_RayTracingCasterVertexBuffer 0:1:4  {
+//float sc_RayTracingCasterVertices 0:[1]:4
+//}
+//spec_const bool ENABLE_STIPPLE_PATTERN_TEST 0 0
+//spec_const bool InnerEdgeTexHasSwappedViews 1 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_InnerEdgeTex 2 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_backCapTex 3 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_frontCapTex 4 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_intensityTexture 5 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_outerEdgeTex 6 0
+//spec_const bool SC_USE_UV_MIN_MAX_InnerEdgeTex 7 0
+//spec_const bool SC_USE_UV_MIN_MAX_backCapTex 8 0
+//spec_const bool SC_USE_UV_MIN_MAX_frontCapTex 9 0
+//spec_const bool SC_USE_UV_MIN_MAX_intensityTexture 10 0
+//spec_const bool SC_USE_UV_MIN_MAX_outerEdgeTex 11 0
+//spec_const bool SC_USE_UV_TRANSFORM_InnerEdgeTex 12 0
+//spec_const bool SC_USE_UV_TRANSFORM_backCapTex 13 0
+//spec_const bool SC_USE_UV_TRANSFORM_frontCapTex 14 0
+//spec_const bool SC_USE_UV_TRANSFORM_intensityTexture 15 0
+//spec_const bool SC_USE_UV_TRANSFORM_outerEdgeTex 16 0
+//spec_const bool backCapPBR 17 0
+//spec_const bool backCapTexHasSwappedViews 18 0
+//spec_const bool frontCapPBR 19 0
+//spec_const bool frontCapTexHasSwappedViews 20 0
+//spec_const bool innerEdgePBR 21 0
+//spec_const bool intensityTextureHasSwappedViews 22 0
+//spec_const bool outerEdgePBR 23 0
+//spec_const bool outerEdgeTexHasSwappedViews 24 0
+//spec_const bool sc_BlendMode_Custom 25 0
+//spec_const bool sc_DepthOnly 26 0
+//spec_const bool sc_EnvmapDiffuseHasSwappedViews 27 0
+//spec_const bool sc_EnvmapSpecularHasSwappedViews 28 0
+//spec_const bool sc_FramebufferFetch 29 0
+//spec_const bool sc_HasDiffuseEnvmap 30 0
+//spec_const bool sc_HasSpecularCubemap 31 0
+//spec_const bool sc_IsEditor 32 0
+//spec_const bool sc_LightEstimation 33 0
+//spec_const bool sc_MotionVectorsPass 34 0
+//spec_const bool sc_OutputBounds 35 0
+//spec_const bool sc_ProjectiveShadowsCaster 36 0
+//spec_const bool sc_ProjectiveShadowsReceiver 37 0
+//spec_const bool sc_RayTracingCasterForceOpaque 38 0
+//spec_const bool sc_RayTracingGlobalIlluminationHasSwappedViews 39 0
+//spec_const bool sc_RayTracingReflectionsHasSwappedViews 40 0
+//spec_const bool sc_RayTracingShadowsHasSwappedViews 41 0
+//spec_const bool sc_RenderAlphaToColor 42 0
+//spec_const bool sc_SSAOEnabled 43 0
+//spec_const bool sc_ScreenTextureHasSwappedViews 44 0
+//spec_const bool sc_ShadowMapHardwarePCF 45 0
+//spec_const bool sc_ShadowMapIsRandomSampling 46 0
+//spec_const bool sc_ShadowMapIsSoftShadow 47 0
+//spec_const bool sc_ShadowMapReceiver 48 0
+//spec_const bool sc_TAAEnabled 49 0
+//spec_const bool sc_VertexBlendingUseNormals 50 0
+//spec_const bool sc_VertexBlending 51 0
+//spec_const bool sc_Voxelization 52 0
+//spec_const int DROPLIST_BACK_CAP_MODE 53 0
+//spec_const int DROPLIST_FRONT_CAP_MODE 54 0
+//spec_const int DROPLIST_INNER_EDGE_MODE 55 0
+//spec_const int DROPLIST_OUTER_EDGE_MODE 56 0
+//spec_const int InnerEdgeTexLayout 57 0
+//spec_const int SC_DEVICE_CLASS 58 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_InnerEdgeTex 59 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_backCapTex 60 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_frontCapTex 61 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_intensityTexture 62 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_outerEdgeTex 63 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_InnerEdgeTex 64 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_backCapTex 65 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_frontCapTex 66 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_intensityTexture 67 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_outerEdgeTex 68 -1
+//spec_const int backCapTexLayout 69 0
+//spec_const int frontCapTexLayout 70 0
+//spec_const int intensityTextureLayout 71 0
+//spec_const int outerEdgeTexLayout 72 0
+//spec_const int sc_AmbientLightMode0 73 0
+//spec_const int sc_AmbientLightMode1 74 0
+//spec_const int sc_AmbientLightMode2 75 0
+//spec_const int sc_AmbientLightMode_Constant 76 0
+//spec_const int sc_AmbientLightMode_EnvironmentMap 77 0
+//spec_const int sc_AmbientLightMode_FromCamera 78 0
+//spec_const int sc_AmbientLightMode_SphericalHarmonics 79 0
+//spec_const int sc_AmbientLightsCount 80 0
+//spec_const int sc_BlendMode 81 0
+//spec_const int sc_DepthBufferMode 82 0
+//spec_const int sc_DirectionalLightsCount 83 0
+//spec_const int sc_EnvLightMode 84 0
+//spec_const int sc_EnvmapDiffuseLayout 85 0
+//spec_const int sc_EnvmapSpecularLayout 86 0
+//spec_const int sc_LightEstimationSGCount 87 0
+//spec_const int sc_PointLightsCount 88 0
+//spec_const int sc_RayTracingGlobalIlluminationLayout 89 0
+//spec_const int sc_RayTracingReflectionsLayout 90 0
+//spec_const int sc_RayTracingShadowsLayout 91 0
+//spec_const int sc_RenderingSpace 92 -1
+//spec_const int sc_ScreenTextureLayout 93 0
+//spec_const int sc_ShaderCacheConstant 94 0
+//spec_const int sc_ShadowMapSampleCount 95 16
+//spec_const int sc_SimulatedShadingRate 96 0
+//spec_const int sc_SkinBonesCount 97 0
+//spec_const int sc_SoftwareBlendMode 98 0
+//spec_const int sc_StereoRenderingMode 99 0
+//spec_const int sc_StereoRendering_IsClipDistanceEnabled 100 0
+//SG_REFLECTION_END

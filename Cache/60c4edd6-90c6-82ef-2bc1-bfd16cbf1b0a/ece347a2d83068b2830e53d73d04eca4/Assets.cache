@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    61991631-6e2b-4bc4-8799-8c2eaef15b66: 60c4edd6-90c6-82ef-2bc1-bfd16cbf1b0a/ece347a2d83068b2830e53d73d04eca4/Data/user-unknown.png
+  Assets:
+    - !<FileTexture/61991631-6e2b-4bc4-8799-8c2eaef15b66>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1163
+        Width: 64
+        Height: 64
+  SourceHash: ece347a2d83068b2830e53d73d04eca4
+  FileHash: dd32ef212c7301fa365660848bdcfcd4
+  NativePackageItems:
+    []

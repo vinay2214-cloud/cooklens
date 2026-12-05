@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 0104bc39-6f70-94bb-86c2-067963e2a184/c2e5ec8c6ba63c78bfdc3321bd6ef3b1/Data/936e2d4b20e3c5ffa82278ccf2be010c/CursorVisualStatePublisher_c.js
+  ModuleFilePathRelCache: 0104bc39-6f70-94bb-86c2-067963e2a184/c2e5ec8c6ba63c78bfdc3321bd6ef3b1/Data/c09fe7ad2cea6ab4bfd737186a30bcac/CursorVisualStatePublisher.js
+  SourceMapFilePathRelCache: 0104bc39-6f70-94bb-86c2-067963e2a184/c2e5ec8c6ba63c78bfdc3321bd6ef3b1/Data/7d96080ecd054306b94bc5cc53d71025/CursorVisualStatePublisher.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e5f74e85-df79-4c16-bfa5-27b254fc3132
+    - !<reference> 6c262a93-b5bb-40e1-a009-8ed619f861bf
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: c2e5ec8c6ba63c78bfdc3321bd6ef3b1
+  ScriptType: Module

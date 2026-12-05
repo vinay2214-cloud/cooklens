@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a0eda3b4-22b4-e63c-fd5b-227379442837/101fc98ec0edcf06215f9d3f31379f8c/Data/936e2d4b20e3c5ffa82278ccf2be010c/CalendarUtilities_c.js
+  ModuleFilePathRelCache: a0eda3b4-22b4-e63c-fd5b-227379442837/101fc98ec0edcf06215f9d3f31379f8c/Data/ae021f8c7585ca70aa59e4945d1205f1/CalendarUtilities.js
+  SourceMapFilePathRelCache: a0eda3b4-22b4-e63c-fd5b-227379442837/101fc98ec0edcf06215f9d3f31379f8c/Data/e08329b5d55f497a5969cc6ac56c8fee/CalendarUtilities.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> c74eb6f4-6231-44ee-8336-d4d1f802da42
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+  SourceHash: 101fc98ec0edcf06215f9d3f31379f8c
+  ScriptType: Module

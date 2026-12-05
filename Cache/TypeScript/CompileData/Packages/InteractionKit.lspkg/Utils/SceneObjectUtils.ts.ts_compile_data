@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a18296ae-f97b-5bbf-2bb6-bb8fdf679f9f/1d2e7944e71dd687e6b361378fdb93f5/Data/936e2d4b20e3c5ffa82278ccf2be010c/SceneObjectUtils_c.js
+  ModuleFilePathRelCache: a18296ae-f97b-5bbf-2bb6-bb8fdf679f9f/1d2e7944e71dd687e6b361378fdb93f5/Data/146deb42d950972dbcbf2f3c4435ac6b/SceneObjectUtils.js
+  SourceMapFilePathRelCache: a18296ae-f97b-5bbf-2bb6-bb8fdf679f9f/1d2e7944e71dd687e6b361378fdb93f5/Data/5eb5b803b75904a219edae2b9640ecf1/SceneObjectUtils.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 1d2e7944e71dd687e6b361378fdb93f5
+  ScriptType: Module

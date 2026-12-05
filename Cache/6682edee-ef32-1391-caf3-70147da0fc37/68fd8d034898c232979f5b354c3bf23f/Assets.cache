@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    162e69fd-e53b-45f1-87d8-097a7d07b0fa: 6682edee-ef32-1391-caf3-70147da0fc37/68fd8d034898c232979f5b354c3bf23f/Data/toggles.png
+  Assets:
+    - !<FileTexture/162e69fd-e53b-45f1-87d8-097a7d07b0fa>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 838
+        Width: 64
+        Height: 64
+  SourceHash: 68fd8d034898c232979f5b354c3bf23f
+  FileHash: e6fc965e6cdd28511e9dd5481a355876
+  NativePackageItems:
+    []

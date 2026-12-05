@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 7ec8ae9b-f665-8463-fdb2-e038b6aab3bd/16ad7552369cf39cf647ef1aba9b680e/Data/936e2d4b20e3c5ffa82278ccf2be010c/KeyboardTrackingFocusFrameSource_c.js
+  ModuleFilePathRelCache: 7ec8ae9b-f665-8463-fdb2-e038b6aab3bd/16ad7552369cf39cf647ef1aba9b680e/Data/317d3fccae27fd90ff547bed76c9f3a7/KeyboardTrackingFocusFrameSource.js
+  SourceMapFilePathRelCache: 7ec8ae9b-f665-8463-fdb2-e038b6aab3bd/16ad7552369cf39cf647ef1aba9b680e/Data/2a27f554655e49865b81f3653de7f834/KeyboardTrackingFocusFrameSource.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2e9c01cd-cd8e-471e-a243-e5d0b96e7332
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 3c216698-3677-462f-a85c-2c16aef3ed82
+    - !<reference> 86f5901c-5011-49fc-99c0-30edb1442704
+  SourceHash: 16ad7552369cf39cf647ef1aba9b680e
+  ScriptType: Module

@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 76df6479-339e-8a71-5acf-dbbdf02fc62b/17d529e4df0f080e03251b0c917a7b9e/Data/936e2d4b20e3c5ffa82278ccf2be010c/FrameButtonSettings_c.js
+  ModuleFilePathRelCache: 76df6479-339e-8a71-5acf-dbbdf02fc62b/17d529e4df0f080e03251b0c917a7b9e/Data/daa226b4a1013cf4e3625fd06fea8b2a/FrameButtonSettings.js
+  SourceMapFilePathRelCache: 76df6479-339e-8a71-5acf-dbbdf02fc62b/17d529e4df0f080e03251b0c917a7b9e/Data/6061ba15342cefcf0473e9d73740d245/FrameButtonSettings.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 17d529e4df0f080e03251b0c917a7b9e
+  ScriptType: Module

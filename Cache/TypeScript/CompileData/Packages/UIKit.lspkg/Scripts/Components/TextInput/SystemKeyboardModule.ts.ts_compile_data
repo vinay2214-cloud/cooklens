@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 8799bc80-5b0c-6e21-d5ea-50e0f48b04fd/c3c97c92ee68d86718ac64d091aa459e/Data/936e2d4b20e3c5ffa82278ccf2be010c/SystemKeyboardModule_c.js
+  ModuleFilePathRelCache: 8799bc80-5b0c-6e21-d5ea-50e0f48b04fd/c3c97c92ee68d86718ac64d091aa459e/Data/baa4b6a1ad9d31b06890e7e4e9664386/SystemKeyboardModule.js
+  SourceMapFilePathRelCache: 8799bc80-5b0c-6e21-d5ea-50e0f48b04fd/c3c97c92ee68d86718ac64d091aa459e/Data/09fbe4de7f95e027d937c514880283b7/SystemKeyboardModule.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 215c6f89-fe48-4337-9abf-4a3a79bf0707
+  SourceHash: c3c97c92ee68d86718ac64d091aa459e
+  ScriptType: Module

@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: f72011d4-0990-5eb4-ac1e-30351bb8d2f6/5f30351bd61828d331fefe4fdc9acaa5/Data/5150a173725e37eb69ee00ebb425248f/InteractionPlane_c.js
+  ModuleFilePathRelCache: f72011d4-0990-5eb4-ac1e-30351bb8d2f6/5f30351bd61828d331fefe4fdc9acaa5/Data/636c5dd9b2bb423b730ae6a06df2f328/InteractionPlane.js
+  SourceMapFilePathRelCache: f72011d4-0990-5eb4-ac1e-30351bb8d2f6/5f30351bd61828d331fefe4fdc9acaa5/Data/c03e93af66730f7f7bd25737f34ccb05/InteractionPlane.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 3f76adcc-3ad5-4aac-b295-c7ed9a665970
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+  SourceHash: 5f30351bd61828d331fefe4fdc9acaa5
+  ScriptType: Component

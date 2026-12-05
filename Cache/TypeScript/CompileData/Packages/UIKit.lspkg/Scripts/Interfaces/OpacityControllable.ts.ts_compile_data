@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: adc54441-a1c8-e73d-b7b5-e0ac5000aa94/462ebd74a1649084484c33de996a436b/Data/936e2d4b20e3c5ffa82278ccf2be010c/OpacityControllable_c.js
+  ModuleFilePathRelCache: adc54441-a1c8-e73d-b7b5-e0ac5000aa94/462ebd74a1649084484c33de996a436b/Data/514720e358c482d3c7985172fe493128/OpacityControllable.js
+  SourceMapFilePathRelCache: adc54441-a1c8-e73d-b7b5-e0ac5000aa94/462ebd74a1649084484c33de996a436b/Data/0cdf55607aab7ce638fba23cc8d9f7ce/OpacityControllable.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 462ebd74a1649084484c33de996a436b
+  ScriptType: Module

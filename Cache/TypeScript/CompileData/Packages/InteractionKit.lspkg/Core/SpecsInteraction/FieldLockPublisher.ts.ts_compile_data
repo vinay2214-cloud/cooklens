@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: fcd711bb-9eaa-8170-be31-d204179f9c8a/ed9d6231c90ca5622c8dfca861a30cd0/Data/936e2d4b20e3c5ffa82278ccf2be010c/FieldLockPublisher_c.js
+  ModuleFilePathRelCache: fcd711bb-9eaa-8170-be31-d204179f9c8a/ed9d6231c90ca5622c8dfca861a30cd0/Data/f2b89db63650248d1396d53de541a34f/FieldLockPublisher.js
+  SourceMapFilePathRelCache: fcd711bb-9eaa-8170-be31-d204179f9c8a/ed9d6231c90ca5622c8dfca861a30cd0/Data/5b6d4c8ac0734f19953e16e9897ce5e0/FieldLockPublisher.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e5f74e85-df79-4c16-bfa5-27b254fc3132
+    - !<reference> 6c262a93-b5bb-40e1-a009-8ed619f861bf
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: ed9d6231c90ca5622c8dfca861a30cd0
+  ScriptType: Module

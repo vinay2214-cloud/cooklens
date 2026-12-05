@@ -1,0 +1,21 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3613aece-14d2-b6b2-6ba5-8e7b51111e38/5ee255660750f8abbd714c33d876c256/Data/936e2d4b20e3c5ffa82278ccf2be010c/GrabHandle_c.js
+  ModuleFilePathRelCache: 3613aece-14d2-b6b2-6ba5-8e7b51111e38/5ee255660750f8abbd714c33d876c256/Data/00a36dcd86085a04549f615bfd671943/GrabHandle.js
+  SourceMapFilePathRelCache: 3613aece-14d2-b6b2-6ba5-8e7b51111e38/5ee255660750f8abbd714c33d876c256/Data/f21ce4f4c1c727a756fc0def7e88f061/GrabHandle.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> f3ed1746-e430-4bff-8c36-be339e3302ff
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 7881b474-218c-4aca-8e17-e83ebd7175bb
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 5c2130b8-adfc-42ad-abcc-809d1ef525e1
+  SourceHash: 5ee255660750f8abbd714c33d876c256
+  ScriptType: Module

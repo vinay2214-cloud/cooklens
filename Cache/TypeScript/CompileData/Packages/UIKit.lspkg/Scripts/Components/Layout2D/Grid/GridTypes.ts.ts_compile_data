@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 52f42211-d2e9-2dbe-4187-0a21c7ef5a6b/2aff48fc525a0b6ca6fbfa599869b78c/Data/936e2d4b20e3c5ffa82278ccf2be010c/GridTypes_c.js
+  ModuleFilePathRelCache: 52f42211-d2e9-2dbe-4187-0a21c7ef5a6b/2aff48fc525a0b6ca6fbfa599869b78c/Data/3bcce4c34c85fae0e549a88f5b1cd446/GridTypes.js
+  SourceMapFilePathRelCache: 52f42211-d2e9-2dbe-4187-0a21c7ef5a6b/2aff48fc525a0b6ca6fbfa599869b78c/Data/de3d0bbf1df4abf795b25fedc305d00a/GridTypes.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 2aff48fc525a0b6ca6fbfa599869b78c
+  ScriptType: Module

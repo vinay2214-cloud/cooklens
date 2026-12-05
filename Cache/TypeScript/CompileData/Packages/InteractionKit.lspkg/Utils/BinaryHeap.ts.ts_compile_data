@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 82585215-3300-dde3-a354-25531c28e829/4fbce1d3aa8a7e0819ab7a7624e3dfb2/Data/936e2d4b20e3c5ffa82278ccf2be010c/BinaryHeap_c.js
+  ModuleFilePathRelCache: 82585215-3300-dde3-a354-25531c28e829/4fbce1d3aa8a7e0819ab7a7624e3dfb2/Data/8d9dd7b56065ab184c4bb1d3ff8f7f87/BinaryHeap.js
+  SourceMapFilePathRelCache: 82585215-3300-dde3-a354-25531c28e829/4fbce1d3aa8a7e0819ab7a7624e3dfb2/Data/fa4f9b472862da0b58c4b9c67a69968c/BinaryHeap.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+  SourceHash: 4fbce1d3aa8a7e0819ab7a7624e3dfb2
+  ScriptType: Module

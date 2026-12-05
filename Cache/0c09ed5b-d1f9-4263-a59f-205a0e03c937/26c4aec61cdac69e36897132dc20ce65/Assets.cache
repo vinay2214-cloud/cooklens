@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    0bb837f4-af9f-4888-b1b9-f26b2bff2139: 0c09ed5b-d1f9-4263-a59f-205a0e03c937/26c4aec61cdac69e36897132dc20ce65/Data/ai.png
+  Assets:
+    - !<FileTexture/0bb837f4-af9f-4888-b1b9-f26b2bff2139>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1032
+        Width: 64
+        Height: 64
+  SourceHash: 26c4aec61cdac69e36897132dc20ce65
+  FileHash: 99070a2c815f84a74aae0824fafd935e
+  NativePackageItems:
+    []

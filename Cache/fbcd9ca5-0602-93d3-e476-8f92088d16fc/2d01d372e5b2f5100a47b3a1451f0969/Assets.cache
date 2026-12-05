@@ -1,0 +1,20 @@
+- !<AssetCache>
+  AssetFiles:
+    051b13e6-0ae6-41ea-9928-cacf9d289862: fbcd9ca5-0602-93d3-e476-8f92088d16fc/2d01d372e5b2f5100a47b3a1451f0969/Data/strings.json
+  Assets:
+    - !<LocalizationsAsset/051b13e6-0ae6-41ea-9928-cacf9d289862>
+      PackagePath: ""
+      Locales:
+        fr:
+          - "@uikit:text-input-field:clear": Effacer
+          - "@uikit:text-input-field:voice-error": Erreur
+          - "@uikit:text-input-field:voice-listening": Écoute en cours
+        en:
+          - "@uikit:text-input-field:clear": Clear
+          - "@uikit:text-input-field:voice-error": Error
+          - "@uikit:text-input-field:voice-listening": Listening
+          - l10nsvc: sourcefile
+  SourceHash: 2d01d372e5b2f5100a47b3a1451f0969
+  FileHash: b6eddaa6b36e5742f54fb43dfb2615a8
+  NativePackageItems:
+    []

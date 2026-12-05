@@ -1,0 +1,18 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 5f57c16d-5f9b-9f24-6443-5e2006cd963a/b51adafa47d27d2f13d09a104a0cc976/Data/d3163c37fee7318ba765233b7427d9ed/MouseInteractor_c.js
+  ModuleFilePathRelCache: 5f57c16d-5f9b-9f24-6443-5e2006cd963a/b51adafa47d27d2f13d09a104a0cc976/Data/a0859f501a4b041b57ab5b97314aabb3/MouseInteractor.js
+  SourceMapFilePathRelCache: 5f57c16d-5f9b-9f24-6443-5e2006cd963a/b51adafa47d27d2f13d09a104a0cc976/Data/bdb372c04c78f7b658216a4833ea7d57/MouseInteractor.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 1af4a132-2a7c-4ce8-9cf0-6d4c3a862bd2
+    - !<reference> 7de8066c-1a9a-4a9b-8c88-2e5c76df9056
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 8614bc5d-c143-4bf8-9f08-f6a7f0a08c77
+    - !<reference> d664a240-0c65-47cb-8e4a-d04220097e44
+    - !<reference> 3f76adcc-3ad5-4aac-b295-c7ed9a665970
+  SourceHash: b51adafa47d27d2f13d09a104a0cc976
+  ScriptType: Component

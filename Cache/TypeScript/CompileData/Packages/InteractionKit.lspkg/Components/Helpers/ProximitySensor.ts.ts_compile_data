@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a295966a-2e6c-9939-3fe6-4b2601efcae4/a8e3e1ee4a513c093c131bb8b5c6dbf7/Data/4c7efd191d2f4eb6478d72d2439546ba/ProximitySensor_c.js
+  ModuleFilePathRelCache: a295966a-2e6c-9939-3fe6-4b2601efcae4/a8e3e1ee4a513c093c131bb8b5c6dbf7/Data/e69dd96cbf73af602e310ede3738450c/ProximitySensor.js
+  SourceMapFilePathRelCache: a295966a-2e6c-9939-3fe6-4b2601efcae4/a8e3e1ee4a513c093c131bb8b5c6dbf7/Data/0367997f63a26cc8b38558d769c186f0/ProximitySensor.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 5b954421-c81b-45b3-8142-692e357729ee
+    - !<reference> ca65caac-d5c8-4056-905a-eee1f95cbec2
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> c2f448d2-1a35-4dad-90da-a8d064729858
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+  SourceHash: a8e3e1ee4a513c093c131bb8b5c6dbf7
+  ScriptType: Component

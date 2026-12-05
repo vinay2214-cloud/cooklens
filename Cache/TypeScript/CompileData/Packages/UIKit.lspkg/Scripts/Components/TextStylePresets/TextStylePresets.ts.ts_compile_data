@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: f30fc338-2ba7-23de-3bf7-ed4e336be0de/2869d10f8e0e37f814bd91cbcfdb6eca/Data/cb0bc4f728bc7c7f4d735c0fa4ae3448/TextStylePresets_c.js
+  ModuleFilePathRelCache: f30fc338-2ba7-23de-3bf7-ed4e336be0de/2869d10f8e0e37f814bd91cbcfdb6eca/Data/54ac0230199dccd60b1649b7614ebc91/TextStylePresets.js
+  SourceMapFilePathRelCache: f30fc338-2ba7-23de-3bf7-ed4e336be0de/2869d10f8e0e37f814bd91cbcfdb6eca/Data/11f54fee92c95b1496a5c84c0ab490ca/TextStylePresets.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 2869d10f8e0e37f814bd91cbcfdb6eca
+  ScriptType: Component

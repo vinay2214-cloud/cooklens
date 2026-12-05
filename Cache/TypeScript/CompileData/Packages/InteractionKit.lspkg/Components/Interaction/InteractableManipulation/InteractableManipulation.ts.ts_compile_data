@@ -1,0 +1,25 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3c1059d5-ba50-5420-e3da-77de40555da6/de9d695804f89f4b9782e469efea292c/Data/acc78e3162fde589e9f18fdc26f61815/InteractableManipulation_c.js
+  ModuleFilePathRelCache: 3c1059d5-ba50-5420-e3da-77de40555da6/de9d695804f89f4b9782e469efea292c/Data/5eab908e866f3a946d02bd7d06183fe8/InteractableManipulation.js
+  SourceMapFilePathRelCache: 3c1059d5-ba50-5420-e3da-77de40555da6/de9d695804f89f4b9782e469efea292c/Data/efe6b288c76654148d9186b8af444a69/InteractableManipulation.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 0c57ed2f-1eea-468a-b2c1-0e931f668e96
+    - !<reference> 3f76adcc-3ad5-4aac-b295-c7ed9a665970
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 7876e94e-1942-4993-ab2d-d35e572dbe74
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> bed5670b-8e02-4741-bcea-77e7744721e8
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> e26edccc-c912-4e98-aafb-8c44a87a468a
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> a2a29fa0-0719-46b3-a93f-4e8f92a91df6
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: de9d695804f89f4b9782e469efea292c
+  ScriptType: Component

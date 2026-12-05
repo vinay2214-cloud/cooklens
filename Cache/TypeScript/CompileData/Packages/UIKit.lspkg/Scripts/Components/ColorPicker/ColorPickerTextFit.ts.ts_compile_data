@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 60f82411-7908-660b-55d7-bdd51d4a20b3/d37e8c599054e5f56f87c6713f61d28f/Data/936e2d4b20e3c5ffa82278ccf2be010c/ColorPickerTextFit_c.js
+  ModuleFilePathRelCache: 60f82411-7908-660b-55d7-bdd51d4a20b3/d37e8c599054e5f56f87c6713f61d28f/Data/9da1aa3105fd3bc6cbceb150e14cb7dd/ColorPickerTextFit.js
+  SourceMapFilePathRelCache: 60f82411-7908-660b-55d7-bdd51d4a20b3/d37e8c599054e5f56f87c6713f61d28f/Data/cfc86d058c77736696d0279a1d79e0c4/ColorPickerTextFit.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: d37e8c599054e5f56f87c6713f61d28f
+  ScriptType: Module

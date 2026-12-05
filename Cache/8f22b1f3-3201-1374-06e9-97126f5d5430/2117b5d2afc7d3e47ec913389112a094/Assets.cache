@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    5ec9e0a2-8c5e-4426-a3ba-8c1d00385b4c: 8f22b1f3-3201-1374-06e9-97126f5d5430/2117b5d2afc7d3e47ec913389112a094/Data/cloud.png
+  Assets:
+    - !<FileTexture/5ec9e0a2-8c5e-4426-a3ba-8c1d00385b4c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 742
+        Width: 64
+        Height: 64
+  SourceHash: 2117b5d2afc7d3e47ec913389112a094
+  FileHash: fe57354bd6b795d5b602d40c5206ad6c
+  NativePackageItems:
+    []

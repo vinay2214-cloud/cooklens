@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: b2fd443c-151a-50f9-c1ef-95b6174135d1/6cea323ee096c3a13861381605b18e09/Data/936e2d4b20e3c5ffa82278ccf2be010c/DepthSmoother_c.js
+  ModuleFilePathRelCache: b2fd443c-151a-50f9-c1ef-95b6174135d1/6cea323ee096c3a13861381605b18e09/Data/eb439e01ef62b0ce7fdc876dd9b39471/DepthSmoother.js
+  SourceMapFilePathRelCache: b2fd443c-151a-50f9-c1ef-95b6174135d1/6cea323ee096c3a13861381605b18e09/Data/f60cd81f60bec894ef5f7a688c2d6598/DepthSmoother.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 3f76adcc-3ad5-4aac-b295-c7ed9a665970
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 9a7bba85-47d8-41cd-a925-b0840ca23f2e
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 428e2175-0ba0-4355-9ee2-054c71689bae
+  SourceHash: 6cea323ee096c3a13861381605b18e09
+  ScriptType: Module

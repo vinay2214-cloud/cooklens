@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a2297bc3-5fc5-fddd-b3c9-cdaceda1ff44/c41625c0b6fc37a7e58e1c381e044e2d/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarLayoutTypes_c.js
+  ModuleFilePathRelCache: a2297bc3-5fc5-fddd-b3c9-cdaceda1ff44/c41625c0b6fc37a7e58e1c381e044e2d/Data/c610e47cebce0545dfdb30577fe4f2de/ToolbarLayoutTypes.js
+  SourceMapFilePathRelCache: a2297bc3-5fc5-fddd-b3c9-cdaceda1ff44/c41625c0b6fc37a7e58e1c381e044e2d/Data/fd8e205f2267f834fe3fa1735496d8f9/ToolbarLayoutTypes.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+  SourceHash: c41625c0b6fc37a7e58e1c381e044e2d
+  ScriptType: Module

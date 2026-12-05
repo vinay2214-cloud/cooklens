@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    aaaefd89-d4a6-4b3c-acaf-375214573415: da71a2ec-f196-c2d1-b361-1cbaab710cad/6954ab222b436dba8358e6fc97eab4e7/Data/keyboard-bluetooth.png
+  Assets:
+    - !<FileTexture/aaaefd89-d4a6-4b3c-acaf-375214573415>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1092
+        Width: 64
+        Height: 64
+  SourceHash: 6954ab222b436dba8358e6fc97eab4e7
+  FileHash: 23403af545106dd09f05150ef00299ee
+  NativePackageItems:
+    []

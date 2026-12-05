@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 593c5fed-e7f1-f278-24c5-ca0d5746e883/6c9f9a12da295ab5bcf256ad402b4b72/Data/936e2d4b20e3c5ffa82278ccf2be010c/VisibilityGroup_c.js
+  ModuleFilePathRelCache: 593c5fed-e7f1-f278-24c5-ca0d5746e883/6c9f9a12da295ab5bcf256ad402b4b72/Data/5901ca54482be84fb76174625c9b47bc/VisibilityGroup.js
+  SourceMapFilePathRelCache: 593c5fed-e7f1-f278-24c5-ca0d5746e883/6c9f9a12da295ab5bcf256ad402b4b72/Data/81bcf5958b8297c2f285399b4d6f6001/VisibilityGroup.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> cb0142ce-5f95-4d31-9c04-b421f77aa1d5
+    - !<reference> 1391173f-5adc-4952-8051-5749ab25d158
+    - !<reference> 87c224a5-370d-4986-addb-aa797c19f85a
+  SourceHash: 6c9f9a12da295ab5bcf256ad402b4b72
+  ScriptType: Module

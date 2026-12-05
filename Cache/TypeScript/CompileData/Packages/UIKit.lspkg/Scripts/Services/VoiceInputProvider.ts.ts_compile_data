@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: da1047c4-7c3c-6aa4-0bd0-f472d1a125ae/3e2b4300dec163c19cc8a8751900e26c/Data/936e2d4b20e3c5ffa82278ccf2be010c/VoiceInputProvider_c.js
+  ModuleFilePathRelCache: da1047c4-7c3c-6aa4-0bd0-f472d1a125ae/3e2b4300dec163c19cc8a8751900e26c/Data/7fb5ba7ffe81bb13c4d4c4b9738eea69/VoiceInputProvider.js
+  SourceMapFilePathRelCache: da1047c4-7c3c-6aa4-0bd0-f472d1a125ae/3e2b4300dec163c19cc8a8751900e26c/Data/59d6bb18d577395775fb16492805e054/VoiceInputProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2e9c01cd-cd8e-471e-a243-e5d0b96e7332
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+  SourceHash: 3e2b4300dec163c19cc8a8751900e26c
+  ScriptType: Module

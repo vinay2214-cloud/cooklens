@@ -1,0 +1,19 @@
+- !<AssetCache>
+  AssetFiles:
+    635c1486-bf45-4f93-8717-a44f0bbae493: d233afd1-52ef-a26f-d79e-6a9df1efd643/2b798a35d657711c0df03312f532c1b6/Data/UnitPlane.mesh
+  Assets:
+    - !<FileMesh/635c1486-bf45-4f93-8717-a44f0bbae493>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 2
+        Vertices: 4
+        Blendshapes:
+          []
+        Joints: 0
+        AabbMin: {x: -0.500000, y: -0.500000, z: 0.000000}
+        AabbMax: {x: 0.500000, y: 0.500000, z: 0.000000}
+        AabbSize: {x: 1.000000, y: 1.000000, z: 0.000000}
+  SourceHash: 2b798a35d657711c0df03312f532c1b6
+  FileHash: 221a56372b4e199c34f9688506a4c8d2
+  NativePackageItems:
+    []

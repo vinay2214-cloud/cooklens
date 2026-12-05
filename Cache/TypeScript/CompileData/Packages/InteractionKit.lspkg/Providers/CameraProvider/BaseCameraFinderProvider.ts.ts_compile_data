@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 5176f8ab-2394-1ae3-ad7e-acb3468c505d/764f3e12b90205883626baec3ba69ed5/Data/936e2d4b20e3c5ffa82278ccf2be010c/BaseCameraFinderProvider_c.js
+  ModuleFilePathRelCache: 5176f8ab-2394-1ae3-ad7e-acb3468c505d/764f3e12b90205883626baec3ba69ed5/Data/1a4cbda539669c71176f38adbda41cb6/BaseCameraFinderProvider.js
+  SourceMapFilePathRelCache: 5176f8ab-2394-1ae3-ad7e-acb3468c505d/764f3e12b90205883626baec3ba69ed5/Data/19ee8afcbd773391b3dd3f1ac8387f5c/BaseCameraFinderProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> cf664c9e-a043-4f78-ac98-a5a9942ad069
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: 764f3e12b90205883626baec3ba69ed5
+  ScriptType: Module

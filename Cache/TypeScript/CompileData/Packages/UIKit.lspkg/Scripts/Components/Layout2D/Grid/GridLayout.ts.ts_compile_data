@@ -1,0 +1,22 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: eb485fae-acdd-2ee9-2658-ebdc40035a89/6a152bdc6a0cd2b9f9145b80d938093c/Data/1efd1f1aab06aa5c455900c11688ebc3/GridLayout_c.js
+  ModuleFilePathRelCache: eb485fae-acdd-2ee9-2658-ebdc40035a89/6a152bdc6a0cd2b9f9145b80d938093c/Data/e65a2018751bfcc14feedf9bc98dc014/GridLayout.js
+  SourceMapFilePathRelCache: eb485fae-acdd-2ee9-2658-ebdc40035a89/6a152bdc6a0cd2b9f9145b80d938093c/Data/0e01004c6522e2bdf2e53572aeb2dc79/GridLayout.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> 11f67f93-ce88-404b-b5d6-657474974af2
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+    - !<reference> f140ce23-753e-4b6d-bf9c-8224a036ddaa
+    - !<reference> e6fe9dea-f0c2-4aa2-823c-6dd5cad2b7cf
+    - !<reference> 51726144-d996-4535-9987-6444a07c27a6
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> 1aacfdc1-8687-4bb3-9a92-8dc3c05cea41
+    - !<reference> b5b6c5b6-72c3-4c7f-976c-004d52949bd0
+    - !<reference> 75e6c49f-0973-44f3-995c-7af16bdc6d52
+  SourceHash: 6a152bdc6a0cd2b9f9145b80d938093c
+  ScriptType: Component

@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 154fa556-e011-8d60-8a10-6d066b88fa84/7c23e800a1a5ee96eb8e153a957ccd9b/Data/936e2d4b20e3c5ffa82278ccf2be010c/AxisAngle_c.js
+  ModuleFilePathRelCache: 154fa556-e011-8d60-8a10-6d066b88fa84/7c23e800a1a5ee96eb8e153a957ccd9b/Data/810b2007c306eba6bbec61a2c2ffe9a8/AxisAngle.js
+  SourceMapFilePathRelCache: 154fa556-e011-8d60-8a10-6d066b88fa84/7c23e800a1a5ee96eb8e153a957ccd9b/Data/4c773edc7f944e98827ce7f0f951c0b8/AxisAngle.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 7c23e800a1a5ee96eb8e153a957ccd9b
+  ScriptType: Module

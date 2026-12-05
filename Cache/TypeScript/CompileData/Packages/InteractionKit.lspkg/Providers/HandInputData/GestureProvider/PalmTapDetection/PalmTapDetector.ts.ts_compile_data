@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: ada28133-746a-79ac-5159-93d2340a8f77/297872d606732a3a4c83befe5798857c/Data/936e2d4b20e3c5ffa82278ccf2be010c/PalmTapDetector_c.js
+  ModuleFilePathRelCache: ada28133-746a-79ac-5159-93d2340a8f77/297872d606732a3a4c83befe5798857c/Data/e8a87d35290596446cd6dd1e26cc9679/PalmTapDetector.js
+  SourceMapFilePathRelCache: ada28133-746a-79ac-5159-93d2340a8f77/297872d606732a3a4c83befe5798857c/Data/aed1845085876f86d1f94b5743b6273c/PalmTapDetector.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> f6fcb32c-53ed-4f8c-8747-be2d11926bf6
+    - !<reference> fa13ac9b-502c-4008-a5fc-20a14022726a
+    - !<reference> b998a46c-70b8-46be-a4fc-e18c61127812
+  SourceHash: 297872d606732a3a4c83befe5798857c
+  ScriptType: Module

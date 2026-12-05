@@ -1,0 +1,26 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 035cda48-a7bf-b95e-302e-9f7b27829542/40b526a28e103caa7cd9b7729d362989/Data/588af9f66887e82fca404621eb116536/LoadingBar_c.js
+  ModuleFilePathRelCache: 035cda48-a7bf-b95e-302e-9f7b27829542/40b526a28e103caa7cd9b7729d362989/Data/77726cf278529cbb3af94c669e85320b/LoadingBar.js
+  SourceMapFilePathRelCache: 035cda48-a7bf-b95e-302e-9f7b27829542/40b526a28e103caa7cd9b7729d362989/Data/d06113ad1f7304957c04634c3da709ba/LoadingBar.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> 05eb2c6e-6df7-4671-83b6-8446e34fb6f9
+    - !<reference> e2955f19-31b9-49fd-a0cc-8fc61b9b171d
+    - !<reference> 94d57d3b-891d-49f8-8ee5-39d83ea8a01c
+    - !<reference> 2b821c3c-92fa-4c49-988b-8a15e10f69d8
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+    - !<reference> f67d975b-16a6-48cc-af59-732a45728093
+    - !<reference> 0cd912f7-a120-4c52-87d4-aaf01af998d0
+    - !<reference> 864f7519-f195-4bd8-9ef9-5a1ecd87a956
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> a86c8f92-6663-4fb9-bb07-24579d082092
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+  SourceHash: 40b526a28e103caa7cd9b7729d362989
+  ScriptType: Component

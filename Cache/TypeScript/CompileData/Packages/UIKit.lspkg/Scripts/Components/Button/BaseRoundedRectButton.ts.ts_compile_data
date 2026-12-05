@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 0b826c1e-7913-ff8a-318b-071aee0e783a/5520b3904b1ffe9225fcae7e107bcf4d/Data/936e2d4b20e3c5ffa82278ccf2be010c/BaseRoundedRectButton_c.js
+  ModuleFilePathRelCache: 0b826c1e-7913-ff8a-318b-071aee0e783a/5520b3904b1ffe9225fcae7e107bcf4d/Data/07e8c27534017d26371d9c7179bc532a/BaseRoundedRectButton.js
+  SourceMapFilePathRelCache: 0b826c1e-7913-ff8a-318b-071aee0e783a/5520b3904b1ffe9225fcae7e107bcf4d/Data/ea75a42840dcfab29f2bc9ae55305850/BaseRoundedRectButton.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 257a2f88-2be8-40d8-ab18-b15bf2bf4372
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+  SourceHash: 5520b3904b1ffe9225fcae7e107bcf4d
+  ScriptType: Module

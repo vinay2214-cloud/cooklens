@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    f7ab3115-d58e-4410-9e83-c2caebe072ec: 8da16c22-949d-faed-3dcd-9d5189c50f7b/322c2d1952a110f47ba74f25306ca0e0/Data/hamburger-menu.png
+  Assets:
+    - !<FileTexture/f7ab3115-d58e-4410-9e83-c2caebe072ec>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 322
+        Width: 64
+        Height: 64
+  SourceHash: 322c2d1952a110f47ba74f25306ca0e0
+  FileHash: 8af1075df95fe7b3a6a6e8cb30e9d025
+  NativePackageItems:
+    []

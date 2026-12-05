@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3e8c7f30-211e-abfe-483d-acb1ca53672d/b1f04288fa36e9d158916addbb45e30c/Data/936e2d4b20e3c5ffa82278ccf2be010c/State_c.js
+  ModuleFilePathRelCache: 3e8c7f30-211e-abfe-483d-acb1ca53672d/b1f04288fa36e9d158916addbb45e30c/Data/5941008b4852e4bcc179b605ab9ccc19/State.js
+  SourceMapFilePathRelCache: 3e8c7f30-211e-abfe-483d-acb1ca53672d/b1f04288fa36e9d158916addbb45e30c/Data/0187b8efcf299aeec8f547706d88e50c/State.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: b1f04288fa36e9d158916addbb45e30c
+  ScriptType: Module

@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 64acafd8-f2e8-a4df-caba-dea84ec3fd98/56ab2125981e29dc6773a27585b38a9f/Data/c61f0e3fe9e06a4148a942c24ef715fd/BaseToggleGroup_c.js
+  ModuleFilePathRelCache: 64acafd8-f2e8-a4df-caba-dea84ec3fd98/56ab2125981e29dc6773a27585b38a9f/Data/c5d55d74b17b55a5e5c9fcfb42edf41a/BaseToggleGroup.js
+  SourceMapFilePathRelCache: 64acafd8-f2e8-a4df-caba-dea84ec3fd98/56ab2125981e29dc6773a27585b38a9f/Data/85e1ede7249bcb6d6f3bbffc193692ce/BaseToggleGroup.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 5412b966-f949-4c79-8443-9df046e39b3c
+  SourceHash: 56ab2125981e29dc6773a27585b38a9f
+  ScriptType: Component

@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 00f25d16-ba97-e64d-7ac8-471ced72717f/3f0344e16ff0492a2c4498ee86c2be86/Data/936e2d4b20e3c5ffa82278ccf2be010c/IKLogLevelProvider_c.js
+  ModuleFilePathRelCache: 00f25d16-ba97-e64d-7ac8-471ced72717f/3f0344e16ff0492a2c4498ee86c2be86/Data/6b3de97bf00c11db95d8b8398e046cab/IKLogLevelProvider.js
+  SourceMapFilePathRelCache: 00f25d16-ba97-e64d-7ac8-471ced72717f/3f0344e16ff0492a2c4498ee86c2be86/Data/8b30fab3f13409109a5e2d7ed1ab8184/IKLogLevelProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2e9c01cd-cd8e-471e-a243-e5d0b96e7332
+    - !<reference> 44f08904-93ec-43fd-988a-75e523574cd6
+  SourceHash: 3f0344e16ff0492a2c4498ee86c2be86
+  ScriptType: Module

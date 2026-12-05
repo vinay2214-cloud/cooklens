@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 5a201c36-3092-ec21-8c6a-fcaf1cc1e5f8/a3ae2fd4d82d4fab91cd662a4bf3e5ec/Data/936e2d4b20e3c5ffa82278ccf2be010c/FrameConstants_c.js
+  ModuleFilePathRelCache: 5a201c36-3092-ec21-8c6a-fcaf1cc1e5f8/a3ae2fd4d82d4fab91cd662a4bf3e5ec/Data/380dbebc2b523f9eb158c10654c768fe/FrameConstants.js
+  SourceMapFilePathRelCache: 5a201c36-3092-ec21-8c6a-fcaf1cc1e5f8/a3ae2fd4d82d4fab91cd662a4bf3e5ec/Data/00e4ee337455f51f8ac477f4b5cec313/FrameConstants.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> d643922c-7664-4647-b497-2f7991c451b3
+  SourceHash: a3ae2fd4d82d4fab91cd662a4bf3e5ec
+  ScriptType: Module

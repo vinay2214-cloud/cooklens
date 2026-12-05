@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: ef576c6e-b3c8-0f8f-2801-7ec654b8946f/a8e072253b6219af36ea7471701bfb72/Data/936e2d4b20e3c5ffa82278ccf2be010c/Tween_c.js
+  ModuleFilePathRelCache: ef576c6e-b3c8-0f8f-2801-7ec654b8946f/a8e072253b6219af36ea7471701bfb72/Data/6678eb7b28b6ff9031cd9f5c2fb42978/Tween.js
+  SourceMapFilePathRelCache: ef576c6e-b3c8-0f8f-2801-7ec654b8946f/a8e072253b6219af36ea7471701bfb72/Data/16cd03a5df7e48885369c8e5a22d4a3b/Tween.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> 2b60dd8f-a058-4ee3-92ec-a692755296ff
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+    - !<reference> b6d97523-89e0-4f03-b36d-bff5e29c4127
+  SourceHash: a8e072253b6219af36ea7471701bfb72
+  ScriptType: Module

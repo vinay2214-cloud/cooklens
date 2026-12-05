@@ -1,0 +1,19 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 0c52fbdf-cdfe-83e6-7918-138379be5570/86a2c293692a928659c14aab2fe7fd1b/Data/936e2d4b20e3c5ffa82278ccf2be010c/HoverBehavior_c.js
+  ModuleFilePathRelCache: 0c52fbdf-cdfe-83e6-7918-138379be5570/86a2c293692a928659c14aab2fe7fd1b/Data/efec87fc0525c2e1fc3aabac582ac0d1/HoverBehavior.js
+  SourceMapFilePathRelCache: 0c52fbdf-cdfe-83e6-7918-138379be5570/86a2c293692a928659c14aab2fe7fd1b/Data/6865a51d9f8061bf637c77000edce38f/HoverBehavior.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> e26edccc-c912-4e98-aafb-8c44a87a468a
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+    - !<reference> a2a29fa0-0719-46b3-a93f-4e8f92a91df6
+  SourceHash: 86a2c293692a928659c14aab2fe7fd1b
+  ScriptType: Module

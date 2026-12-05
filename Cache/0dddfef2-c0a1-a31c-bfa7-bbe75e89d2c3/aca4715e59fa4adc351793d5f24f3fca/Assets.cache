@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    56c63c2e-c838-4fdb-abb3-c929a9b17f37: 0dddfef2-c0a1-a31c-bfa7-bbe75e89d2c3/aca4715e59fa4adc351793d5f24f3fca/Data/sort-descending.png
+  Assets:
+    - !<FileTexture/56c63c2e-c838-4fdb-abb3-c929a9b17f37>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 663
+        Width: 64
+        Height: 64
+  SourceHash: aca4715e59fa4adc351793d5f24f3fca
+  FileHash: ed0e93b5cd8b0ea8a53f41e4389501b4
+  NativePackageItems:
+    []

@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 89214eda-037a-ba23-1248-7e6e259d9cfc/a715230ac9dcbeb37867f821249b9fcf/Data/936e2d4b20e3c5ffa82278ccf2be010c/ProximitySource_c.js
+  ModuleFilePathRelCache: 89214eda-037a-ba23-1248-7e6e259d9cfc/a715230ac9dcbeb37867f821249b9fcf/Data/369452b913a8df0726a9513bf609648f/ProximitySource.js
+  SourceMapFilePathRelCache: 89214eda-037a-ba23-1248-7e6e259d9cfc/a715230ac9dcbeb37867f821249b9fcf/Data/b0a97793864ac70ffb1dcfa57ae428c7/ProximitySource.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 89710f9f-2627-4585-989a-fd8f7720dcad
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> fcc465fd-631f-4b42-8d67-cfae31b36f04
+    - !<reference> 5b954421-c81b-45b3-8142-692e357729ee
+  SourceHash: a715230ac9dcbeb37867f821249b9fcf
+  ScriptType: Module

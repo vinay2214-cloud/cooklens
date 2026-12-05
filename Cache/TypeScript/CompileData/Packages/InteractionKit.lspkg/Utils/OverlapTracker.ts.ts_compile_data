@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 488e2620-89d8-f8db-54a5-9441dcab9bff/9940a48ddabd44917a8f06366f110894/Data/936e2d4b20e3c5ffa82278ccf2be010c/OverlapTracker_c.js
+  ModuleFilePathRelCache: 488e2620-89d8-f8db-54a5-9441dcab9bff/9940a48ddabd44917a8f06366f110894/Data/3b51401a51ade16bcd2fbb394333dc86/OverlapTracker.js
+  SourceMapFilePathRelCache: 488e2620-89d8-f8db-54a5-9441dcab9bff/9940a48ddabd44917a8f06366f110894/Data/39e2d7d590756cd43c7cc827ad1c64f0/OverlapTracker.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> ca65caac-d5c8-4056-905a-eee1f95cbec2
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: 9940a48ddabd44917a8f06366f110894
+  ScriptType: Module

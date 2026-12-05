@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    a5bf4c86-53dd-4daf-be28-2c825c6ef744: 2712b8e3-e7ff-b8d2-3dc3-9cd70a4ea074/5c0b38f039589750aa1b6d10bce29cf5/Data/chevron-right-bold.png
+  Assets:
+    - !<FileTexture/a5bf4c86-53dd-4daf-be28-2c825c6ef744>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 394
+        Width: 64
+        Height: 64
+  SourceHash: 5c0b38f039589750aa1b6d10bce29cf5
+  FileHash: f7c23c06c9d93e3731e323462dacf3a9
+  NativePackageItems:
+    []

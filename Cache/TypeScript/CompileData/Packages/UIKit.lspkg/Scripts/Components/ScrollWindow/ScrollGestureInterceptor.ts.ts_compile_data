@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: cf2d5d3d-0272-1e44-8049-37bffa7d68f9/1a4f5efe3af3f4c275ecac2a37d392a2/Data/936e2d4b20e3c5ffa82278ccf2be010c/ScrollGestureInterceptor_c.js
+  ModuleFilePathRelCache: cf2d5d3d-0272-1e44-8049-37bffa7d68f9/1a4f5efe3af3f4c275ecac2a37d392a2/Data/13b6ceb5b6c5694e6cf5c542f3b683fa/ScrollGestureInterceptor.js
+  SourceMapFilePathRelCache: cf2d5d3d-0272-1e44-8049-37bffa7d68f9/1a4f5efe3af3f4c275ecac2a37d392a2/Data/7a209d9efc01780de65bc14d5747fcc9/ScrollGestureInterceptor.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 1a4f5efe3af3f4c275ecac2a37d392a2
+  ScriptType: Module

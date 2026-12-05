@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 83ebb7a7-951e-b757-f4a6-44011306fb18/5354d549d8ac19ac6bf606d2c314d929/Data/936e2d4b20e3c5ffa82278ccf2be010c/FocusFrameTypes_c.js
+  ModuleFilePathRelCache: 83ebb7a7-951e-b757-f4a6-44011306fb18/5354d549d8ac19ac6bf606d2c314d929/Data/2c30ccb31e2bf62cd9a5dcbd1e106868/FocusFrameTypes.js
+  SourceMapFilePathRelCache: 83ebb7a7-951e-b757-f4a6-44011306fb18/5354d549d8ac19ac6bf606d2c314d929/Data/f09e2b876178f8b2017f529288212e7f/FocusFrameTypes.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: 5354d549d8ac19ac6bf606d2c314d929
+  ScriptType: Module

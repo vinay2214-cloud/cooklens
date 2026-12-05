@@ -1,0 +1,43 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 8cf76ff0-1560-be35-01d3-a9dc49ffc218/e164e657e28e9bd3958925f95729fcd2/Data/3f2233d62967d8925a82c713d54d1194/Dropdown_c.js
+  ModuleFilePathRelCache: 8cf76ff0-1560-be35-01d3-a9dc49ffc218/e164e657e28e9bd3958925f95729fcd2/Data/77a7776a186b388acb2494ac35e3ff69/Dropdown.js
+  SourceMapFilePathRelCache: 8cf76ff0-1560-be35-01d3-a9dc49ffc218/e164e657e28e9bd3958925f95729fcd2/Data/a1c6c5a7d95413206487118d50f99f4f/Dropdown.js.map
+  CustomComponentTypes:
+    - caption: Button
+      typeName: AssignableType_1
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 7dd8182d-1be5-4cbb-b311-caa1ac599152
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> b6d97523-89e0-4f03-b36d-bff5e29c4127
+    - !<reference> 05eb2c6e-6df7-4671-83b6-8446e34fb6f9
+    - !<reference> 94d57d3b-891d-49f8-8ee5-39d83ea8a01c
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> 25bb7e9e-56fe-45cb-86da-e24df4462732
+    - !<reference> 87fd1bdc-9123-4ed7-9373-8c9cb633e3be
+    - !<reference> f609c5df-7947-491f-9a33-f47aa7a84e6a
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> c74eb6f4-6231-44ee-8336-d4d1f802da42
+    - !<reference> f80a101f-9d1f-4eef-b06c-3e9c388e66be
+    - !<reference> 5d929657-de39-40fa-8229-62238d18c68d
+    - !<reference> 207549ac-0cea-40a0-82d4-09ce9c81f6e1
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> 8ca0ce82-b275-4551-8560-820c44a54276
+    - !<reference> 482f34e7-5452-44f0-8d15-b29efaaeaf7e
+    - !<reference> 59bf26eb-aff2-49fc-a12c-256a49d6f436
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+    - !<reference> b384ee14-9d1b-475d-8a28-893d3a54871b
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> e6fe9dea-f0c2-4aa2-823c-6dd5cad2b7cf
+    - !<reference> afbe5c03-dd4c-4383-aef5-2d880a0996fa
+    - !<reference> 5412b966-f949-4c79-8443-9df046e39b3c
+    - !<reference> 63560744-ccf7-411e-9d19-a66e6641255d
+  SourceHash: e164e657e28e9bd3958925f95729fcd2
+  ScriptType: Component

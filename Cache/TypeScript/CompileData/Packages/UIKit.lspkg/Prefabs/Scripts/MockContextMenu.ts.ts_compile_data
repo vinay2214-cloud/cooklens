@@ -1,0 +1,25 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 20961fb1-7323-e91f-fdbe-9fa4dd6bd986/c0efbaa45376b2743c88bdf1962da3f3/Data/329772ad27d280297f715a09faa444b7/MockContextMenu_c.js
+  ModuleFilePathRelCache: 20961fb1-7323-e91f-fdbe-9fa4dd6bd986/c0efbaa45376b2743c88bdf1962da3f3/Data/3fce47fe4768d5bf5c70fff189b24edf/MockContextMenu.js
+  SourceMapFilePathRelCache: 20961fb1-7323-e91f-fdbe-9fa4dd6bd986/c0efbaa45376b2743c88bdf1962da3f3/Data/40514f3ef1501259ab6efd6b4d3499a8/MockContextMenu.js.map
+  CustomComponentTypes:
+    - caption: Button
+      typeName: AssignableType_1
+    - caption: Button
+      typeName: AssignableType_2
+    - caption: Button
+      typeName: AssignableType_3
+    - caption: Button
+      typeName: AssignableType_4
+    - caption: "BaseTextInputComponent[]"
+      typeName: AssignableType_5
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> b850585c-7dbf-495b-a5ce-cfcf327a0601
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+  SourceHash: c0efbaa45376b2743c88bdf1962da3f3
+  ScriptType: Component

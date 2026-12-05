@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 845cbcaf-6f3a-b5f9-7a0c-2cbe3cca4455/3b71315f4ce201c947310d5a03d9dee3/Data/936e2d4b20e3c5ffa82278ccf2be010c/FrameVisual_c.js
+  ModuleFilePathRelCache: 845cbcaf-6f3a-b5f9-7a0c-2cbe3cca4455/3b71315f4ce201c947310d5a03d9dee3/Data/e0467e29164be9a76b8d8f9375f95f64/FrameVisual.js
+  SourceMapFilePathRelCache: 845cbcaf-6f3a-b5f9-7a0c-2cbe3cca4455/3b71315f4ce201c947310d5a03d9dee3/Data/1c64abf05134cbd060c0726146879857/FrameVisual.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 3b71315f4ce201c947310d5a03d9dee3
+  ScriptType: Module

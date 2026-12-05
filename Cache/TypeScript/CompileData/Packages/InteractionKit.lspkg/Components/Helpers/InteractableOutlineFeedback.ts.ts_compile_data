@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: de2ca40f-5345-fc77-9008-05322d64e55f/745340dd8dec1a8e96e594c60511d8d6/Data/536f54fdf2e3b270f85a796ba6210975/InteractableOutlineFeedback_c.js
+  ModuleFilePathRelCache: de2ca40f-5345-fc77-9008-05322d64e55f/745340dd8dec1a8e96e594c60511d8d6/Data/dd20e49e4675d8fb95d8e5ae580840b4/InteractableOutlineFeedback.js
+  SourceMapFilePathRelCache: de2ca40f-5345-fc77-9008-05322d64e55f/745340dd8dec1a8e96e594c60511d8d6/Data/73c97499153cbcbafe600f4560575977/InteractableOutlineFeedback.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+  SourceHash: 745340dd8dec1a8e96e594c60511d8d6
+  ScriptType: Component

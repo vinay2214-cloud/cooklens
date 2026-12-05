@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a42216de-85e3-07b3-dede-6197442f8df6/2b5baf35c357dd55372958faf125ac5c/Data/936e2d4b20e3c5ffa82278ccf2be010c/Timeline_c.js
+  ModuleFilePathRelCache: a42216de-85e3-07b3-dede-6197442f8df6/2b5baf35c357dd55372958faf125ac5c/Data/50065d690e0395796a70c9a435513b26/Timeline.js
+  SourceMapFilePathRelCache: a42216de-85e3-07b3-dede-6197442f8df6/2b5baf35c357dd55372958faf125ac5c/Data/7dfa30e7c4a773f903617f0e0793b2cd/Timeline.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> a46a75fc-35ad-4440-8128-604f9f3045b7
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+    - !<reference> e2955f19-31b9-49fd-a0cc-8fc61b9b171d
+  SourceHash: 2b5baf35c357dd55372958faf125ac5c
+  ScriptType: Module

@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 20cd4c8d-4b86-e02f-3664-f2955f700f0f/f64e4e16696bb90676d611f605c0af92/Data/936e2d4b20e3c5ffa82278ccf2be010c/SwitchParameters_c.js
+  ModuleFilePathRelCache: 20cd4c8d-4b86-e02f-3664-f2955f700f0f/f64e4e16696bb90676d611f605c0af92/Data/d693a62d21b55d873d46618dc0948c4c/SwitchParameters.js
+  SourceMapFilePathRelCache: 20cd4c8d-4b86-e02f-3664-f2955f700f0f/f64e4e16696bb90676d611f605c0af92/Data/95135e4bc76e65c4661d540920594383/SwitchParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> 1f22f690-1cb0-49ea-b28e-2ef7fc4a03b8
+    - !<reference> 1bf2ab61-9a59-4336-be27-bd07b9036f09
+    - !<reference> f74b6ac6-a6a2-428f-8716-4b7db91d54c8
+  SourceHash: f64e4e16696bb90676d611f605c0af92
+  ScriptType: Module

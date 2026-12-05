@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: b47a602e-45ab-1b54-6067-2b248bb30c6a/77a32532d831bb6e9bac4c198071222a/Data/936e2d4b20e3c5ffa82278ccf2be010c/DepthSettingsControllable_c.js
+  ModuleFilePathRelCache: b47a602e-45ab-1b54-6067-2b248bb30c6a/77a32532d831bb6e9bac4c198071222a/Data/cf54d31f5a33993b337e80f4cd974bf4/DepthSettingsControllable.js
+  SourceMapFilePathRelCache: b47a602e-45ab-1b54-6067-2b248bb30c6a/77a32532d831bb6e9bac4c198071222a/Data/c26f0059044ec54175b9389681f37a18/DepthSettingsControllable.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 77a32532d831bb6e9bac4c198071222a
+  ScriptType: Module

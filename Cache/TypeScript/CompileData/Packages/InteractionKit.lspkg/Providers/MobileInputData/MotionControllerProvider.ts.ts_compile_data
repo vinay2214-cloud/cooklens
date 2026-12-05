@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 476e6917-b8f6-bf80-92f0-6dc6e867c04c/9a4da4bf45bb972a9cc3974bb398f830/Data/936e2d4b20e3c5ffa82278ccf2be010c/MotionControllerProvider_c.js
+  ModuleFilePathRelCache: 476e6917-b8f6-bf80-92f0-6dc6e867c04c/9a4da4bf45bb972a9cc3974bb398f830/Data/f07beafa849654fc9bec38c3eecee546/MotionControllerProvider.js
+  SourceMapFilePathRelCache: 476e6917-b8f6-bf80-92f0-6dc6e867c04c/9a4da4bf45bb972a9cc3974bb398f830/Data/96be9c4a4a71246637e9205202c3aa84/MotionControllerProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 2e9c01cd-cd8e-471e-a243-e5d0b96e7332
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+  SourceHash: 9a4da4bf45bb972a9cc3974bb398f830
+  ScriptType: Module

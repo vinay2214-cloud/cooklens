@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    f0a3ea19-aea2-466e-be45-4203d4b51cff: 681a9ceb-3583-f54b-52a3-10625f4a36ae/923316b9f96b9a202a0e59b19419365a/Data/store.png
+  Assets:
+    - !<FileTexture/f0a3ea19-aea2-466e-be45-4203d4b51cff>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1016
+        Width: 64
+        Height: 64
+  SourceHash: 923316b9f96b9a202a0e59b19419365a
+  FileHash: a1e90e684c45c53de15850fd480af7aa
+  NativePackageItems:
+    []

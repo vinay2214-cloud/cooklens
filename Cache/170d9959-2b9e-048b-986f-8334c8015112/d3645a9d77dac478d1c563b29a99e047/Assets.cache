@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    ad9c8160-34c5-46a0-9d08-248b4ed30a03: 170d9959-2b9e-048b-986f-8334c8015112/d3645a9d77dac478d1c563b29a99e047/Data/arrow-back.png
+  Assets:
+    - !<FileTexture/ad9c8160-34c5-46a0-9d08-248b4ed30a03>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 727
+        Width: 64
+        Height: 64
+  SourceHash: d3645a9d77dac478d1c563b29a99e047
+  FileHash: a52ee7fc361915a6cf60e76914620377
+  NativePackageItems:
+    []

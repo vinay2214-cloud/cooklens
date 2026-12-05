@@ -1,0 +1,21 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 1c41b1e6-08fa-3102-955a-a708186806f3/2743064303c9027a3954bc9b72a1de9f/Data/936e2d4b20e3c5ffa82278ccf2be010c/ButtonHandler_c.js
+  ModuleFilePathRelCache: 1c41b1e6-08fa-3102-955a-a708186806f3/2743064303c9027a3954bc9b72a1de9f/Data/030dac7e5da8e739ee16994cf70e0b2a/ButtonHandler.js
+  SourceMapFilePathRelCache: 1c41b1e6-08fa-3102-955a-a708186806f3/2743064303c9027a3954bc9b72a1de9f/Data/68680430f2be54ae263dca7d8b118ee5/ButtonHandler.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> c74eb6f4-6231-44ee-8336-d4d1f802da42
+    - !<reference> 3b46d829-f6db-432a-914c-3551904d3994
+    - !<reference> f2b9b582-173a-44a0-b53c-ed3332e567de
+    - !<reference> f7e0678c-ea4b-498e-b9c5-89ab03819f7a
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> d643922c-7664-4647-b497-2f7991c451b3
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+  SourceHash: 2743064303c9027a3954bc9b72a1de9f
+  ScriptType: Module

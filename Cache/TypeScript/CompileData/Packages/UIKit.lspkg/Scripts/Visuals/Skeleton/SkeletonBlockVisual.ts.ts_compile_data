@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 6f8f1038-9438-a26f-691a-c82f1a2dfcec/1e5d87e0861a2368242e00b90eb10580/Data/19b46b9b9c8842d7b724c0aaf8d38434/SkeletonBlockVisual_c.js
+  ModuleFilePathRelCache: 6f8f1038-9438-a26f-691a-c82f1a2dfcec/1e5d87e0861a2368242e00b90eb10580/Data/588387e577799c61aeb998c09fb42d42/SkeletonBlockVisual.js
+  SourceMapFilePathRelCache: 6f8f1038-9438-a26f-691a-c82f1a2dfcec/1e5d87e0861a2368242e00b90eb10580/Data/c58641f34851e7416b76814c62e003a1/SkeletonBlockVisual.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+  SourceHash: 1e5d87e0861a2368242e00b90eb10580
+  ScriptType: Component

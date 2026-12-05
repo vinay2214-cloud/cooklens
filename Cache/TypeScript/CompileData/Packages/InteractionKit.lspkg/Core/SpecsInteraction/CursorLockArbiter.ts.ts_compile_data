@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 4d53ae8b-b352-7d21-53a2-c80655ae339c/fac2d2e3c7f5b368b4374ccdbc68a5f5/Data/936e2d4b20e3c5ffa82278ccf2be010c/CursorLockArbiter_c.js
+  ModuleFilePathRelCache: 4d53ae8b-b352-7d21-53a2-c80655ae339c/fac2d2e3c7f5b368b4374ccdbc68a5f5/Data/540261e6f7729fb7ae83c0bf5db0c6f3/CursorLockArbiter.js
+  SourceMapFilePathRelCache: 4d53ae8b-b352-7d21-53a2-c80655ae339c/fac2d2e3c7f5b368b4374ccdbc68a5f5/Data/1bb8a20941cf7a9c4804f71b26b52561/CursorLockArbiter.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e5f74e85-df79-4c16-bfa5-27b254fc3132
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+    - !<reference> 6c262a93-b5bb-40e1-a009-8ed619f861bf
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: fac2d2e3c7f5b368b4374ccdbc68a5f5
+  ScriptType: Module

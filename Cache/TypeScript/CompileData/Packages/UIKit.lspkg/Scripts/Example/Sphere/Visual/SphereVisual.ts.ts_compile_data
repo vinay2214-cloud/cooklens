@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: fac36278-3b61-6d10-2574-468bcd0027a8/8312a05492f04486171b3668d93ff5ea/Data/936e2d4b20e3c5ffa82278ccf2be010c/SphereVisual_c.js
+  ModuleFilePathRelCache: fac36278-3b61-6d10-2574-468bcd0027a8/8312a05492f04486171b3668d93ff5ea/Data/4ddb431630ea289e12078b410c7f8474/SphereVisual.js
+  SourceMapFilePathRelCache: fac36278-3b61-6d10-2574-468bcd0027a8/8312a05492f04486171b3668d93ff5ea/Data/82ee27f34e4e651d8e765e803537db5a/SphereVisual.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+    - !<reference> 0b5b4ecc-e25e-4695-9c80-aac0f3c54471
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+  SourceHash: 8312a05492f04486171b3668d93ff5ea
+  ScriptType: Module

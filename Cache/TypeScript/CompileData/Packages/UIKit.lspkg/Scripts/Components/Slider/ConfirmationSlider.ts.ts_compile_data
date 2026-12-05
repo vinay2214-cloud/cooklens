@@ -1,0 +1,27 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 2f9415f5-3f78-0d91-951e-3ec39d8a8449/4c9baa76462b933d0ed8b1d64c02366e/Data/28e85b891a84283af73b9ac6f5abf9ad/ConfirmationSlider_c.js
+  ModuleFilePathRelCache: 2f9415f5-3f78-0d91-951e-3ec39d8a8449/4c9baa76462b933d0ed8b1d64c02366e/Data/d641fa8f2f5c224df73688e66cf113ac/ConfirmationSlider.js
+  SourceMapFilePathRelCache: 2f9415f5-3f78-0d91-951e-3ec39d8a8449/4c9baa76462b933d0ed8b1d64c02366e/Data/27dcb412140175291242780f8bc22dfd/ConfirmationSlider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    - !<reference> 585fe530-c944-4f18-8ef9-ea90dc744e78
+  CompilerDependencies:
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> d5512b23-0fd1-446a-b134-d58bd743b76e
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 3730b516-6fb7-40cc-b693-518104157107
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 585fe530-c944-4f18-8ef9-ea90dc744e78
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+    - !<reference> aec738a7-9fd1-478e-a9d8-5d08fd30720b
+  SourceHash: 4c9baa76462b933d0ed8b1d64c02366e
+  ScriptType: Component

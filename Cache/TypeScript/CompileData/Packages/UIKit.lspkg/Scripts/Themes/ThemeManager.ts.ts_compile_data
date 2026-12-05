@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: a47d195c-93ed-4fa1-cc10-be6eb140b598/e73141384f3d724ce8f26c656fafbb06/Data/7344e0819237e25e71e7d921ee63d857/ThemeManager_c.js
+  ModuleFilePathRelCache: a47d195c-93ed-4fa1-cc10-be6eb140b598/e73141384f3d724ce8f26c656fafbb06/Data/665ac799b6367f509e555a54555462bc/ThemeManager.js
+  SourceMapFilePathRelCache: a47d195c-93ed-4fa1-cc10-be6eb140b598/e73141384f3d724ce8f26c656fafbb06/Data/8d9475ee9a1e82697b40ead8724acf41/ThemeManager.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6853348e-b820-4959-8593-ddaf55f6ed49
+    - !<reference> f67d975b-16a6-48cc-af59-732a45728093
+  SourceHash: e73141384f3d724ce8f26c656fafbb06
+  ScriptType: Component

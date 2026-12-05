@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 01693be5-ddd8-0c73-f65d-836281d63c2c/804fdb39650d9fc265d772ab5d802e60/Data/936e2d4b20e3c5ffa82278ccf2be010c/TextManipulationUtils_c.js
+  ModuleFilePathRelCache: 01693be5-ddd8-0c73-f65d-836281d63c2c/804fdb39650d9fc265d772ab5d802e60/Data/c3dcf03493a31e510dc34251ad32d866/TextManipulationUtils.js
+  SourceMapFilePathRelCache: 01693be5-ddd8-0c73-f65d-836281d63c2c/804fdb39650d9fc265d772ab5d802e60/Data/bdd26c3c72ee8a565dcd3c89e595b46d/TextManipulationUtils.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 804fdb39650d9fc265d772ab5d802e60
+  ScriptType: Module

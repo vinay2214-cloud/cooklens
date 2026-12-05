@@ -1,0 +1,15 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: d6395635-97d1-54e9-b399-162673e7ff17/97a75bf5432e950a3b9e648f5ab9945d/Data/936e2d4b20e3c5ffa82278ccf2be010c/CaretRenderer_c.js
+  ModuleFilePathRelCache: d6395635-97d1-54e9-b399-162673e7ff17/97a75bf5432e950a3b9e648f5ab9945d/Data/e021605256a5078cd93ff36f3f7c4950/CaretRenderer.js
+  SourceMapFilePathRelCache: d6395635-97d1-54e9-b399-162673e7ff17/97a75bf5432e950a3b9e648f5ab9945d/Data/62e45c2b017a32d6e1e7395ec2404e4b/CaretRenderer.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> f3ed1746-e430-4bff-8c36-be339e3302ff
+    - !<reference> 7881b474-218c-4aca-8e17-e83ebd7175bb
+  SourceHash: 97a75bf5432e950a3b9e648f5ab9945d
+  ScriptType: Module

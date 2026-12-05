@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 95092626-0454-1129-a55d-fdda1abb0ef3/3c4a09d54e24a256fd20c18d97c5f3bc/Data/936e2d4b20e3c5ffa82278ccf2be010c/Frustum_c.js
+  ModuleFilePathRelCache: 95092626-0454-1129-a55d-fdda1abb0ef3/3c4a09d54e24a256fd20c18d97c5f3bc/Data/b76acd0006d91e4483f42ed98bf6f146/Frustum.js
+  SourceMapFilePathRelCache: 95092626-0454-1129-a55d-fdda1abb0ef3/3c4a09d54e24a256fd20c18d97c5f3bc/Data/4769848003f32dc6c672793dd20d89fc/Frustum.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: 3c4a09d54e24a256fd20c18d97c5f3bc
+  ScriptType: Module

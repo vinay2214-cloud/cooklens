@@ -1,0 +1,29 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 28443b21-027e-3cd5-579d-149cf82ebd80/5f51fd15d6df7b5880eb3e93230d87b9/Data/533f997685681eb8c19049d594437e87/ToolbarButton_c.js
+  ModuleFilePathRelCache: 28443b21-027e-3cd5-579d-149cf82ebd80/5f51fd15d6df7b5880eb3e93230d87b9/Data/6ef9d05e11e4185348c6844d67495329/ToolbarButton.js
+  SourceMapFilePathRelCache: 28443b21-027e-3cd5-579d-149cf82ebd80/5f51fd15d6df7b5880eb3e93230d87b9/Data/eb403183dd0401e76a484d49eef37404/ToolbarButton.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> f67d975b-16a6-48cc-af59-732a45728093
+    - !<reference> f3ed1746-e430-4bff-8c36-be339e3302ff
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> 23bede47-dbc2-43e6-b373-99e6a54a252b
+    - !<reference> b8d45244-462f-41ca-98f6-05dc8b889f08
+    - !<reference> c74eb6f4-6231-44ee-8336-d4d1f802da42
+    - !<reference> 685abef1-3024-42a5-8234-5f342d0b0316
+    - !<reference> ee2b4edd-54ac-4f39-8286-240d9badf622
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+    - !<reference> b384ee14-9d1b-475d-8a28-893d3a54871b
+  SourceHash: 5f51fd15d6df7b5880eb3e93230d87b9
+  ScriptType: Component

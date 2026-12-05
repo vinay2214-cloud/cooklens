@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b735e5a2-b33e-461e-b4c4-8ce11cc1ee10: 727a6ff2-3203-8453-9bd6-292259156167/a7953b050de8524854f746535cc6a4a4/Data/turn-right.png
+  Assets:
+    - !<FileTexture/b735e5a2-b33e-461e-b4c4-8ce11cc1ee10>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 568
+        Width: 64
+        Height: 64
+  SourceHash: a7953b050de8524854f746535cc6a4a4
+  FileHash: 57623698e7f2f6cd8d80bff5a8fcd582
+  NativePackageItems:
+    []

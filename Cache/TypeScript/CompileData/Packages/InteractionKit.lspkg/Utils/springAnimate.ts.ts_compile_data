@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 20d88c3d-acae-2322-ee37-4bd4df3dee09/40bd28145cc96a4feaa26f9175f8cc3c/Data/936e2d4b20e3c5ffa82278ccf2be010c/springAnimate_c.js
+  ModuleFilePathRelCache: 20d88c3d-acae-2322-ee37-4bd4df3dee09/40bd28145cc96a4feaa26f9175f8cc3c/Data/d352118823aa7087944396bb45aa997d/springAnimate.js
+  SourceMapFilePathRelCache: 20d88c3d-acae-2322-ee37-4bd4df3dee09/40bd28145cc96a4feaa26f9175f8cc3c/Data/71c56c7bc607ccbc57ebfd3d44cde07c/springAnimate.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 40bd28145cc96a4feaa26f9175f8cc3c
+  ScriptType: Module

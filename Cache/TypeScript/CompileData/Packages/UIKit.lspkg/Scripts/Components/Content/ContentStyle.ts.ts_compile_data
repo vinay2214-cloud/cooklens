@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 76db9ba9-5ae5-c561-e699-28667416661a/c6e5f5fa4923b45a03762a7fe83c6341/Data/936e2d4b20e3c5ffa82278ccf2be010c/ContentStyle_c.js
+  ModuleFilePathRelCache: 76db9ba9-5ae5-c561-e699-28667416661a/c6e5f5fa4923b45a03762a7fe83c6341/Data/1b372c95615cd323429b8cb5ce503e6c/ContentStyle.js
+  SourceMapFilePathRelCache: 76db9ba9-5ae5-c561-e699-28667416661a/c6e5f5fa4923b45a03762a7fe83c6341/Data/aa20f8ce811c6ef348fc1fedcf305e45/ContentStyle.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> f67d975b-16a6-48cc-af59-732a45728093
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+  SourceHash: c6e5f5fa4923b45a03762a7fe83c6341
+  ScriptType: Module

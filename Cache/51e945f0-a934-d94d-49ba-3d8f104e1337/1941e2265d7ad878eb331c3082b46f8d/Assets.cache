@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    62e91d57-38f4-4a06-b1c8-05d7f92e84a3: 51e945f0-a934-d94d-49ba-3d8f104e1337/1941e2265d7ad878eb331c3082b46f8d/Data/SkeletonBlockFragment.customCode
+  Assets:
+    - !<CustomCodeNodeAsset/62e91d57-38f4-4a06-b1c8-05d7f92e84a3>
+      PackagePath: ""
+  SourceHash: 1941e2265d7ad878eb331c3082b46f8d
+  FileHash: d68d41664939a8b1b921d5b2dd0bf0bb
+  NativePackageItems:
+    []

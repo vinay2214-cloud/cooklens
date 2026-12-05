@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    0f59fc6f-58b2-4e90-8be9-ac2271a2fb74: f826843c-ba4f-d2d5-8b4f-b5ec01c66067/9d58f09445d13a4c58e78079cde9c3d9/Data/arrowhead-down.png
+  Assets:
+    - !<FileTexture/0f59fc6f-58b2-4e90-8be9-ac2271a2fb74>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 560
+        Width: 64
+        Height: 64
+  SourceHash: 9d58f09445d13a4c58e78079cde9c3d9
+  FileHash: 80fcb3bc8b073bd3c380b6ae766a4b52
+  NativePackageItems:
+    []

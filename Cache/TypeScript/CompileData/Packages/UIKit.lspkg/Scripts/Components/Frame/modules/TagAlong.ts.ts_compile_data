@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: e85b4d86-889f-8ee3-bb42-7e7e41338734/31ecd55ad15a5bd8902f34c9afb8d027/Data/936e2d4b20e3c5ffa82278ccf2be010c/TagAlong_c.js
+  ModuleFilePathRelCache: e85b4d86-889f-8ee3-bb42-7e7e41338734/31ecd55ad15a5bd8902f34c9afb8d027/Data/aad3dcd3ac1e413709eda46f336354b7/TagAlong.js
+  SourceMapFilePathRelCache: e85b4d86-889f-8ee3-bb42-7e7e41338734/31ecd55ad15a5bd8902f34c9afb8d027/Data/4446c2dce57c17e4e61b14107d0735e4/TagAlong.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> a9998337-15e1-459a-8154-3c425f48d734
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: 31ecd55ad15a5bd8902f34c9afb8d027
+  ScriptType: Module

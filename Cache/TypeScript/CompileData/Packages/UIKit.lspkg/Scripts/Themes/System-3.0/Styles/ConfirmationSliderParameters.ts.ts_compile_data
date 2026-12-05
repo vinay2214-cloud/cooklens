@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 37dfd873-4d4f-c4af-3e59-c1015438ddcf/49a8b2d5232dac86da63fc8f5e7e33de/Data/936e2d4b20e3c5ffa82278ccf2be010c/ConfirmationSliderParameters_c.js
+  ModuleFilePathRelCache: 37dfd873-4d4f-c4af-3e59-c1015438ddcf/49a8b2d5232dac86da63fc8f5e7e33de/Data/f340fdc1ebfc990fdc9b732b452e8b32/ConfirmationSliderParameters.js
+  SourceMapFilePathRelCache: 37dfd873-4d4f-c4af-3e59-c1015438ddcf/49a8b2d5232dac86da63fc8f5e7e33de/Data/a7e8c97b59634f21f2833bf08b498ea7/ConfirmationSliderParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> eaf7f1aa-efd6-47bb-b903-be1eeb6db5f5
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> bb940271-6aec-440c-87e7-6df0d729c7f6
+    - !<reference> 679f5165-2036-426e-a7e0-b63907ec6051
+  SourceHash: 49a8b2d5232dac86da63fc8f5e7e33de
+  ScriptType: Module

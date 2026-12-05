@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    d97f165d-fb37-42bd-981d-634e24be846b: a1b09b66-0bb2-1bef-423f-83412fdfaf78/d4e021ab96f90f13d1ada263ba195657/Data/cellular-signal-1.png
+  Assets:
+    - !<FileTexture/d97f165d-fb37-42bd-981d-634e24be846b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 652
+        Width: 64
+        Height: 64
+  SourceHash: d4e021ab96f90f13d1ada263ba195657
+  FileHash: 194884dc1ceff750361bb5cf4daad461
+  NativePackageItems:
+    []

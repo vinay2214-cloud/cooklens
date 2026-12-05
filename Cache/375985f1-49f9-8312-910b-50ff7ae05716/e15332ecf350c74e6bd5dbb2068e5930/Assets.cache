@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b050b64d-29c1-409f-ac13-5d2817ee40ff: 375985f1-49f9-8312-910b-50ff7ae05716/e15332ecf350c74e6bd5dbb2068e5930/Data/turn-slight-right.png
+  Assets:
+    - !<FileTexture/b050b64d-29c1-409f-ac13-5d2817ee40ff>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 618
+        Width: 64
+        Height: 64
+  SourceHash: e15332ecf350c74e6bd5dbb2068e5930
+  FileHash: b9fd668a416265b490ac4761fc4ec5a8
+  NativePackageItems:
+    []

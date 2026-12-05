@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    fde292e7-7e66-4f1a-9e80-565d9f78b5a5: 8b9dae59-108b-4ab0-94ba-56de57bcff89/eb5a2bd797024256742ec79cc3afb6cb/Data/specs-untinted.png
+  Assets:
+    - !<FileTexture/fde292e7-7e66-4f1a-9e80-565d9f78b5a5>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 824
+        Width: 64
+        Height: 64
+  SourceHash: eb5a2bd797024256742ec79cc3afb6cb
+  FileHash: 06ad667000f15d7456d61a295866b992
+  NativePackageItems:
+    []

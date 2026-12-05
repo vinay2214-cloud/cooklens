@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: dce03b3d-6548-8dd1-4633-ff9b31d2fa9d/57bd23b8e9d8e820269a5e36b9fba8b3/Data/0c66124f3b01bf59404c09a273e460c3/BeveledPrism_c.js
+  ModuleFilePathRelCache: dce03b3d-6548-8dd1-4633-ff9b31d2fa9d/57bd23b8e9d8e820269a5e36b9fba8b3/Data/64f66c4f5f6cefe8d5ef056379c97a89/BeveledPrism.js
+  SourceMapFilePathRelCache: dce03b3d-6548-8dd1-4633-ff9b31d2fa9d/57bd23b8e9d8e820269a5e36b9fba8b3/Data/33da752694907da3a23b1b52d1de201e/BeveledPrism.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 679f5165-2036-426e-a7e0-b63907ec6051
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+  SourceHash: 57bd23b8e9d8e820269a5e36b9fba8b3
+  ScriptType: Component

@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: ece81572-7281-0d2b-56a1-a8d12a2feea3/b04dbf7988af9671b79f14ca87a4413b/Data/936e2d4b20e3c5ffa82278ccf2be010c/PrismPalette_c.js
+  ModuleFilePathRelCache: ece81572-7281-0d2b-56a1-a8d12a2feea3/b04dbf7988af9671b79f14ca87a4413b/Data/4adfae0134c255cf5567f1a38d90bd86/PrismPalette.js
+  SourceMapFilePathRelCache: ece81572-7281-0d2b-56a1-a8d12a2feea3/b04dbf7988af9671b79f14ca87a4413b/Data/cfb96759e8489f8c705942185b37c58b/PrismPalette.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: b04dbf7988af9671b79f14ca87a4413b
+  ScriptType: Module

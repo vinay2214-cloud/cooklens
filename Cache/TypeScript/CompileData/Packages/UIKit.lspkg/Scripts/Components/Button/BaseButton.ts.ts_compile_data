@@ -1,0 +1,18 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c4a9f31f-dcd8-8c58-7c0b-282e9868c3ca/5d86b0aef1a2c5c067a0bb705084047e/Data/936e2d4b20e3c5ffa82278ccf2be010c/BaseButton_c.js
+  ModuleFilePathRelCache: c4a9f31f-dcd8-8c58-7c0b-282e9868c3ca/5d86b0aef1a2c5c067a0bb705084047e/Data/813f77bbe514f99184a714e6e0b35fe6/BaseButton.js
+  SourceMapFilePathRelCache: c4a9f31f-dcd8-8c58-7c0b-282e9868c3ca/5d86b0aef1a2c5c067a0bb705084047e/Data/307bed07d1f40a654b480ea972b83939/BaseButton.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> f5c06c92-f435-4935-b8f5-57d723cd26b0
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 5412b966-f949-4c79-8443-9df046e39b3c
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+    - !<reference> f8b8eec9-cf67-4c91-860b-91ab6700c299
+  SourceHash: 5d86b0aef1a2c5c067a0bb705084047e
+  ScriptType: Module

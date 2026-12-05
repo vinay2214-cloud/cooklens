@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 023aaffc-382a-c62d-7708-f20f8a688b2a/daa4c0a5caa6fa24db4826d09572bcbc/Data/936e2d4b20e3c5ffa82278ccf2be010c/Colors_c.js
+  ModuleFilePathRelCache: 023aaffc-382a-c62d-7708-f20f8a688b2a/daa4c0a5caa6fa24db4826d09572bcbc/Data/0fa34342bfda4ff045885ea9a2b98b72/Colors.js
+  SourceMapFilePathRelCache: 023aaffc-382a-c62d-7708-f20f8a688b2a/daa4c0a5caa6fa24db4826d09572bcbc/Data/71a9ea506798dde9a74bab402cd4d32f/Colors.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> c79dadaf-c2f0-5868-83db-7682e5c738e5
+  SourceHash: daa4c0a5caa6fa24db4826d09572bcbc
+  ScriptType: Module

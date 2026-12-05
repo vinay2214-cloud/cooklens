@@ -1,0 +1,58 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 2ef2b0fb-a35a-dca1-b2d4-a9647ceb654b/c30e7ba96d08f8e20b989cf6724cd4a0/Data/4b0e016e9d280b86dd58c173de32f61d/Frame_c.js
+  ModuleFilePathRelCache: 2ef2b0fb-a35a-dca1-b2d4-a9647ceb654b/c30e7ba96d08f8e20b989cf6724cd4a0/Data/572b1927ee9d9c510920366fef66ae71/Frame.js
+  SourceMapFilePathRelCache: 2ef2b0fb-a35a-dca1-b2d4-a9647ceb654b/c30e7ba96d08f8e20b989cf6724cd4a0/Data/05064e27d4448c6be315fda9d1672171/Frame.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 74eafc23-e98b-4073-ab18-82ca532994e3
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+    - !<reference> 7086d3b2-7004-4ea9-8675-7df51dbe3b82
+    - !<reference> 7c878cfd-ee9f-468e-8b94-57f5c57052fd
+    - !<reference> 4d0b0ec7-e669-4c4e-b2f7-32b9c59f24cc
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 39c007b0-9848-4827-88e2-995458326e63
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> 2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94
+    - !<reference> 2b60dd8f-a058-4ee3-92ec-a692755296ff
+    - !<reference> b8fdc63d-6204-4af6-84af-0cde62285253
+    - !<reference> 05eb2c6e-6df7-4671-83b6-8446e34fb6f9
+    - !<reference> ad762f27-84e0-4f5b-8944-81cf59ca64fc
+    - !<reference> 2b5f23e7-d532-44bb-9aaa-e6ffdb9d9c8d
+    - !<reference> 94d57d3b-891d-49f8-8ee5-39d83ea8a01c
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+    - !<reference> f67d975b-16a6-48cc-af59-732a45728093
+    - !<reference> 7c103aa5-07ef-453c-851d-b74d20f37aa7
+    - !<reference> a86c8f92-6663-4fb9-bb07-24579d082092
+    - !<reference> 25bb7e9e-56fe-45cb-86da-e24df4462732
+    - !<reference> 44823634-5893-49f9-a805-2295f5c33abb
+    - !<reference> c74eb6f4-6231-44ee-8336-d4d1f802da42
+    - !<reference> 864f7519-f195-4bd8-9ef9-5a1ecd87a956
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> d3ceeff5-add1-4913-b548-521d1de99fae
+    - !<reference> f7e0678c-ea4b-498e-b9c5-89ab03819f7a
+    - !<reference> d643922c-7664-4647-b497-2f7991c451b3
+    - !<reference> cb9c4538-9530-4fb0-8b8f-e3b62fb284ec
+    - !<reference> e95d48a9-5714-4390-99ad-ab06c70abd3a
+    - !<reference> e7db66d2-51ec-4d14-aac7-b59ff1f53caa
+    - !<reference> 65b95afe-f85f-45a8-a83e-f83d9b0d0621
+    - !<reference> 024bf97d-cfbf-4e07-a62d-ca66d3597703
+    - !<reference> 27d9d657-7c50-4cbf-a61c-69068bfb46d1
+    - !<reference> 2022be8a-c834-4a02-9dbc-2b156b0d8bbf
+    - !<reference> 0a26a9d4-f298-4d68-a1d7-9919a161282d
+    - !<reference> f4f44f0d-a95e-4c7b-92f4-c2945f97be18
+    - !<reference> e13c008c-8507-4cf2-9aff-1b707d8d84c5
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 897cd062-4ccf-4434-aa04-7b24bbf6b615
+    - !<reference> 1af4a132-2a7c-4ce8-9cf0-6d4c3a862bd2
+    - !<reference> fb7c02aa-80f8-4fb5-89cc-9e3917cbf41e
+  SourceHash: c30e7ba96d08f8e20b989cf6724cd4a0
+  ScriptType: Component

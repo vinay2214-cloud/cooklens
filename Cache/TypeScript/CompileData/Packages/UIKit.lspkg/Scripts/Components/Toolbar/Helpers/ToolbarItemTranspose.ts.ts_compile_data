@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c68e8671-e526-e689-f91b-86c7d4463b09/58edaa772868f6253375ab821fee4c10/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarItemTranspose_c.js
+  ModuleFilePathRelCache: c68e8671-e526-e689-f91b-86c7d4463b09/58edaa772868f6253375ab821fee4c10/Data/601c0d80d516b13a880bdaacd683a281/ToolbarItemTranspose.js
+  SourceMapFilePathRelCache: c68e8671-e526-e689-f91b-86c7d4463b09/58edaa772868f6253375ab821fee4c10/Data/b201cc8c8935f4c7a2bb7a98c9e8ae4b/ToolbarItemTranspose.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 83b09dd0-6dca-43db-be9e-1a7556a90196
+  SourceHash: 58edaa772868f6253375ab821fee4c10
+  ScriptType: Module

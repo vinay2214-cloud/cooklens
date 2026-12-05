@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    30dc637f-1ac9-4826-bc34-398d925b8658: b08aac0a-578e-14d6-ba22-ca0aa8589a12/0298c977847c0b93afe0789adaf0fc65/Data/chevron-left-bold.png
+  Assets:
+    - !<FileTexture/30dc637f-1ac9-4826-bc34-398d925b8658>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 379
+        Width: 64
+        Height: 64
+  SourceHash: 0298c977847c0b93afe0789adaf0fc65
+  FileHash: bb9ef183fc9c4026e82d316fd0489214
+  NativePackageItems:
+    []

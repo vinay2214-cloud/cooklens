@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    bb57ee75-9a6c-441f-88b3-a2a24abf4706: 38dc1cf6-e850-0cbf-326e-89304f2dec1a/36f8a130d908f8e0c5f5d75c43b97098/Data/sort-z-a.png
+  Assets:
+    - !<FileTexture/bb57ee75-9a6c-441f-88b3-a2a24abf4706>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 817
+        Width: 64
+        Height: 64
+  SourceHash: 36f8a130d908f8e0c5f5d75c43b97098
+  FileHash: 169b00f625c6448e805984b786f606c4
+  NativePackageItems:
+    []

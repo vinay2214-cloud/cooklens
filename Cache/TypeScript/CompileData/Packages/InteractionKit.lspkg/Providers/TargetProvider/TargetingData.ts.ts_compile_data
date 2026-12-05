@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 12f2bd9f-adc3-f9aa-1dbe-f237e3a64834/26cf4620db1c2be7aa357d7fc48a179f/Data/936e2d4b20e3c5ffa82278ccf2be010c/TargetingData_c.js
+  ModuleFilePathRelCache: 12f2bd9f-adc3-f9aa-1dbe-f237e3a64834/26cf4620db1c2be7aa357d7fc48a179f/Data/c278ace8987ab4fd720f19f690dea74a/TargetingData.js
+  SourceMapFilePathRelCache: 12f2bd9f-adc3-f9aa-1dbe-f237e3a64834/26cf4620db1c2be7aa357d7fc48a179f/Data/6de7107846b3a9fad4fa5fffab404a2f/TargetingData.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 26cf4620db1c2be7aa357d7fc48a179f
+  ScriptType: Module

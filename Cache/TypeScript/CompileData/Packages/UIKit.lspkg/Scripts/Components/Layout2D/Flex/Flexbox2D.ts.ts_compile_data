@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 7373bc11-e620-b739-bb52-8b2e294e3e11/bddc891c0411e07e356b7941920e9fab/Data/936e2d4b20e3c5ffa82278ccf2be010c/Flexbox2D_c.js
+  ModuleFilePathRelCache: 7373bc11-e620-b739-bb52-8b2e294e3e11/bddc891c0411e07e356b7941920e9fab/Data/02082edd1d02a1c11fdda8b985cd58c3/Flexbox2D.js
+  SourceMapFilePathRelCache: 7373bc11-e620-b739-bb52-8b2e294e3e11/bddc891c0411e07e356b7941920e9fab/Data/c4733a7602d495794561f8c1c50b21c9/Flexbox2D.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 207549ac-0cea-40a0-82d4-09ce9c81f6e1
+  SourceHash: bddc891c0411e07e356b7941920e9fab
+  ScriptType: Module

@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 3eeefd9c-de38-7854-c2c8-d544b41b9a04/0ef9028935f38c0fa22008fcb9e8d6b9/Data/936e2d4b20e3c5ffa82278ccf2be010c/HeadlockController_c.js
+  ModuleFilePathRelCache: 3eeefd9c-de38-7854-c2c8-d544b41b9a04/0ef9028935f38c0fa22008fcb9e8d6b9/Data/b1bc3ab0c1e1d324ec39d2f487878b12/HeadlockController.js
+  SourceMapFilePathRelCache: 3eeefd9c-de38-7854-c2c8-d544b41b9a04/0ef9028935f38c0fa22008fcb9e8d6b9/Data/a71a712ccbcf0e559c2339bd76d1024c/HeadlockController.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 2a92f85a-a814-4f5d-bd73-4a2710147d01
+    - !<reference> f91ce5df-3326-40bb-8f0e-af5f02e832e8
+    - !<reference> a99a22b9-3f21-4611-99d1-7d69e6e68de2
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: 0ef9028935f38c0fa22008fcb9e8d6b9
+  ScriptType: Module

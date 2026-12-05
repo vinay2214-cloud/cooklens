@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: debbc04b-ee9b-3411-2706-13d277b17a76/2ad48c7c32de3f205b36e3881cd68440/Data/936e2d4b20e3c5ffa82278ccf2be010c/ToolbarAutoHideManager_c.js
+  ModuleFilePathRelCache: debbc04b-ee9b-3411-2706-13d277b17a76/2ad48c7c32de3f205b36e3881cd68440/Data/7aab2fc0f73af05415610bc9a546fa9d/ToolbarAutoHideManager.js
+  SourceMapFilePathRelCache: debbc04b-ee9b-3411-2706-13d277b17a76/2ad48c7c32de3f205b36e3881cd68440/Data/41cd8be082c4f0757e4ea70083640621/ToolbarAutoHideManager.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 83c92743-a92d-42bc-b2a0-1b455eb93b38
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+  SourceHash: 2ad48c7c32de3f205b36e3881cd68440
+  ScriptType: Module

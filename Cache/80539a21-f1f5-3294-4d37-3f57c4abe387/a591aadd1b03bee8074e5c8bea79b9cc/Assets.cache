@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b916870a-139a-42ee-9853-73659723d830: 80539a21-f1f5-3294-4d37-3f57c4abe387/a591aadd1b03bee8074e5c8bea79b9cc/Data/basket.png
+  Assets:
+    - !<FileTexture/b916870a-139a-42ee-9853-73659723d830>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 838
+        Width: 64
+        Height: 64
+  SourceHash: a591aadd1b03bee8074e5c8bea79b9cc
+  FileHash: f53b36afe7be33311dbdf7991d72addb
+  NativePackageItems:
+    []

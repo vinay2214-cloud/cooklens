@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    ed9278b8-1662-48fc-ab2d-77ab4b66d25a: a6911479-c21c-4b25-b543-1bf55f2db22d/dd7e8bb2a7289dfd2ee75aabd023e0e6/Data/FramePanelCompose.customCode
+  Assets:
+    - !<CustomCodeNodeAsset/ed9278b8-1662-48fc-ab2d-77ab4b66d25a>
+      PackagePath: ""
+  SourceHash: dd7e8bb2a7289dfd2ee75aabd023e0e6
+  FileHash: e37f09a57fca8ac22f763cc095e8505a
+  NativePackageItems:
+    []

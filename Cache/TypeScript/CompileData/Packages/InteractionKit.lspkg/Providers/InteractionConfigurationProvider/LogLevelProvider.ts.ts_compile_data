@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: b1b9a257-4795-fe10-19b5-34b3b44834ba/7814e41f66687443f5796f5bfd5514b9/Data/936e2d4b20e3c5ffa82278ccf2be010c/LogLevelProvider_c.js
+  ModuleFilePathRelCache: b1b9a257-4795-fe10-19b5-34b3b44834ba/7814e41f66687443f5796f5bfd5514b9/Data/5b56efc94dde827036580537838040c5/LogLevelProvider.js
+  SourceMapFilePathRelCache: b1b9a257-4795-fe10-19b5-34b3b44834ba/7814e41f66687443f5796f5bfd5514b9/Data/70418e2e6e9ebbedc7917bdc84d5f122/LogLevelProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> c979b7bb-5a6c-439e-8d93-5e30af332ab6
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+  SourceHash: 7814e41f66687443f5796f5bfd5514b9
+  ScriptType: Module

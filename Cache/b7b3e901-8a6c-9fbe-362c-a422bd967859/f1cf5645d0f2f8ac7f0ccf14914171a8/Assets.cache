@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    d960c8ac-cede-4d6b-924e-c4a6797e63a5: b7b3e901-8a6c-9fbe-362c-a422bd967859/f1cf5645d0f2f8ac7f0ccf14914171a8/Data/basketball.png
+  Assets:
+    - !<FileTexture/d960c8ac-cede-4d6b-924e-c4a6797e63a5>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1336
+        Width: 64
+        Height: 64
+  SourceHash: f1cf5645d0f2f8ac7f0ccf14914171a8
+  FileHash: d6bc63101e20d0bee51af75c0b404c9f
+  NativePackageItems:
+    []

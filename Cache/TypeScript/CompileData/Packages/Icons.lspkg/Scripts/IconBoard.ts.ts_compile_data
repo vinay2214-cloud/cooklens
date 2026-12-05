@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 625aca1e-44c1-ef6a-2e1a-bbf6d14ef59f/d51173076bf4e095cb17a676c4e9af62/Data/2f0ee77918f41d3ffef83e3ac407e6d0/IconBoard_c.js
+  ModuleFilePathRelCache: 625aca1e-44c1-ef6a-2e1a-bbf6d14ef59f/d51173076bf4e095cb17a676c4e9af62/Data/032ea38386853a5bf4e8efc2fa5f9f2e/IconBoard.js
+  SourceMapFilePathRelCache: 625aca1e-44c1-ef6a-2e1a-bbf6d14ef59f/d51173076bf4e095cb17a676c4e9af62/Data/40acb1dd5ece7fe28c1ecf1759d57ef0/IconBoard.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0776bf06-40b4-4d08-b968-0af64f779166
+  SourceHash: d51173076bf4e095cb17a676c4e9af62
+  ScriptType: Component

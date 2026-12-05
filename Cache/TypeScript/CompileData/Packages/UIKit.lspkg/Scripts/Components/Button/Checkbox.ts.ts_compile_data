@@ -1,0 +1,20 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: d3437bf8-31c1-3543-f454-f2faddc0a26f/4fd0b67d014c0aa5c5665460e1ea4ce4/Data/8705bcaf13b30b515b1c97a4e32ac863/Checkbox_c.js
+  ModuleFilePathRelCache: d3437bf8-31c1-3543-f454-f2faddc0a26f/4fd0b67d014c0aa5c5665460e1ea4ce4/Data/2303998c9ec0966aa72119521fdaac61/Checkbox.js
+  SourceMapFilePathRelCache: d3437bf8-31c1-3543-f454-f2faddc0a26f/4fd0b67d014c0aa5c5665460e1ea4ce4/Data/7fe76ef8db5c3cc0930e30f819552519/Checkbox.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    - !<reference> 0a1c778d-7cc5-475d-b003-03b866e05054
+  CompilerDependencies:
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> f70b6e79-2553-4088-94a4-23d7dc7be107
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 0a1c778d-7cc5-475d-b003-03b866e05054
+    - !<reference> 9bd5b5ba-bbcf-4f5e-9a0c-fa904898ea2e
+    - !<reference> 178ba4f5-1e53-47d3-b07a-c5392ebbf93c
+  SourceHash: 4fd0b67d014c0aa5c5665460e1ea4ce4
+  ScriptType: Component

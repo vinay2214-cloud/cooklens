@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 04100108-ae72-fd33-07dc-554cce8d8ebe/995ea88974b2804d82c9dff60329a312/Data/33300ad77430b52092d35037926ea284/DropShadow_c.js
+  ModuleFilePathRelCache: 04100108-ae72-fd33-07dc-554cce8d8ebe/995ea88974b2804d82c9dff60329a312/Data/750dd754f142f5b7a13d74629082686c/DropShadow.js
+  SourceMapFilePathRelCache: 04100108-ae72-fd33-07dc-554cce8d8ebe/995ea88974b2804d82c9dff60329a312/Data/2e300142e4aa4900452db833a1dbda36/DropShadow.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 995ea88974b2804d82c9dff60329a312
+  ScriptType: Component

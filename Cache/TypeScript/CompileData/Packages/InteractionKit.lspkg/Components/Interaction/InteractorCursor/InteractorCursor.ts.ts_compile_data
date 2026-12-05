@@ -1,0 +1,30 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 64261717-5a6f-482b-00c0-194bf9e949e7/156690a8e420f0a678e6b4f158d36181/Data/6274e1b2a77d140cedd4a81849c4ca56/InteractorCursor_c.js
+  ModuleFilePathRelCache: 64261717-5a6f-482b-00c0-194bf9e949e7/156690a8e420f0a678e6b4f158d36181/Data/e1c2cb04037459e9d9f3653374a138d2/InteractorCursor.js
+  SourceMapFilePathRelCache: 64261717-5a6f-482b-00c0-194bf9e949e7/156690a8e420f0a678e6b4f158d36181/Data/a0b78a0db1907ca3e6f5903e8daaede2/InteractorCursor.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 4d0b0ec7-e669-4c4e-b2f7-32b9c59f24cc
+    - !<reference> 7de8066c-1a9a-4a9b-8c88-2e5c76df9056
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 46b013e9-f3a6-4a5c-b48d-cc8dc9fed8e7
+    - !<reference> 5b954421-c81b-45b3-8142-692e357729ee
+    - !<reference> 39c007b0-9848-4827-88e2-995458326e63
+    - !<reference> e5f74e85-df79-4c16-bfa5-27b254fc3132
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 6e0b48af-5695-44d3-b67f-951e4d02a3f7
+    - !<reference> cefe4cf7-c020-455e-b711-2feed18bfea9
+    - !<reference> 33b8ff0f-4908-4414-8821-6b37f1775435
+    - !<reference> 897cd062-4ccf-4434-aa04-7b24bbf6b615
+    - !<reference> d793a06b-b992-4596-ae54-60dd42470ac3
+    - !<reference> fb5f422a-4517-4bc1-a676-c61692cd31b5
+    - !<reference> f4053b82-94bb-4e11-9dcd-9e4e57538450
+  SourceHash: 156690a8e420f0a678e6b4f158d36181
+  ScriptType: Component

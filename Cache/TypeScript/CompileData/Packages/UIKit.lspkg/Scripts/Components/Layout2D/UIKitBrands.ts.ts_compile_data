@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: dbc60943-f072-047f-cd42-ea1524fabf7b/17f2f4e23fc6634d33484d4416576a3a/Data/936e2d4b20e3c5ffa82278ccf2be010c/UIKitBrands_c.js
+  ModuleFilePathRelCache: dbc60943-f072-047f-cd42-ea1524fabf7b/17f2f4e23fc6634d33484d4416576a3a/Data/95159ca3b7f64a452b49717653ab93fd/UIKitBrands.js
+  SourceMapFilePathRelCache: dbc60943-f072-047f-cd42-ea1524fabf7b/17f2f4e23fc6634d33484d4416576a3a/Data/664aa48f07237ddb851e5a115b2f0621/UIKitBrands.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 17f2f4e23fc6634d33484d4416576a3a
+  ScriptType: Module

@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: cc77951c-af4a-0455-e694-0b4ad672be74/dea083904254b04c8b5212cb5869cd63/Data/936e2d4b20e3c5ffa82278ccf2be010c/SpinnerParameters_c.js
+  ModuleFilePathRelCache: cc77951c-af4a-0455-e694-0b4ad672be74/dea083904254b04c8b5212cb5869cd63/Data/cd3a49b0c1a692fec4ff4686b53b0392/SpinnerParameters.js
+  SourceMapFilePathRelCache: cc77951c-af4a-0455-e694-0b4ad672be74/dea083904254b04c8b5212cb5869cd63/Data/805e5a4f35e7a214bd956aebc8194b71/SpinnerParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+  SourceHash: dea083904254b04c8b5212cb5869cd63
+  ScriptType: Module

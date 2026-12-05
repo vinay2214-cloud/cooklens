@@ -1,0 +1,26 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: be894153-a000-b5f2-e1c4-a6278ca04f95/bb7c334ce1da0798e89f40dcb24c6618/Data/936e2d4b20e3c5ffa82278ccf2be010c/Element_c.js
+  ModuleFilePathRelCache: be894153-a000-b5f2-e1c4-a6278ca04f95/bb7c334ce1da0798e89f40dcb24c6618/Data/00b2bdcc1cc62199f7c42c24b9522d64/Element.js
+  SourceMapFilePathRelCache: be894153-a000-b5f2-e1c4-a6278ca04f95/bb7c334ce1da0798e89f40dcb24c6618/Data/076ebe68f08ad83e1d41a9ba1e28ba6c/Element.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 4d0b0ec7-e669-4c4e-b2f7-32b9c59f24cc
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> 19f29f79-7202-4f00-86e2-594ba1c7118b
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> f8b8eec9-cf67-4c91-860b-91ab6700c299
+    - !<reference> a98dbdf6-748c-4df2-a160-383f39ea86e8
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 864f7519-f195-4bd8-9ef9-5a1ecd87a956
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> a86c8f92-6663-4fb9-bb07-24579d082092
+    - !<reference> 312b82b6-c537-4361-ab52-e61850275188
+    - !<reference> 1f2a542f-ff59-43f6-899a-8111d5a36056
+  SourceHash: bb7c334ce1da0798e89f40dcb24c6618
+  ScriptType: Module

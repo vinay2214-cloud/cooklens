@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    46491978-0915-457e-ab1c-9ec488018871: 34fc6eaf-7735-b071-dc63-25b9c0644850/f8d6b45cc4c10d8afc74286915999f71/Data/bookmarked.png
+  Assets:
+    - !<FileTexture/46491978-0915-457e-ab1c-9ec488018871>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 538
+        Width: 64
+        Height: 64
+  SourceHash: f8d6b45cc4c10d8afc74286915999f71
+  FileHash: 3bf055e369185847a84d9c19bebb200b
+  NativePackageItems:
+    []

@@ -1,0 +1,10 @@
+[
+{
+	"type": "BackendFlags",
+	"flags":
+	{
+		"NGS_FLAG_SHADER_TYPE": [ "Mesh3d" ],
+		"SCC_BACKEND_SHADER_FLAG_DISABLE_FRUSTUM_CULLING": [ "" ]
+	}
+}
+]

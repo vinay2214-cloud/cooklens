@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 02d8170a-d6f4-002e-8341-0b5ef7b22a19/fe63096b1e22714f488c3a858d2194cb/Data/936e2d4b20e3c5ffa82278ccf2be010c/ColorSliderParameters_c.js
+  ModuleFilePathRelCache: 02d8170a-d6f4-002e-8341-0b5ef7b22a19/fe63096b1e22714f488c3a858d2194cb/Data/8cc2de0b05c02505524f6c93e00aa3b0/ColorSliderParameters.js
+  SourceMapFilePathRelCache: 02d8170a-d6f4-002e-8341-0b5ef7b22a19/fe63096b1e22714f488c3a858d2194cb/Data/0a447d502f712f4a4d69904f4ebc6075/ColorSliderParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+  SourceHash: fe63096b1e22714f488c3a858d2194cb
+  ScriptType: Module

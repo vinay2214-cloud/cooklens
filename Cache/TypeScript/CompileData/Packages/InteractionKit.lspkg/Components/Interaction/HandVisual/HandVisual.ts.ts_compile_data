@@ -1,0 +1,21 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 4201f94b-b9be-18ce-8198-2c70da87a8ba/021235095293db0d5d18381996df80af/Data/813aa2c776b89007a435c65963f80775/HandVisual_c.js
+  ModuleFilePathRelCache: 4201f94b-b9be-18ce-8198-2c70da87a8ba/021235095293db0d5d18381996df80af/Data/73e355b838aab9c3dd8d33dd2bc15cc8/HandVisual.js
+  SourceMapFilePathRelCache: 4201f94b-b9be-18ce-8198-2c70da87a8ba/021235095293db0d5d18381996df80af/Data/e53df01aabf2866fc2a3ac4d1b89c322/HandVisual.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 69634732-79d2-4160-a816-ad44e4e36798
+    - !<reference> b482d96e-72cb-4000-bb5e-e65c3351a05c
+    - !<reference> 1f2a542f-ff59-43f6-899a-8111d5a36056
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> f9e6d979-960b-48ef-a48f-0519847c7c33
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 312b82b6-c537-4361-ab52-e61850275188
+  SourceHash: 021235095293db0d5d18381996df80af
+  ScriptType: Component

@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    35586a9f-fc03-440e-8d43-377bb36b4707: e7538f2e-f4da-21a6-deb8-0641084d796b/8d9c9eacbdf4cb26e6bf91c057cabeef/Data/erase.png
+  Assets:
+    - !<FileTexture/35586a9f-fc03-440e-8d43-377bb36b4707>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 753
+        Width: 64
+        Height: 64
+  SourceHash: 8d9c9eacbdf4cb26e6bf91c057cabeef
+  FileHash: b0f73b39026fc5296accf6aa226c33fc
+  NativePackageItems:
+    []

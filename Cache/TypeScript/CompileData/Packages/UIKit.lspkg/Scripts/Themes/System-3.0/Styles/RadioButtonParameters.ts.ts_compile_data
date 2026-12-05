@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 98f07dca-0898-cfa7-fd3d-0919449a47da/1cda5283461a03e51efef77f47b3caa0/Data/936e2d4b20e3c5ffa82278ccf2be010c/RadioButtonParameters_c.js
+  ModuleFilePathRelCache: 98f07dca-0898-cfa7-fd3d-0919449a47da/1cda5283461a03e51efef77f47b3caa0/Data/12764dcc14feea65fe348a88efa7d966/RadioButtonParameters.js
+  SourceMapFilePathRelCache: 98f07dca-0898-cfa7-fd3d-0919449a47da/1cda5283461a03e51efef77f47b3caa0/Data/02e60529874772566dad8dac207f2550/RadioButtonParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> eaf7f1aa-efd6-47bb-b903-be1eeb6db5f5
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+  SourceHash: 1cda5283461a03e51efef77f47b3caa0
+  ScriptType: Module

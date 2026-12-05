@@ -1,0 +1,177 @@
+- !<AssetCache>
+  AssetFiles:
+    b3f69288-37a2-46fe-a491-5a8d28f2e047: 6c3436aa-03a6-15a0-922a-2f9873233f88/3b64d9485423f3122dd2c3aa1d7d9f8c/Data/NumberPickerVerticalFadeMaskShader.graphShader
+  Assets:
+    - !<ShaderGraphPass/b3f69288-37a2-46fe-a491-5a8d28f2e047>
+      PackagePath: ""
+      DefaultDefines:
+        []
+      DefaultProperties:
+        Port_Depth_N004:
+          typeIdx: 1
+          value: 1.000000
+        Port_FinalColor1_N004:
+          typeIdx: 5
+          value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+        Port_FinalColor2_N004:
+          typeIdx: 5
+          value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+        Port_FinalColor3_N004:
+          typeIdx: 5
+          value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+        Port_GSplatPointSize_N004:
+          typeIdx: 1
+          value: 0.000000
+        Port_GSplatRotation_N004:
+          typeIdx: 5
+          value: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+        Port_GSplatScale_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 0.000000, z: 0.000000}
+        Port_PrevWorldPosition_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 0.000000, z: 0.000000}
+        Port_RayDirection_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 1.000000, z: 0.000000}
+        Port_RayOrigin_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 0.000000, z: 0.000000}
+        Port_Value3_N001:
+          typeIdx: 1
+          value: 0.000000
+        Port_Value4_N001:
+          typeIdx: 1
+          value: 0.000000
+        Port_WorldNormal_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 1.000000, z: 0.000000}
+        Port_WorldPosition_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 0.000000, z: 0.000000}
+        Port_WorldTangent_N004:
+          typeIdx: 4
+          value: {x: 0.000000, y: 0.000000, z: 1.000000}
+      BackendFlags:
+        NGS_FLAG_SHADER_TYPE:
+          - Mesh3d
+      PassUiData: !<PassUiData>
+        ExtraDefines:
+          - SC_ENABLE_RT_CASTER
+        PassBindings:
+          - mLabel: Graph Parameters
+            mType: Invalid
+            mName: ""
+            mWidget: group_start
+            mHint: ""
+            mMin: ~
+            mMax: ~
+            mStep: ~
+            mDefaultVal: ~
+            mValues:
+              []
+          - mLabel: Fade Color
+            mType: Property
+            mName: fadeColor
+            mWidget: color
+            mHint: |-
+              Property: fadeColor
+              
+              Color applied to the vertical edge fade
+            mMin: ~
+            mMax: ~
+            mStep: ~
+            mDefaultVal: 0.149020
+            mValues:
+              []
+          - mLabel: radius
+            mType: Property
+            mName: radius
+            mWidget: spinbox
+            mHint: "Property: radius"
+            mMin: ~
+            mMax: ~
+            mStep: 0.010000
+            mDefaultVal: 0.500000
+            mValues:
+              []
+          - mLabel: fadeSize
+            mType: Property
+            mName: fadeSize
+            mWidget: spinbox
+            mHint: |-
+              Property: fadeSize
+              
+              Vertical fade reach in normalized UV
+            mMin: ~
+            mMax: ~
+            mStep: 0.010000
+            mDefaultVal: 0.200000
+            mValues:
+              []
+          - mLabel: maxOpacity
+            mType: Property
+            mName: maxOpacity
+            mWidget: spinbox
+            mHint: |-
+              Property: maxOpacity
+              
+              Maximum edge shade opacity
+            mMin: ~
+            mMax: ~
+            mStep: 0.010000
+            mDefaultVal: 0.280000
+            mValues:
+              []
+          - mLabel: WindowSize
+            mType: Property
+            mName: windowSize
+            mWidget: spinbox
+            mHint: |-
+              Property: windowSize
+              
+              Local-space size used to clip the fade to rounded corners
+            mMin: ~
+            mMax: ~
+            mStep: 0.010000
+            mDefaultVal: 1.000000
+            mValues:
+              []
+          - mLabel: ""
+            mType: GroupEnd
+            mName: ""
+            mWidget: group_end
+            mHint: ""
+            mMin: ~
+            mMax: ~
+            mStep: ~
+            mDefaultVal: ~
+            mValues:
+              []
+          - mLabel: Alpha Test Threshold
+            mType: Property
+            mName: alphaTestThreshold
+            mWidget: slider
+            mHint: |-
+              Property: alphaTestThreshold
+              
+              When the 'Alpha Test' blend mode is enabled, pixels with alpha values lower than this disappear.
+            mMin: 0.000000
+            mMax: 1.000000
+            mStep: 0.001000
+            mDefaultVal: 0.500000
+            mValues:
+              []
+        ShaderType: Mesh3d
+      ShaderPath: 6c3436aa-03a6-15a0-922a-2f9873233f88/3b64d9485423f3122dd2c3aa1d7d9f8c/Data/a7188a5/NumberPickerVerticalFadeMaskShader.xglsl
+      Defines:
+        []
+      Properties:
+        {}
+      ReferencedAssets:
+        []
+      GraphStatus: Evaluated
+  SourceHash: 3b64d9485423f3122dd2c3aa1d7d9f8c
+  FileHash: 96b068bb4230176b9c421e598791b8fb
+  NativePackageItems:
+    []

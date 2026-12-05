@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    ca00c7a0-0a96-4feb-925f-af49c4648028: 572dc6dc-19f3-01c7-3c45-57030561318c/1bd449be11425f914226290e37c7e5b4/Data/heart-outline.png
+  Assets:
+    - !<FileTexture/ca00c7a0-0a96-4feb-925f-af49c4648028>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 884
+        Width: 64
+        Height: 64
+  SourceHash: 1bd449be11425f914226290e37c7e5b4
+  FileHash: 4b20cfdfad4235dbe0aa9cfc0ade786f
+  NativePackageItems:
+    []

@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    911d186b-173f-46ef-bfb3-32b9279bb0cb: f8f4f4b6-878b-2ff8-a1fa-a5a1f4424366/2c38ba3d48ae621367845e133dfddefd/Data/flag-report.png
+  Assets:
+    - !<FileTexture/911d186b-173f-46ef-bfb3-32b9279bb0cb>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 581
+        Width: 64
+        Height: 64
+  SourceHash: 2c38ba3d48ae621367845e133dfddefd
+  FileHash: f2ed1131d9f616e313d191095f559b95
+  NativePackageItems:
+    []

@@ -1,0 +1,31 @@
+- !<AssetCache>
+  AssetFiles:
+    17b4e8a9-0c56-4f72-a381-d92b60e5f4c7: 88ce8b4a-7345-b3a5-cbdd-8b169eeb26df/3d0b66b31df889e2d13e09f44b0e37f1/Data/SkeletonBlockShader.graphShader
+  Assets:
+    - !<ShaderGraphPass/17b4e8a9-0c56-4f72-a381-d92b60e5f4c7>
+      PackagePath: ""
+      DefaultDefines:
+        []
+      DefaultProperties:
+        {}
+      BackendFlags:
+        {}
+      PassUiData: !<PassUiData>
+        ExtraDefines:
+          []
+        PassBindings:
+          []
+        ShaderType: Mesh3d
+      ShaderPath: ""
+      Defines:
+        []
+      Properties:
+        {}
+      ReferencedAssets:
+        - !<reference> 62e91d57-38f4-4a06-b1c8-05d7f92e84a3
+        - !<reference> f5a82c40-6d1e-4b97-8320-c9e64a51fb08
+      GraphStatus: Invalid
+  SourceHash: 3d0b66b31df889e2d13e09f44b0e37f1
+  FileHash: 9aef777ef755c29cc87405075887a23f
+  NativePackageItems:
+    []

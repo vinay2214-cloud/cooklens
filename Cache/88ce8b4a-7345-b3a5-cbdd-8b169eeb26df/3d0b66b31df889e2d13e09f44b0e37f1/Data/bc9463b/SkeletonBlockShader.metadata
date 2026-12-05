@@ -1,0 +1,20 @@
+[
+
+	{
+		"type": "ReferencedId",
+		"id": "7127260145745414662:12810495565212058787",
+		"isUsed": true
+	},
+	{
+		"type": "ReferencedId",
+		"id": "17701446990599965591:9448774009149848328",
+		"isUsed": true
+	},{
+	"type": "BackendFlags",
+	"flags":
+	{
+		"NGS_FLAG_SHADER_TYPE": [ "Mesh3d" ],
+		"SCC_BACKEND_SHADER_FLAG_DISABLE_FRUSTUM_CULLING": [ "" ]
+	}
+}
+]

@@ -1,0 +1,20 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c8515ec9-c6f7-3df0-fb4f-66feb4ec45e6/ba738f96ff3e0f6233c8694f131bf62c/Data/585fa9db0126211b23c2ca31e0ca88ef/TextInputArea_c.js
+  ModuleFilePathRelCache: c8515ec9-c6f7-3df0-fb4f-66feb4ec45e6/ba738f96ff3e0f6233c8694f131bf62c/Data/cbfe114c1b4a35e73b5f335b21c49fe2/TextInputArea.js
+  SourceMapFilePathRelCache: c8515ec9-c6f7-3df0-fb4f-66feb4ec45e6/ba738f96ff3e0f6233c8694f131bf62c/Data/05cd2b366be7ff658cd66d067ec1dcf8/TextInputArea.js.map
+  CustomComponentTypes:
+    - caption: VoiceInputButton
+      typeName: AssignableType_1
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 7881b474-218c-4aca-8e17-e83ebd7175bb
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> b8d45244-462f-41ca-98f6-05dc8b889f08
+    - !<reference> b850585c-7dbf-495b-a5ce-cfcf327a0601
+    - !<reference> e76d984c-0228-4dc7-a69b-e65cd7157c8a
+    - !<reference> e1a800c3-8b12-49b1-8fe8-665f37e72bac
+    - !<reference> 9e20985a-9b2c-4007-9cda-12b75bf90fae
+    - !<reference> 48a6c48e-6f63-42e3-b804-8dd8cd514b47
+  SourceHash: ba738f96ff3e0f6233c8694f131bf62c
+  ScriptType: Component

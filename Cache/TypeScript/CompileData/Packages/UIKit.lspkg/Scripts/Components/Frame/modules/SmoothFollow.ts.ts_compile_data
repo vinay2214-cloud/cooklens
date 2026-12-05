@@ -1,0 +1,16 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 00d23117-9c75-a233-e7c9-059871816089/a1a175ba786abd7a025763cf4bd670cb/Data/936e2d4b20e3c5ffa82278ccf2be010c/SmoothFollow_c.js
+  ModuleFilePathRelCache: 00d23117-9c75-a233-e7c9-059871816089/a1a175ba786abd7a025763cf4bd670cb/Data/9d76bb11a6abbb37a11c8e812f0ceed7/SmoothFollow.js
+  SourceMapFilePathRelCache: 00d23117-9c75-a233-e7c9-059871816089/a1a175ba786abd7a025763cf4bd670cb/Data/0553efaef1ed9c9a63356a0838965da0/SmoothFollow.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> a9998337-15e1-459a-8154-3c425f48d734
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: a1a175ba786abd7a025763cf4bd670cb
+  ScriptType: Module

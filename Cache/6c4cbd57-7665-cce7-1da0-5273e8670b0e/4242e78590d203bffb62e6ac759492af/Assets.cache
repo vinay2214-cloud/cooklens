@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    e2a014da-0992-452f-b38d-7dbb28d18dbb: 6c4cbd57-7665-cce7-1da0-5273e8670b0e/4242e78590d203bffb62e6ac759492af/Data/hand.png
+  Assets:
+    - !<FileTexture/e2a014da-0992-452f-b38d-7dbb28d18dbb>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 769
+        Width: 64
+        Height: 64
+  SourceHash: 4242e78590d203bffb62e6ac759492af
+  FileHash: 95c56e09d46a674c3ef54de21c535c72
+  NativePackageItems:
+    []

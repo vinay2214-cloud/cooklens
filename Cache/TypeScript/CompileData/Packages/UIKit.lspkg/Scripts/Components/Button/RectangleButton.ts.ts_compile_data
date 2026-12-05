@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c1f4cea1-fdf9-1c3b-1b57-4b86d6553d7a/eaa055ca69000011dffc6cdb25517eef/Data/36e3b4b444435e5b15fae004db624ec4/RectangleButton_c.js
+  ModuleFilePathRelCache: c1f4cea1-fdf9-1c3b-1b57-4b86d6553d7a/eaa055ca69000011dffc6cdb25517eef/Data/9dff385617b9655aaab3e81310e29b49/RectangleButton.js
+  SourceMapFilePathRelCache: c1f4cea1-fdf9-1c3b-1b57-4b86d6553d7a/eaa055ca69000011dffc6cdb25517eef/Data/7bb8dbb2492e5a0c25fd0bfb9e3c8a8f/RectangleButton.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e2bc4b96-d6d7-4698-80ab-c736a30cbe1b
+    - !<reference> fc8f312e-0a6b-4a10-8539-c57630acc5e6
+  SourceHash: eaa055ca69000011dffc6cdb25517eef
+  ScriptType: Component

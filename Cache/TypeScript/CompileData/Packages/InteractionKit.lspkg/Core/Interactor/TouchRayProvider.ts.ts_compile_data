@@ -1,0 +1,14 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 921defa4-324f-672a-dcc8-6ae09ecd7fc9/6225774cc5bd0d4bb0f6d8dbc9e94e00/Data/936e2d4b20e3c5ffa82278ccf2be010c/TouchRayProvider_c.js
+  ModuleFilePathRelCache: 921defa4-324f-672a-dcc8-6ae09ecd7fc9/6225774cc5bd0d4bb0f6d8dbc9e94e00/Data/6731066640788e57caeb63935fae122b/TouchRayProvider.js
+  SourceMapFilePathRelCache: 921defa4-324f-672a-dcc8-6ae09ecd7fc9/6225774cc5bd0d4bb0f6d8dbc9e94e00/Data/f4122565fff71c215d50d2b53316d853/TouchRayProvider.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 6bdd11fe-152e-4871-b6f2-33aafe10f7dc
+    - !<reference> 6e921876-8811-4ccc-99e5-2f52f2e72815
+    - !<reference> d0aa2769-41a3-4008-b9b4-8224219a44c4
+  SourceHash: 6225774cc5bd0d4bb0f6d8dbc9e94e00
+  ScriptType: Module

@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c082295e-f432-9f09-ad51-b9b29399ee72/e1c22940b335428a00ce1ee7bf044040/Data/936e2d4b20e3c5ffa82278ccf2be010c/CursorVisual_c.js
+  ModuleFilePathRelCache: c082295e-f432-9f09-ad51-b9b29399ee72/e1c22940b335428a00ce1ee7bf044040/Data/5a55c8d8b94a1423cfaf81ab6d448dfe/CursorVisual.js
+  SourceMapFilePathRelCache: c082295e-f432-9f09-ad51-b9b29399ee72/e1c22940b335428a00ce1ee7bf044040/Data/4ccfd2f292445139ed9e195e96963934/CursorVisual.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> a46793ce-47b1-4d16-9271-527c3b7afa0c
+    - !<reference> 94d95fcb-6459-4011-902d-1516e65fb2ef
+    - !<reference> 953f08a7-dfa8-405e-8117-2c000f5d967d
+    - !<reference> 909fc6fb-1075-43f2-ad49-cb209dfed6ec
+    - !<reference> fff9d02e-bf08-4d70-a6a4-51e321eda1f3
+    - !<reference> 897cd062-4ccf-4434-aa04-7b24bbf6b615
+  SourceHash: e1c22940b335428a00ce1ee7bf044040
+  ScriptType: Module

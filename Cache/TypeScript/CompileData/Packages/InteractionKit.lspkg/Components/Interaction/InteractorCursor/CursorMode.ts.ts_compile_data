@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 9f111550-b6ba-77f7-8582-9f022c2683c4/de2e652ed56c1d77399b531136ab25ac/Data/936e2d4b20e3c5ffa82278ccf2be010c/CursorMode_c.js
+  ModuleFilePathRelCache: 9f111550-b6ba-77f7-8582-9f022c2683c4/de2e652ed56c1d77399b531136ab25ac/Data/500482c8657f6a827836d51ee56c960d/CursorMode.js
+  SourceMapFilePathRelCache: 9f111550-b6ba-77f7-8582-9f022c2683c4/de2e652ed56c1d77399b531136ab25ac/Data/78b9f648409b465bd8b15b4c94032d5a/CursorMode.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: de2e652ed56c1d77399b531136ab25ac
+  ScriptType: Module

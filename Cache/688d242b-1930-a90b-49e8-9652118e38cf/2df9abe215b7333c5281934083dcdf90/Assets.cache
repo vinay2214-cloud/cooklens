@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b8f186b5-37a2-47d1-b389-3f1cf794e330: 688d242b-1930-a90b-49e8-9652118e38cf/2df9abe215b7333c5281934083dcdf90/Data/incoming-video.png
+  Assets:
+    - !<FileTexture/b8f186b5-37a2-47d1-b389-3f1cf794e330>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 760
+        Width: 64
+        Height: 64
+  SourceHash: 2df9abe215b7333c5281934083dcdf90
+  FileHash: 7fa428aa268e7a7f42e8db7cfc372ca3
+  NativePackageItems:
+    []

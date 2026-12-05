@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: e90f5f76-b9d3-34ff-f644-e5df13955e25/354aaeb0d98bfd221a570664a4265020/Data/936e2d4b20e3c5ffa82278ccf2be010c/LongPressButtonParameters_c.js
+  ModuleFilePathRelCache: e90f5f76-b9d3-34ff-f644-e5df13955e25/354aaeb0d98bfd221a570664a4265020/Data/b8d468f1b2b8e682d7f5ada96d3c0a73/LongPressButtonParameters.js
+  SourceMapFilePathRelCache: e90f5f76-b9d3-34ff-f644-e5df13955e25/354aaeb0d98bfd221a570664a4265020/Data/58ecc458766c53178ca9db7d715573f9/LongPressButtonParameters.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 1330c8c0-fbbf-4ad0-a57f-08f20e70c719
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> eaf7f1aa-efd6-47bb-b903-be1eeb6db5f5
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+    - !<reference> 1bf2ab61-9a59-4336-be27-bd07b9036f09
+    - !<reference> 6853348e-b820-4959-8593-ddaf55f6ed49
+  SourceHash: 354aaeb0d98bfd221a570664a4265020
+  ScriptType: Module

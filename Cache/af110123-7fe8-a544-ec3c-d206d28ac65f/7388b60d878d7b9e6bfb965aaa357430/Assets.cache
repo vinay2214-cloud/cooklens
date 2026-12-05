@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b210e9d8-8a65-493a-80d5-e383d8970b3c: af110123-7fe8-a544-ec3c-d206d28ac65f/7388b60d878d7b9e6bfb965aaa357430/Data/syncing.png
+  Assets:
+    - !<FileTexture/b210e9d8-8a65-493a-80d5-e383d8970b3c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1036
+        Width: 64
+        Height: 64
+  SourceHash: 7388b60d878d7b9e6bfb965aaa357430
+  FileHash: ae33db8bdd409e1a4a96f09dcfd5305c
+  NativePackageItems:
+    []

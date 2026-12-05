@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: cdb784a0-c2b4-d021-3d7f-1564bdd2e734/7ab5e29045e95f98cb41ae6c4106bee6/Data/936e2d4b20e3c5ffa82278ccf2be010c/HandType_c.js
+  ModuleFilePathRelCache: cdb784a0-c2b4-d021-3d7f-1564bdd2e734/7ab5e29045e95f98cb41ae6c4106bee6/Data/c1816fbc232b02e2b0e77f7c5590dfab/HandType.js
+  SourceMapFilePathRelCache: cdb784a0-c2b4-d021-3d7f-1564bdd2e734/7ab5e29045e95f98cb41ae6c4106bee6/Data/edac2c2608c5a70fbf9121723891dcef/HandType.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 7ab5e29045e95f98cb41ae6c4106bee6
+  ScriptType: Module

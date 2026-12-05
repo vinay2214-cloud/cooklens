@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: f1d4d836-eee2-6df7-307a-594c08939356/181fafd5a63c095227ef3a9691e85aaa/Data/936e2d4b20e3c5ffa82278ccf2be010c/Joints_c.js
+  ModuleFilePathRelCache: f1d4d836-eee2-6df7-307a-594c08939356/181fafd5a63c095227ef3a9691e85aaa/Data/ad425fdc6d72f2942f80fa9e06958f79/Joints.js
+  SourceMapFilePathRelCache: f1d4d836-eee2-6df7-307a-594c08939356/181fafd5a63c095227ef3a9691e85aaa/Data/b6f4867d2cf71aa764e7e25803a7d56b/Joints.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 181fafd5a63c095227ef3a9691e85aaa
+  ScriptType: Module

@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: f3f984ff-ef91-75f0-8b83-5bea65539237/4362ae44d010f82270b422f8edd1c365/Data/805b890e7442a1d7e4bf4f297162a339/Billboard_c.js
+  ModuleFilePathRelCache: f3f984ff-ef91-75f0-8b83-5bea65539237/4362ae44d010f82270b422f8edd1c365/Data/0b94de06fe33d464c568a4001ce8b221/Billboard.js
+  SourceMapFilePathRelCache: f3f984ff-ef91-75f0-8b83-5bea65539237/4362ae44d010f82270b422f8edd1c365/Data/063a6ab80294edcdf2ec2f3448e2a0fe/Billboard.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 0cc5589b-0e7b-48f4-9e0e-f32dea1301f8
+    - !<reference> c5b2ea63-ef2a-4a53-9820-7f8ee46cf627
+  SourceHash: 4362ae44d010f82270b422f8edd1c365
+  ScriptType: Component

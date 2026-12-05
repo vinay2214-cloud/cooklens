@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: c6a817d4-490b-6e39-8bb5-83220783d384/aed2308a00c9e1a82a8218dd85d09f3d/Data/936e2d4b20e3c5ffa82278ccf2be010c/SecondaryGradients_c.js
+  ModuleFilePathRelCache: c6a817d4-490b-6e39-8bb5-83220783d384/aed2308a00c9e1a82a8218dd85d09f3d/Data/ad1bffc541a65a9e04b6fa18d9909fb4/SecondaryGradients.js
+  SourceMapFilePathRelCache: c6a817d4-490b-6e39-8bb5-83220783d384/aed2308a00c9e1a82a8218dd85d09f3d/Data/969b5345ee3a584b5e5dd1c92fedfd9f/SecondaryGradients.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 40826dc0-89c9-4b51-a61d-3e8693f88b1f
+  SourceHash: aed2308a00c9e1a82a8218dd85d09f3d
+  ScriptType: Module

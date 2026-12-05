@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: bfdd83da-6879-33d3-388a-a8ec137d5430/131b8704289cd355a5e85468978766b1/Data/936e2d4b20e3c5ffa82278ccf2be010c/Stagger_c.js
+  ModuleFilePathRelCache: bfdd83da-6879-33d3-388a-a8ec137d5430/131b8704289cd355a5e85468978766b1/Data/970da066e1d31b15e589ef7cd990bf1c/Stagger.js
+  SourceMapFilePathRelCache: bfdd83da-6879-33d3-388a-a8ec137d5430/131b8704289cd355a5e85468978766b1/Data/ecf18e5d66f5855d943fa8582ce025fc/Stagger.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> d68ea063-4eb1-4752-8d8c-b191b95b5837
+  SourceHash: 131b8704289cd355a5e85468978766b1
+  ScriptType: Module

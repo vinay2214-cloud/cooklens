@@ -1,0 +1,80 @@
+{ 
+	"ui": 
+	[
+		{
+        	"label": "Graph Parameters",
+        	"widget": "group_start"
+        },
+{
+                	"bindingName": "fadeColor",
+                	"label":       "Fade Color",
+                	"widget":      "color",
+                	"sortIndex":   "0",
+                	"hint":        "Color applied to the vertical edge fade",
+                	"default":     "0.14902"
+                },
+                
+                {
+                	"bindingName": "radius",
+                	"label":       "radius",
+                	"widget":      "spinbox",
+                	"step":        "0.01",
+                	"sortIndex":   "0",
+                	"hint":        "",
+                	"default":     "0.5"
+                },
+                
+                {
+                	"bindingName": "fadeSize",
+                	"label":       "fadeSize",
+                	"widget":      "spinbox",
+                	"step":        "0.01",
+                	"sortIndex":   "0",
+                	"hint":        "Vertical fade reach in normalized UV",
+                	"default":     "0.2"
+                },
+                
+                {
+                	"bindingName": "maxOpacity",
+                	"label":       "maxOpacity",
+                	"widget":      "spinbox",
+                	"step":        "0.01",
+                	"sortIndex":   "0",
+                	"hint":        "Maximum edge shade opacity",
+                	"default":     "0.28"
+                },
+                
+                {
+                	"bindingName": "windowSize",
+                	"label":       "WindowSize",
+                	"widget":      "spinbox",
+                	"step":        "0.01",
+                	"sortIndex":   "0",
+                	"hint":        "Local-space size used to clip the fade to rounded corners",
+                	"default":     "1.0"
+                },
+
+        {
+        	"widget": "group_end"
+        },
+        
+		
+	{
+		"bindingName": "alphaTestThreshold",
+		"widget": "slider",
+		"min" : 0.0,
+		"max" : 1.0,
+		"step": 0.001,
+		"default": 0.5,
+		"hint": "When the 'Alpha Test' blend mode is enabled, pixels with alpha values lower than this disappear."
+	}
+	
+	],
+	
+	"shaderType": "Mesh3d",
+	
+	"extraDefines":
+	[
+		"SC_ENABLE_RT_CASTER"
+	]
+}

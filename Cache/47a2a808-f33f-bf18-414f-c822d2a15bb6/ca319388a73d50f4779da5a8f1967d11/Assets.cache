@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    27783e79-20d3-4b01-b3bf-3936c989e715: 47a2a808-f33f-bf18-414f-c822d2a15bb6/ca319388a73d50f4779da5a8f1967d11/Data/check_system3_light_gray.png
+  Assets:
+    - !<FileTexture/27783e79-20d3-4b01-b3bf-3936c989e715>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 863
+        Width: 64
+        Height: 64
+  SourceHash: ca319388a73d50f4779da5a8f1967d11
+  FileHash: bd8fe93aa644ee11f0c73337c868cb2e
+  NativePackageItems:
+    []

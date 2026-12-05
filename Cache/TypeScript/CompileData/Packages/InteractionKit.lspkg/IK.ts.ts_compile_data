@@ -1,0 +1,17 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: ca797764-a72e-ae9b-267a-9c7814118d7e/2925a2702dc9f8e1317f9037a92a2792/Data/936e2d4b20e3c5ffa82278ccf2be010c/IK_c.js
+  ModuleFilePathRelCache: ca797764-a72e-ae9b-267a-9c7814118d7e/2925a2702dc9f8e1317f9037a92a2792/Data/465831391a84b1d8f04cadf750b66313/IK.js
+  SourceMapFilePathRelCache: ca797764-a72e-ae9b-267a-9c7814118d7e/2925a2702dc9f8e1317f9037a92a2792/Data/29668749e796684fee43c21ba4daffe6/IK.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 3f76adcc-3ad5-4aac-b295-c7ed9a665970
+    - !<reference> 39c007b0-9848-4827-88e2-995458326e63
+    - !<reference> 69634732-79d2-4160-a816-ad44e4e36798
+    - !<reference> 365a8f3d-1305-4b58-b7ee-252d9b223c7b
+    - !<reference> 3330c392-cedc-49d4-baed-6d268b073cac
+    - !<reference> 70b242f2-62d6-4bc4-9f74-f48145a3d14a
+  SourceHash: 2925a2702dc9f8e1317f9037a92a2792
+  ScriptType: Module

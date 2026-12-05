@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 944a8010-5b09-1b1a-06d5-11ceceeff68d/e1bd9be2a780601f0710c7311940679b/Data/b18a6339c2b6441a0f2a83f9c8b86c0a/ScreenTransformAdapter_c.js
+  ModuleFilePathRelCache: 944a8010-5b09-1b1a-06d5-11ceceeff68d/e1bd9be2a780601f0710c7311940679b/Data/f3626b3def6b1e4db67d966b2ae8021c/ScreenTransformAdapter.js
+  SourceMapFilePathRelCache: 944a8010-5b09-1b1a-06d5-11ceceeff68d/e1bd9be2a780601f0710c7311940679b/Data/62cc43517afa2c455abc849d7e5617b4/ScreenTransformAdapter.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: e1bd9be2a780601f0710c7311940679b
+  ScriptType: Component

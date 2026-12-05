@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    b1e5a7f6-5b78-4149-a928-2ea62a32f2ed: 0f2080cf-380c-c538-5716-86389781e489/b5a1638a719a58da4f6922e129872905/Data/reset-alt.png
+  Assets:
+    - !<FileTexture/b1e5a7f6-5b78-4149-a928-2ea62a32f2ed>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1018
+        Width: 64
+        Height: 64
+  SourceHash: b5a1638a719a58da4f6922e129872905
+  FileHash: db5300756f47373b5648585e53dd1eac
+  NativePackageItems:
+    []

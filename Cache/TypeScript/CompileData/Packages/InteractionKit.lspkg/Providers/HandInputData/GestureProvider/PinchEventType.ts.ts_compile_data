@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 129fe965-80e1-89ed-ccb4-aec66845b6cc/6bc05c52d1ec3d93eac5611e9469bd6c/Data/936e2d4b20e3c5ffa82278ccf2be010c/PinchEventType_c.js
+  ModuleFilePathRelCache: 129fe965-80e1-89ed-ccb4-aec66845b6cc/6bc05c52d1ec3d93eac5611e9469bd6c/Data/8b22fe6ff24d3d326a424bd3b1672615/PinchEventType.js
+  SourceMapFilePathRelCache: 129fe965-80e1-89ed-ccb4-aec66845b6cc/6bc05c52d1ec3d93eac5611e9469bd6c/Data/225b058a5b5eeed2f836005bce9a8fcb/PinchEventType.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> e5f74e85-df79-4c16-bfa5-27b254fc3132
+  SourceHash: 6bc05c52d1ec3d93eac5611e9469bd6c
+  ScriptType: Module

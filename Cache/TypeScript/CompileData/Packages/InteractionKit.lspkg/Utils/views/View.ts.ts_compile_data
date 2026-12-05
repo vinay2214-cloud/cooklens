@@ -1,0 +1,13 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: d2b71f81-efc0-7dcf-3f01-de1e51665af1/62dabc00c199e9b431ede69c5277425c/Data/936e2d4b20e3c5ffa82278ccf2be010c/View_c.js
+  ModuleFilePathRelCache: d2b71f81-efc0-7dcf-3f01-de1e51665af1/62dabc00c199e9b431ede69c5277425c/Data/15c5b3a50e53250b30b214899c1f05cd/View.js
+  SourceMapFilePathRelCache: d2b71f81-efc0-7dcf-3f01-de1e51665af1/62dabc00c199e9b431ede69c5277425c/Data/8b81f10260d0cb51d3c16ae36962262e/View.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+  SourceHash: 62dabc00c199e9b431ede69c5277425c
+  ScriptType: Module

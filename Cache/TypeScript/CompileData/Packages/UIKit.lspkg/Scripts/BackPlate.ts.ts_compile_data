@@ -1,0 +1,20 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 91a30e26-c6b5-b855-30ca-369b9308bef0/615d5552d7fc174b8f9e3fe59ce0bb2c/Data/f58ce59fb981c6d6fd8d94484ded8502/BackPlate_c.js
+  ModuleFilePathRelCache: 91a30e26-c6b5-b855-30ca-369b9308bef0/615d5552d7fc174b8f9e3fe59ce0bb2c/Data/e1bd27ce133d638a331c49f9196e0a25/BackPlate.js
+  SourceMapFilePathRelCache: 91a30e26-c6b5-b855-30ca-369b9308bef0/615d5552d7fc174b8f9e3fe59ce0bb2c/Data/2a655e89b1df9c2caccb5c9c02f063e7/BackPlate.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    - !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+    - !<reference> 7086d3b2-7004-4ea9-8675-7df51dbe3b82
+    - !<reference> 42cfca48-1ed3-4d94-87b8-42bc67a12229
+    - !<reference> 74a1f31d-2ca5-4de7-af78-112d4b136b66
+    - !<reference> 864f7519-f195-4bd8-9ef9-5a1ecd87a956
+    - !<reference> 9232ad05-e0fe-4844-9c7e-c973bbd8747c
+    - !<reference> 48071008-b75d-4750-9584-0b096f0b832d
+    - !<reference> 745c6ff1-381b-4868-b451-274df224ae6c
+    - !<reference> 94679084-d955-44b5-8817-a255a2bde893
+  SourceHash: 615d5552d7fc174b8f9e3fe59ce0bb2c
+  ScriptType: Component

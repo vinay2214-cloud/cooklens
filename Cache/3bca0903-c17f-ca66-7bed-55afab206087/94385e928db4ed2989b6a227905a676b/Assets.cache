@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    67b5d5f6-a8b3-4bf8-8150-fcae8ce165d6: 3bca0903-c17f-ca66-7bed-55afab206087/94385e928db4ed2989b6a227905a676b/Data/portrait.png
+  Assets:
+    - !<FileTexture/67b5d5f6-a8b3-4bf8-8150-fcae8ce165d6>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 677
+        Width: 64
+        Height: 64
+  SourceHash: 94385e928db4ed2989b6a227905a676b
+  FileHash: 1d27aa2de24058acab55f08fcc3828e9
+  NativePackageItems:
+    []

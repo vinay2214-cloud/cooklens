@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    19347693-9a62-47ce-b637-b9333472c316: 75eee7e1-b32b-341c-fddf-48424d93a51b/d28f394c56a71e80bb38a6524db225f9/Data/eye-off.png
+  Assets:
+    - !<FileTexture/19347693-9a62-47ce-b637-b9333472c316>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1034
+        Width: 64
+        Height: 64
+  SourceHash: d28f394c56a71e80bb38a6524db225f9
+  FileHash: 32ece375076c737b8067b40f9d87b1cd
+  NativePackageItems:
+    []

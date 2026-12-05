@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    7c2dfe32-87fe-4261-b8a2-b8a996b68dcf: 6df93945-48a8-0b8f-b3b4-000e6600b369/9041ba9b67aab777dd830a59f4cd8d3c/Data/checkmark.png
+  Assets:
+    - !<FileTexture/7c2dfe32-87fe-4261-b8a2-b8a996b68dcf>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 513
+        Width: 64
+        Height: 64
+  SourceHash: 9041ba9b67aab777dd830a59f4cd8d3c
+  FileHash: fb31bdad6f3832c63f72c0b2a92127b3
+  NativePackageItems:
+    []

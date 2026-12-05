@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 6cdaab63-f422-be28-b43e-a23167996275/94a5be990d05e0643a5e42a91befdc11/Data/936e2d4b20e3c5ffa82278ccf2be010c/HeadlockTranslationCalculator_c.js
+  ModuleFilePathRelCache: 6cdaab63-f422-be28-b43e-a23167996275/94a5be990d05e0643a5e42a91befdc11/Data/fa14510d9178a5af17b267217fd2aff2/HeadlockTranslationCalculator.js
+  SourceMapFilePathRelCache: 6cdaab63-f422-be28-b43e-a23167996275/94a5be990d05e0643a5e42a91befdc11/Data/76fb1f89a732584bf860ad34ee76235b/HeadlockTranslationCalculator.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: 94a5be990d05e0643a5e42a91befdc11
+  ScriptType: Module

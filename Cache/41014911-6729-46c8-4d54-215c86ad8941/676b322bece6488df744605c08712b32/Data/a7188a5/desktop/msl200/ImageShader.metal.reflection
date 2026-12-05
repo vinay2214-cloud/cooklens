@@ -1,0 +1,163 @@
+//SG_REFLECTION_BEGIN(200)
+//attribute vec4 boneData 5
+//attribute vec3 blendShape0Pos 6
+//attribute vec3 blendShape0Normal 12
+//attribute vec3 blendShape1Pos 7
+//attribute vec3 blendShape1Normal 13
+//attribute vec3 blendShape2Pos 8
+//attribute vec3 blendShape2Normal 14
+//attribute vec3 blendShape3Pos 9
+//attribute vec3 blendShape4Pos 10
+//attribute vec3 blendShape5Pos 11
+//attribute vec4 position 0
+//attribute vec3 normal 1
+//attribute vec4 tangent 2
+//attribute vec2 texture0 3
+//attribute vec2 texture1 4
+//attribute vec4 color 18
+//output vec4 sc_FragData0 0
+//sampler sampler baseTexSmpSC 0:25
+//sampler sampler intensityTextureSmpSC 0:26
+//sampler sampler opacityTexSmpSC 0:27
+//sampler sampler sc_RayTracingHitCasterIdAndBarycentricSmpSC 0:31
+//sampler sampler sc_RayTracingRayDirectionSmpSC 0:32
+//sampler sampler sc_ScreenTextureSmpSC 0:34
+//texture texture2D baseTex 0:3:0:25
+//texture texture2D intensityTexture 0:4:0:26
+//texture texture2D opacityTex 0:5:0:27
+//texture utexture2D sc_RayTracingHitCasterIdAndBarycentric 0:16:0:31
+//texture texture2D sc_RayTracingRayDirection 0:17:0:32
+//texture texture2D sc_ScreenTexture 0:19:0:34
+//ubo float sc_BonesUBO 2:6:96  {
+//sc_Bone_t sc_Bones 0:[1]:96
+//float4 sc_Bones.boneMatrix 0:[3]:16
+//float4 sc_Bones.normalMatrix 48:[3]:16
+//}
+//ubo float sc_CameraUBO 1:1:1920  {
+//float4 sc_Time 0
+//float4 sc_UniformConstants 16
+//float4x4 sc_ViewProjectionMatrixArray 32:[4]:64
+//float4x4 sc_ProjectionMatrixArray 544:[4]:64
+//float4x4 sc_ViewMatrixArray 1056:[4]:64
+//float4x4 sc_PrevFrameViewProjectionMatrixArray 1568:[4]:64
+//float4 sc_CurrentRenderTargetDims 1824
+//float4 sc_StereoClipPlanes 1856:[2]:16
+//sc_Camera_t sc_Camera 1888
+//float3 sc_Camera.position 0
+//float sc_Camera.aspect 16
+//float2 sc_Camera.clipPlanes 24
+//}
+//ubo float sc_DrawCallUBO 2:3:320  {
+//float4x4 sc_ModelMatrix 0
+//float4x4 sc_ModelMatrixInverse 64
+//float3x3 sc_NormalMatrix 128
+//float sc_ShadowDensity 176
+//float4 sc_ShadowColor 192
+//float4 weights0 272
+//float4 weights1 288
+//int sc_ViewMask 304
+//}
+//ubo int sc_RTCasterUBO 2:5:80  {
+//uint4 sc_RayTracingCasterConfiguration 0
+//uint4 sc_RayTracingCasterOffsetPNTC 16
+//uint4 sc_RayTracingCasterOffsetTexture 32
+//uint4 sc_RayTracingCasterFormatPNTC 48
+//uint4 sc_RayTracingCasterFormatTexture 64
+//}
+//ubo float UserUniforms 2:0:576  {
+//float2 sc_TAAJitterOffset 0
+//float4x4 sc_PrevFrameModelMatrix 16
+//float4 voxelization_params_0 80
+//float4 voxelization_params_frustum_lrbt 96
+//float4 voxelization_params_frustum_nf 112
+//float3 voxelization_params_camera_pos 128
+//float4x4 sc_ModelMatrixVoxelization 144
+//float correctedIntensity 208
+//float3x3 intensityTextureTransform 224
+//float4 intensityTextureUvMinMax 272
+//float4 intensityTextureBorderColor 288
+//int PreviewEnabled 304
+//float alphaTestThreshold 308
+//float4 baseColor 320
+//float3x3 baseTexTransform 336
+//float4 baseTexUvMinMax 384
+//float4 baseTexBorderColor 400
+//float2 uv2Scale 416
+//float2 uv2Offset 424
+//float2 uv3Scale 432
+//float2 uv3Offset 440
+//float3x3 opacityTexTransform 448
+//float4 opacityTexUvMinMax 496
+//float4 opacityTexBorderColor 512
+//float opacityMul 528
+//float Port_Speed_N022 532
+//float Port_Speed_N063 536
+//float4 Port_Default_N369 544
+//float Port_Default_N204 560
+//float depthRef 564
+//}
+//ssbo int sc_RayTracingCasterIndexBuffer 0:0:4  {
+//uint sc_RayTracingCasterTriangles 0:[1]:4
+//}
+//ssbo float sc_RayTracingCasterNonAnimatedVertexBuffer 0:2:4  {
+//float sc_RayTracingCasterNonAnimatedVertices 0:[1]:4
+//}
+//ssbo float sc_RayTracingCasterVertexBuffer 0:1:4  {
+//float sc_RayTracingCasterVertices 0:[1]:4
+//}
+//spec_const bool ENABLE_BASE_TEX 0 0
+//spec_const bool ENABLE_OPACITY_TEX 1 0
+//spec_const bool ENABLE_STIPPLE_PATTERN_TEST 2 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_baseTex 3 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_intensityTexture 4 0
+//spec_const bool SC_USE_CLAMP_TO_BORDER_opacityTex 5 0
+//spec_const bool SC_USE_UV_MIN_MAX_baseTex 6 0
+//spec_const bool SC_USE_UV_MIN_MAX_intensityTexture 7 0
+//spec_const bool SC_USE_UV_MIN_MAX_opacityTex 8 0
+//spec_const bool SC_USE_UV_TRANSFORM_baseTex 9 0
+//spec_const bool SC_USE_UV_TRANSFORM_intensityTexture 10 0
+//spec_const bool SC_USE_UV_TRANSFORM_opacityTex 11 0
+//spec_const bool Tweak_N11 12 0
+//spec_const bool Tweak_N67 13 0
+//spec_const bool baseTexHasSwappedViews 14 0
+//spec_const bool intensityTextureHasSwappedViews 15 0
+//spec_const bool opacityTexHasSwappedViews 16 0
+//spec_const bool sc_BlendMode_Custom 17 0
+//spec_const bool sc_DepthOnly 18 0
+//spec_const bool sc_FramebufferFetch 19 0
+//spec_const bool sc_MotionVectorsPass 20 0
+//spec_const bool sc_OutputBounds 21 0
+//spec_const bool sc_ProjectiveShadowsCaster 22 0
+//spec_const bool sc_RayTracingCasterForceOpaque 23 0
+//spec_const bool sc_RenderAlphaToColor 24 0
+//spec_const bool sc_ScreenTextureHasSwappedViews 25 0
+//spec_const bool sc_TAAEnabled 26 0
+//spec_const bool sc_VertexBlendingUseNormals 27 0
+//spec_const bool sc_VertexBlending 28 0
+//spec_const bool sc_Voxelization 29 0
+//spec_const bool uv2EnableAnimation 30 0
+//spec_const bool uv3EnableAnimation 31 0
+//spec_const int NODE_13_DROPLIST_ITEM 32 0
+//spec_const int NODE_27_DROPLIST_ITEM 33 0
+//spec_const int NODE_49_DROPLIST_ITEM 34 0
+//spec_const int NODE_69_DROPLIST_ITEM 35 0
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_baseTex 36 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_intensityTexture 37 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_U_opacityTex 38 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_baseTex 39 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_intensityTexture 40 -1
+//spec_const int SC_SOFTWARE_WRAP_MODE_V_opacityTex 41 -1
+//spec_const int baseTexLayout 42 0
+//spec_const int intensityTextureLayout 43 0
+//spec_const int opacityTexLayout 44 0
+//spec_const int sc_BlendMode 45 0
+//spec_const int sc_DepthBufferMode 46 0
+//spec_const int sc_RenderingSpace 47 -1
+//spec_const int sc_ScreenTextureLayout 48 0
+//spec_const int sc_ShaderCacheConstant 49 0
+//spec_const int sc_SimulatedShadingRate 50 0
+//spec_const int sc_SkinBonesCount 51 0
+//spec_const int sc_SoftwareBlendMode 52 0
+//spec_const int sc_StereoRenderingMode 53 0
+//spec_const int sc_StereoRendering_IsClipDistanceEnabled 54 0
+//SG_REFLECTION_END

@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    95fb3004-0896-48dc-84c2-b3a7d869d8c6: 96a21738-1c4c-03e4-bfad-2b2354622384/8c820929876def2f7bc4c4efc1570a1e/Data/download.png
+  Assets:
+    - !<FileTexture/95fb3004-0896-48dc-84c2-b3a7d869d8c6>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 742
+        Width: 64
+        Height: 64
+  SourceHash: 8c820929876def2f7bc4c4efc1570a1e
+  FileHash: 1e5da0acdc37728604e676b0b865c2b4
+  NativePackageItems:
+    []

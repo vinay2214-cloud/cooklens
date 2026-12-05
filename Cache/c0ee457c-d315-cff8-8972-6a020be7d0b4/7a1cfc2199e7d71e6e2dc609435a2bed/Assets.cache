@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    2bc3b1bc-72d8-4a0f-bf91-528d9d94418c: c0ee457c-d315-cff8-8972-6a020be7d0b4/7a1cfc2199e7d71e6e2dc609435a2bed/Data/wifi-3.png
+  Assets:
+    - !<FileTexture/2bc3b1bc-72d8-4a0f-bf91-528d9d94418c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 1117
+        Width: 64
+        Height: 64
+  SourceHash: 7a1cfc2199e7d71e6e2dc609435a2bed
+  FileHash: 9b6d58ed8397e43c16e694ea4cc4ca18
+  NativePackageItems:
+    []

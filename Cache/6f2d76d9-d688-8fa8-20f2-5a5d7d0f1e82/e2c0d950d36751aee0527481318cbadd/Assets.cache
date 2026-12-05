@@ -1,0 +1,16 @@
+- !<AssetCache>
+  AssetFiles:
+    1cdbe1ed-099a-4741-9261-c76772ced785: 6f2d76d9-d688-8fa8-20f2-5a5d7d0f1e82/e2c0d950d36751aee0527481318cbadd/Data/folder.png
+  Assets:
+    - !<FileTexture/1cdbe1ed-099a-4741-9261-c76772ced785>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Extension: png
+        Size:
+          bytes: 819
+        Width: 64
+        Height: 64
+  SourceHash: e2c0d950d36751aee0527481318cbadd
+  FileHash: cac2c1c688422da07791c2e0ed797965
+  NativePackageItems:
+    []

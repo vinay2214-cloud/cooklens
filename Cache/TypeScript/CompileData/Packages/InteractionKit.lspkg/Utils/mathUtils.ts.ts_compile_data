@@ -1,0 +1,12 @@
+- !<TypeScriptAssetCompileData>
+  CompiledComponentOrAssetPathRelCache: 1e8b2b4e-7630-2029-f636-3a87df92b89c/ecef3beed0312600b7d9e2cd693f2010/Data/936e2d4b20e3c5ffa82278ccf2be010c/mathUtils_c.js
+  ModuleFilePathRelCache: 1e8b2b4e-7630-2029-f636-3a87df92b89c/ecef3beed0312600b7d9e2cd693f2010/Data/fc180ac7c243c3ee78b850281a60f131/mathUtils.js
+  SourceMapFilePathRelCache: 1e8b2b4e-7630-2029-f636-3a87df92b89c/ecef3beed0312600b7d9e2cd693f2010/Data/f37eba849550172b7f2c3b1cbbb58895/mathUtils.js.map
+  CustomComponentTypes:
+    []
+  AncestorComponents:
+    []
+  CompilerDependencies:
+    []
+  SourceHash: ecef3beed0312600b7d9e2cd693f2010
+  ScriptType: Module
