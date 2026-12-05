@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/e0607bd8-0244-4f2d-8836-cdacd7a8a115>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7857c89e-9245-497f-88bc-ea65b52bec51
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7857c89e-9245-497f-88bc-ea65b52bec51
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5d2e77f6-f61c-4cfc-ade6-2756159227a0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5d2e77f6-f61c-4cfc-ade6-2756159227a0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c735e01c-6eee-41b1-8b42-c1d4dd6ec19f
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    title: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - title: BOARD
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string title = "BOARD"'
+    - // @input SceneObject cameraObject

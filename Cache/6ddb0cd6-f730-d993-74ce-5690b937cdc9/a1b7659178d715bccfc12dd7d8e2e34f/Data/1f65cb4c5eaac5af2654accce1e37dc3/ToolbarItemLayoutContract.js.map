@@ -1,1 +1,0 @@
-{"version":3,"file":"ToolbarItemLayoutContract.js","sourceRoot":"./","sources":["Packages/UIKit.lspkg/Scripts/Components/Toolbar/Helpers/ToolbarItemLayoutContract.ts"],"names":[],"mappings":";;AAKA,wDAQC;AARD,SAAgB,sBAAsB,CACpC,IAA+B,EAC/B,IAAU,EACV,SAAkB,EAClB,WAAoB;IAEpB,IAAI,CAAC,eAAe,CAAC,IAAI,EAAE,SAAS,CAAC,CAAA;IACrC,IAAI,CAAC,gBAAgB,CAAC,WAAW,CAAC,CAAA;AACpC,CAAC"}

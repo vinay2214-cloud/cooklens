@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/87869618-e2f2-4b77-b172-a07d542d1262>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> fe3aa72a-ce9a-45df-ab5f-e4b436a14fd5
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> fe3aa72a-ce9a-45df-ab5f-e4b436a14fd5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> afe5550f-23ce-4d51-a0f9-9092fc3f72a9
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/afe5550f-23ce-4d51-a0f9-9092fc3f72a9>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: acbbb4ea-834c-471a-8c9f-183f087d1e79
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    colliderHeightCm: false
+    ringDiameterCm: false
+    ringMaterial: false
+    stationId: false
+    tubeCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - stationId: board
+      ringDiameterCm: !<float> 18.000000
+      tubeCm: 1.200000
+      colliderHeightCm: !<float> 4.000000
+      ringMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string stationId = "board" {"widget":"combobox", "values":[{"label":"Board", "value":"board"}, {"label":"Pot", "value":"pot"}, {"label":"Pan", "value":"pan"}]}'
+    - // @input float ringDiameterCm = 18
+    - // @input float tubeCm = 1.2
+    - '// @input float colliderHeightCm = 4 {"hint":"Actual collider height is max(this, 8) so the pinch target is >= 8 cm"}'
+    - // @input Asset.Material ringMaterial

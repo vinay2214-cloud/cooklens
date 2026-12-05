@@ -1,0 +1,573 @@
+/**
+ * AppController.ts — entry @component on CookLensApp.
+ * Owns: the app state machine (Welcome -> Placing -> Prep -> Cooking -> Plating -> Done, + Paused from
+ *       Prep/Cooking/Plating), the CookClock + Conductor instances, per-frame push of the conductor
+ *       snapshot into rings / labels / NowCard / ControlsStrip, and the LEAF test surface.
+ * Size: >400 lines because it carries the state machine, render push and the LEAF test surface in one entry class.
+ * @inputs: NowCard, ControlsStrip, ScreenCards, 3 StationRing, 3 StationLabel, camera, default layout, settings.
+ * Must not: build UI (UI modules own all text/buttons), read getTime() for recipe time (CookClock is the
+ *           only time source), or touch sibling components from onAwake (all cross-component work is in onStart).
+ */
+import { NowCard } from "./NowCard";
+import { ControlsStrip } from "./ControlsStrip";
+import { ScreenCards } from "./ScreenCards";
+import { StationLabel } from "./StationLabel";
+import { StationRing } from "./StationRing";
+import { CookClock } from "./CookClock";
+import { Conductor } from "./Conductor";
+import { StationPlacer } from "./StationPlacer";
+import { InputRouter, Intent, IntentEvent } from "./InputRouter";
+import {
+    StationId,
+    STATION_IDS,
+    STATION_TITLES,
+    RingState,
+    ConductorSnapshot,
+    Schedule,
+    StationView,
+    BOARD_PREP_TASK_IDS,
+    COOKING_TASK_IDS,
+    PLATING_LINE,
+    PLATING_PILL,
+    getRecipe,
+    formatMmSs,
+} from "./RecipeStore";
+import {
+    LABEL_OFFSET_Y_CM,
+    COLOR_TEAL,
+    COLOR_AMBER,
+    COLOR_CORAL,
+    COLOR_SAGE,
+    COLOR_SAFFRON,
+    COLOR_GREY_TEAL,
+    COLOR_STEAM,
+} from "./CookLensSceneContracts";
+
+export type AppState = "Welcome" | "Placing" | "Prep" | "Cooking" | "Plating" | "Done" | "Paused";
+
+type ActiveState = "Prep" | "Cooking" | "Plating";
+
+@component
+export class AppController extends BaseScriptComponent {
+    /** LEAF access point: AppController.instance (set in onAwake). */
+    static instance: AppController | null = null;
+
+    @ui.group_start("UI modules")
+    @input
+    nowCard!: NowCard;
+
+    @input
+    controlsStrip!: ControlsStrip;
+
+    @input
+    screenCards!: ScreenCards;
+    @ui.group_end
+
+    @ui.group_start("Stations")
+    @input
+    ringBoard!: StationRing;
+
+    @input
+    ringPot!: StationRing;
+
+    @input
+    ringPan!: StationRing;
+
+    @input
+    labelBoard!: StationLabel;
+
+    @input
+    labelPot!: StationLabel;
+
+    @input
+    labelPan!: StationLabel;
+
+    @input
+    @hint("Camera SceneObject; default layout is relative to its position + yaw")
+    camera!: SceneObject;
+    @ui.group_end
+
+    @ui.group_start("Default layout")
+    @input
+    @hint("Board offset from camera (cm, x right, y up, -z forward). GUESS - tune in Preview")
+    layoutBoard: vec3 = new vec3(-35, -45, -80);
+
+    @input
+    @hint("Pot offset from camera (cm). GUESS - tune in Preview")
+    layoutPot: vec3 = new vec3(0, -40, -95);
+
+    @input
+    @hint("Pan offset from camera (cm). GUESS - tune in Preview")
+    layoutPan: vec3 = new vec3(35, -40, -90);
+    @ui.group_end
+
+    @ui.group_start("Settings")
+    @input
+    @hint("Start every run with DEMO speed on")
+    demoSpeedOnStart: boolean = false;
+
+    @input
+    @widget(new SliderWidget(2, 20, 1))
+    @hint("Clock multiplier when DEMO is on")
+    demoSpeedMultiplier: number = 10;
+
+    @input
+    @widget(new SliderWidget(5, 60, 1))
+    @hint("Recipe seconds left at which a timed task turns amber")
+    soonThresholdSec: number = 30;
+
+    @input
+    @hint("Wireframe every ring collider (takes effect on preview restart)")
+    debugColliders: boolean = false;
+    @ui.group_end
+
+    private clock!: CookClock;
+    private conductor!: Conductor;
+    private placer: StationPlacer | null = null;
+    private router: InputRouter | null = null;
+
+    private valid = false;
+    private started = false;
+    private painted = false;
+
+    private appState: AppState = "Welcome";
+    private pausedFrom: ActiveState | null = null;
+    private prepStartSec = 0;
+    /** Real time (getTime) when Placing opened; input-guard only, never recipe time. */
+    private placingOpenedAt = -1;
+    /** The Placing panel opens where Start was; ignore the same pinch landing on it. */
+    private static readonly PLACING_INPUT_GUARD_SEC = 0.6;
+    private totalSec = 0;
+
+    private rings: Record<StationId, StationRing> = {} as Record<StationId, StationRing>;
+    private labels: Record<StationId, StationLabel | null> = {} as Record<StationId, StationLabel | null>;
+
+    // Change caches so per-frame pushes only touch UI when something changed.
+    private lastLine1 = "";
+    private lastLine2 = "";
+    private lastLabelTime: Record<string, string> = {};
+    private lastLabelColor: Record<string, string> = {};
+
+    onAwake(): void {
+        AppController.instance = this;
+        this.clock = new CookClock(this.demoSpeedMultiplier);
+        this.conductor = new Conductor(getRecipe().tasks, this.soonThresholdSec);
+
+        const missing: string[] = [];
+        if (!this.nowCard) missing.push("nowCard");
+        if (!this.controlsStrip) missing.push("controlsStrip");
+        if (!this.screenCards) missing.push("screenCards");
+        if (!this.ringBoard) missing.push("ringBoard");
+        if (!this.ringPot) missing.push("ringPot");
+        if (!this.ringPan) missing.push("ringPan");
+        if (!this.camera) missing.push("camera");
+        if (missing.length > 0) {
+            print("AppController: required @input not wired: " + missing.join(", ") + ". Check bootstrap wiring.");
+            return;
+        }
+        if (!this.labelBoard || !this.labelPot || !this.labelPan) {
+            print("AppController: one or more StationLabel @inputs not wired; station digits will be missing.");
+        }
+        this.valid = true;
+        this.createEvent("OnStartEvent").bind(() => this.onStart());
+        this.createEvent("UpdateEvent").bind(() => this.onUpdate());
+    }
+
+    private onStart(): void {
+        this.rings = { board: this.ringBoard, pot: this.ringPot, pan: this.ringPan };
+        this.labels = {
+            board: this.labelBoard || null,
+            pot: this.labelPot || null,
+            pan: this.labelPan || null,
+        };
+
+        this.placer = new StationPlacer(
+            this.camera,
+            {
+                board: this.ringBoard.getSceneObject(),
+                pot: this.ringPot.getSceneObject(),
+                pan: this.ringPan.getSceneObject(),
+            },
+            { board: this.layoutBoard, pot: this.layoutPot, pan: this.layoutPan }
+        );
+
+        this.router = new InputRouter((id: StationId) => this.isRingCoral(id));
+        this.router.bind(this.nowCard, this.controlsStrip, this.screenCards, [this.ringBoard, this.ringPot, this.ringPan]);
+        this.router.onIntent.add((e: IntentEvent) => this.handleIntent(e));
+
+        for (const id of STATION_IDS) {
+            const label = this.labels[id];
+            if (label) label.setTitle(STATION_TITLES[id]);
+        }
+
+        if (this.debugColliders) {
+            for (const id of STATION_IDS) this.setColliderDebugAll(this.rings[id].getSceneObject(), true);
+        }
+        this.started = true;
+    }
+
+    private onUpdate(): void {
+        if (!this.valid || !this.started) return;
+        if (!this.painted) {
+            // First frame after every OnStart has run: UI modules are fully built.
+            this.painted = true;
+            this.enterWelcome();
+            return;
+        }
+
+        this.clock.tick(getDeltaTime());
+        const now = this.clock.now();
+        if (this.isActive(this.appState) || this.appState === "Paused") {
+            this.conductor.update(now);
+        }
+
+        // Phase transitions (polled so they never fire into a half-built frame).
+        if (this.appState === "Prep" && this.conductor.areDone(BOARD_PREP_TASK_IDS)) {
+            this.enterCooking();
+        } else if (this.appState === "Cooking" && this.conductor.isAllDone()) {
+            this.enterPlating();
+        }
+
+        this.render();
+    }
+
+    // ---------------------------------------------------------------- intents
+
+    /** Public so LEAF / debug code can drive the same path as the buttons. */
+    dispatch(intent: Intent, station: StationId | null = null): void {
+        this.handleIntent({ intent: intent, station: station });
+    }
+
+    private handleIntent(e: IntentEvent): void {
+        if (!this.started || !this.painted) return;
+        const now = this.clock.now();
+        switch (e.intent) {
+            case "start":
+                if (this.appState === "Welcome") this.enterPlacing();
+                break;
+            case "useDefaultLayout":
+                if (this.appState === "Placing") {
+                    if (getTime() - this.placingOpenedAt < AppController.PLACING_INPUT_GUARD_SEC) {
+                        print("AppController: ignored Use default layout within input guard after Start");
+                        break;
+                    }
+                    this.placeStations();
+                    this.screenCards.hidePlacing();
+                    this.enterPrep();
+                }
+                break;
+            case "complete":
+                if (this.appState === "Prep" || this.appState === "Cooking") {
+                    this.conductor.complete(now);
+                } else if (this.appState === "Plating") {
+                    this.enterDone();
+                }
+                break;
+            case "completeStation":
+                if ((this.appState === "Prep" || this.appState === "Cooking") && e.station) {
+                    this.conductor.completeStation(e.station, now);
+                }
+                break;
+            case "togglePause":
+                if (this.appState === "Paused") this.resume();
+                else if (this.isActive(this.appState)) this.pause();
+                break;
+            case "repeat": {
+                const snap = this.conductor.snapshot();
+                const cue = snap.current ? STATION_TITLES[snap.current.station] + ": " + snap.current.label : "nothing due";
+                print("AppController: repeat cue -> " + cue);
+                break;
+            }
+            case "toggleDemo": {
+                const on = this.clock.toggleDemo();
+                this.controlsStrip.setDemoOn(on);
+                break;
+            }
+            case "replace":
+                if (this.isActive(this.appState) || this.appState === "Paused") this.placeStations();
+                break;
+            case "cookAgain":
+                if (this.appState === "Done") this.enterWelcome();
+                break;
+        }
+    }
+
+    private isRingCoral(id: StationId): boolean {
+        if (this.appState !== "Prep" && this.appState !== "Cooking") return false;
+        const nowId = this.conductor.getNowTaskId();
+        if (!nowId) return false;
+        const snap = this.conductor.snapshot();
+        return snap.current !== null && snap.current.station === id;
+    }
+
+    // ---------------------------------------------------------------- states
+
+    private enterWelcome(): void {
+        this.appState = "Welcome";
+        this.pausedFrom = null;
+        this.clock.setDemoMultiplier(this.demoSpeedMultiplier);
+        this.clock.reset();
+        this.clock.setDemo(this.demoSpeedOnStart);
+        this.conductor.setSoonThreshold(this.soonThresholdSec);
+        this.conductor.reset();
+        if (this.placer) this.placer.clear();
+        this.prepStartSec = 0;
+        this.totalSec = 0;
+        this.resetCaches();
+
+        this.screenCards.hideDone();
+        this.screenCards.hidePlacing();
+        this.screenCards.showWelcome();
+        this.nowCard.setPaused(false);
+        this.nowCard.setVisible(false);
+        this.controlsStrip.setPaused(false);
+        this.controlsStrip.setDemoOn(this.clock.isDemo());
+        this.controlsStrip.setVisible(false);
+        this.setLabelsVisible(false);
+    }
+
+    private enterPlacing(): void {
+        this.appState = "Placing";
+        this.placingOpenedAt = getTime();
+        this.screenCards.hideWelcome();
+        // No World Query this pass: there is never a surface, so the default-layout button shows at once.
+        this.screenCards.showPlacing(true);
+    }
+
+    private enterPrep(): void {
+        this.appState = "Prep";
+        this.prepStartSec = this.clock.now();
+        this.conductor.release(BOARD_PREP_TASK_IDS, this.clock.now());
+        this.nowCard.setDonePillLabel("Done");
+        this.nowCard.setPaused(false);
+        this.nowCard.setVisible(true);
+        this.controlsStrip.setPaused(false);
+        this.controlsStrip.setVisible(true);
+        this.setLabelsVisible(true);
+        this.resetCaches();
+    }
+
+    private enterCooking(): void {
+        // Guard (03 §4): all 3 stations placed + Board prep done.
+        const placed = this.placer ? this.placer.getPlacedCount() : 0;
+        if (placed < 3 || !this.conductor.areDone(BOARD_PREP_TASK_IDS)) return;
+        this.appState = "Cooking";
+        this.conductor.release(COOKING_TASK_IDS, this.clock.now());
+    }
+
+    private enterPlating(): void {
+        this.appState = "Plating";
+        this.nowCard.setDonePillLabel(PLATING_PILL);
+        this.resetCaches();
+    }
+
+    private enterDone(): void {
+        this.appState = "Done";
+        this.totalSec = Math.max(0, this.clock.now() - this.prepStartSec);
+        this.nowCard.setVisible(false);
+        this.controlsStrip.setVisible(false);
+        this.setLabelsVisible(false);
+        this.screenCards.showDone(formatMmSs(this.totalSec));
+    }
+
+    private pause(): void {
+        if (!this.isActive(this.appState)) return;
+        this.pausedFrom = this.appState as ActiveState;
+        this.appState = "Paused";
+        this.clock.pause();
+        this.nowCard.setPaused(true);
+        this.controlsStrip.setPaused(true);
+    }
+
+    private resume(): void {
+        if (this.appState !== "Paused") return;
+        this.appState = this.pausedFrom || "Cooking";
+        this.pausedFrom = null;
+        this.clock.resume();
+        this.nowCard.setPaused(false);
+        this.controlsStrip.setPaused(false);
+        this.resetCaches();
+    }
+
+    private isActive(s: AppState): boolean {
+        return s === "Prep" || s === "Cooking" || s === "Plating";
+    }
+
+    // ---------------------------------------------------------------- placement
+
+    private placeStations(): void {
+        if (!this.placer) return;
+        this.placer.setLayout({ board: this.layoutBoard, pot: this.layoutPot, pan: this.layoutPan });
+        this.placer.useDefaultLayout();
+        for (const id of STATION_IDS) {
+            const label = this.labels[id];
+            if (!label || !this.placer.isPlaced(id)) continue;
+            const p = this.placer.getStationWorldPosition(id);
+            label.getSceneObject().getTransform().setWorldPosition(new vec3(p.x, p.y + LABEL_OFFSET_Y_CM, p.z));
+        }
+    }
+
+    private setLabelsVisible(visible: boolean): void {
+        for (const id of STATION_IDS) {
+            const label = this.labels[id];
+            if (label) label.setVisible(visible);
+        }
+    }
+
+    // ---------------------------------------------------------------- render
+
+    private render(): void {
+        const state = this.appState;
+        if (state === "Welcome" || state === "Placing" || state === "Done") return;
+
+        const paused = state === "Paused";
+        const phase: AppState = paused ? this.pausedFrom || "Cooking" : state;
+        const snap = this.conductor.snapshot();
+
+        for (const id of STATION_IDS) {
+            const view = snap.stations[id];
+            let ringState: RingState;
+            if (phase === "Plating") ringState = "plating";
+            else if (phase === "Prep" && id !== "board") ringState = "idle";
+            else ringState = view.state;
+            this.rings[id].setState(ringState, paused);
+            this.pushLabel(id, ringState, view, paused);
+        }
+
+        if (!paused) this.pushNowCard(phase, snap);
+    }
+
+    private pushLabel(id: StationId, ringState: RingState, view: StationView, paused: boolean): void {
+        const label = this.labels[id];
+        if (!label) return;
+        let text = "";
+        let color = COLOR_TEAL;
+        switch (ringState) {
+            case "running":
+                text = formatMmSs(view.remainingSec);
+                color = COLOR_TEAL;
+                break;
+            case "soon":
+                text = view.remainingSec > 0 ? formatMmSs(view.remainingSec) : "Ready";
+                color = COLOR_AMBER;
+                break;
+            case "now":
+                text = "Now";
+                color = COLOR_CORAL;
+                break;
+            case "waiting":
+                text = "in " + formatMmSs(view.remainingSec);
+                color = COLOR_TEAL;
+                break;
+            case "done":
+                text = "Done";
+                color = COLOR_SAGE;
+                break;
+            case "plating":
+                text = "";
+                color = COLOR_SAFFRON;
+                break;
+            default:
+                text = "";
+                color = COLOR_STEAM;
+        }
+        if (paused) color = COLOR_GREY_TEAL;
+        if (this.lastLabelTime[id] !== text) {
+            this.lastLabelTime[id] = text;
+            label.setTime(text);
+        }
+        const ck = color.toString();
+        if (this.lastLabelColor[id] !== ck) {
+            this.lastLabelColor[id] = ck;
+            label.setColor(color);
+        }
+    }
+
+    private pushNowCard(phase: AppState, snap: ConductorSnapshot): void {
+        let line1 = "";
+        let line2 = "";
+        if (phase === "Plating") {
+            line1 = PLATING_LINE;
+            line2 = "Pinch Plated when served";
+        } else if (snap.current) {
+            line1 = snap.current.label;
+            if (snap.next) {
+                line2 = "Next: " + STATION_TITLES[snap.next.station] + " · " + snap.next.label;
+                if (snap.next.inSec > 0) line2 += " in " + formatMmSs(snap.next.inSec);
+            }
+        } else if (snap.next) {
+            line1 = STATION_TITLES[snap.next.station] + " · " + snap.next.label;
+            line2 = snap.next.inSec > 0 ? "Due in " + formatMmSs(snap.next.inSec) : "Due now";
+        } else {
+            line1 = "All on track";
+        }
+        if (line1 !== this.lastLine1 || line2 !== this.lastLine2) {
+            this.lastLine1 = line1;
+            this.lastLine2 = line2;
+            this.nowCard.setLines(line1, line2);
+        }
+    }
+
+    private resetCaches(): void {
+        this.lastLine1 = "\u0000";
+        this.lastLine2 = "\u0000";
+        this.lastLabelTime = {};
+        this.lastLabelColor = {};
+    }
+
+    // ---------------------------------------------------------------- LEAF test surface
+
+    getAppState(): AppState {
+        return this.appState;
+    }
+
+    getSnapshot(): ConductorSnapshot {
+        return this.conductor.snapshot();
+    }
+
+    getSchedule(): Schedule {
+        return this.conductor.getSchedule();
+    }
+
+    getCoralCount(): number {
+        return this.conductor.getCoralCount();
+    }
+
+    getClockNow(): number {
+        return this.clock.now();
+    }
+
+    getClockSpeed(): number {
+        return this.clock.getSpeed();
+    }
+
+    isClockPaused(): boolean {
+        return this.clock.isPaused();
+    }
+
+    getStationRemainingSec(id: StationId): number {
+        return this.conductor.getStationRemainingSec(id);
+    }
+
+    getPlacedCount(): number {
+        return this.placer ? this.placer.getPlacedCount() : 0;
+    }
+
+    getTotalTimeSec(): number {
+        return this.totalSec;
+    }
+
+    // ---------------------------------------------------------------- debug
+
+    // Toggles debugDrawEnabled on every collider/body under `obj` (Hard Rule 6.7).
+    private setColliderDebugAll(obj: SceneObject, enable: boolean): void {
+        if (isNull(obj)) return;
+        const c = obj.getComponent("Physics.ColliderComponent") as ColliderComponent | null;
+        if (c) c.debugDrawEnabled = enable;
+        const b = obj.getComponent("Physics.BodyComponent") as ColliderComponent | null;
+        if (b) b.debugDrawEnabled = enable;
+        for (let i = 0; i < obj.getChildrenCount(); i++) {
+            this.setColliderDebugAll(obj.getChild(i), enable);
+        }
+    }
+}

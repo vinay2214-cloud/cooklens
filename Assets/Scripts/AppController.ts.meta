@@ -1,0 +1,103 @@
+- !<AssetImportMetadata/1b763d6c-acf2-4e89-bb7a-2e97022fc058>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0c3cae06-4966-4079-a0a6-afc29cb22a5b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0c3cae06-4966-4079-a0a6-afc29cb22a5b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> fb1fd92c-47ea-432d-9e9c-70186ffdf19a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/fb1fd92c-47ea-432d-9e9c-70186ffdf19a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 70bd31d0-84fa-400f-b360-98ff6ddcdefd
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    camera: false
+    controlsStrip: false
+    debugColliders: false
+    demoSpeedMultiplier: false
+    demoSpeedOnStart: false
+    labelBoard: false
+    labelPan: false
+    labelPot: false
+    layoutBoard: false
+    layoutPan: false
+    layoutPot: false
+    nowCard: false
+    ringBoard: false
+    ringPan: false
+    ringPot: false
+    screenCards: false
+    soonThresholdSec: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - nowCard: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      controlsStrip: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      screenCards: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      ringBoard: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      ringPot: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      ringPan: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      labelBoard: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      labelPot: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      labelPan: !<MappingBased.AssignableType_9> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      layoutBoard: !<Vec3> {x: -35.000000, y: -45.000000, z: -80.000000}
+      layoutPot: !<Vec3> {x: 0.000000, y: -40.000000, z: -95.000000}
+      layoutPan: !<Vec3> {x: 35.000000, y: -40.000000, z: -90.000000}
+      demoSpeedOnStart: false
+      demoSpeedMultiplier: !<float> 10.000000
+      soonThresholdSec: !<float> 30.000000
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"UI modules"}'
+    - // @input AssignableType_1 nowCard
+    - // @input AssignableType_2 controlsStrip
+    - // @input AssignableType_3 screenCards
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Stations"}'
+    - // @input AssignableType_4 ringBoard
+    - // @input AssignableType_5 ringPot
+    - // @input AssignableType_6 ringPan
+    - // @input AssignableType_7 labelBoard
+    - // @input AssignableType_8 labelPot
+    - // @input AssignableType_9 labelPan
+    - '// @input SceneObject camera {"hint":"Camera SceneObject; default layout is relative to its position + yaw"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Default layout"}'
+    - '// @input vec3 layoutBoard = {-35,-45,-80} {"hint":"Board offset from camera (cm, x right, y up, -z forward). GUESS - tune in Preview"}'
+    - '// @input vec3 layoutPot = {0,-40,-95} {"hint":"Pot offset from camera (cm). GUESS - tune in Preview"}'
+    - '// @input vec3 layoutPan = {35,-40,-90} {"hint":"Pan offset from camera (cm). GUESS - tune in Preview"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input bool demoSpeedOnStart {"hint":"Start every run with DEMO speed on"}'
+    - '// @input float demoSpeedMultiplier = 10 {"hint":"Clock multiplier when DEMO is on", "widget":"slider", "min":2, "max":20, "step":1}'
+    - '// @input float soonThresholdSec = 30 {"hint":"Recipe seconds left at which a timed task turns amber", "widget":"slider", "min":5, "max":60, "step":1}'
+    - '// @input bool debugColliders {"hint":"Wireframe every ring collider (takes effect on preview restart)"}'
+    - '// @ui {"widget":"group_end"}'

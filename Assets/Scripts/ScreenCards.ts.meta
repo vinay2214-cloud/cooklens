@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/6d792f18-eca6-4b9b-90b4-8fb4f246aee7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4f5e31b2-1e64-4bf4-8303-79c3702cda24
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4f5e31b2-1e64-4bf4-8303-79c3702cda24
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 70ede717-67e1-4194-883e-3f4c749e3b11
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/70ede717-67e1-4194-883e-3f4c749e3b11>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6051a62c-256e-44ad-8fa7-b200b2f66928
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    doneRoot: false
+    placingRoot: false
+    welcomeRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - welcomeRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      placingRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input SceneObject welcomeRoot {\"hint\":\"WelcomeCard root. If unset, resolved by exact name 'WelcomeCard'.\"}"
+    - "// @input SceneObject placingRoot {\"hint\":\"PlacingPanel root. If unset, resolved by exact name 'PlacingPanel'.\"}"
+    - "// @input SceneObject doneRoot {\"hint\":\"DoneCard root. If unset, resolved by exact name 'DoneCard'.\"}"
