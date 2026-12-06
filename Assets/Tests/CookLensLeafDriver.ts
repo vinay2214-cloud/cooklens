@@ -7,7 +7,7 @@
  */
 import {DefaultLeafInteractor} from "Leaf.lspkg/Interactors/interactor/DefaultLeafInteractor"
 import {findInteractableByName} from "Leaf.lspkg/Interactors/InteractableUtils"
-import {nextFrame, sleep, waitUntil} from "Leaf.lspkg/Utils/common/Utils"
+import {findSceneObjectByName, nextFrame, sleep, waitUntil} from "Leaf.lspkg/Utils/common/Utils"
 import {AppController} from "../Scripts/AppController"
 
 export const TAG = "[CookLensLEAF]"
@@ -156,6 +156,17 @@ export async function driveToDone(interactor: DefaultLeafInteractor, opts: Drive
     await nextFrame()
   }
   return result
+}
+
+/** DoneCard is a persistent root; ScreenCards shows/hides its "Panel" child. True only while the card is shown. */
+export function doneCardShown(): boolean {
+  const root = findSceneObjectByName("DoneCard")
+  if (!root || !root.isEnabledInHierarchy) return false
+  for (let i = 0; i < root.getChildrenCount(); i++) {
+    const c = root.getChild(i)
+    if (c.name === "Panel") return c.isEnabledInHierarchy
+  }
+  return false
 }
 
 /** Recursively finds a Text component under `root` whose text includes `needle`. */

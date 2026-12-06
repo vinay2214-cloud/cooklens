@@ -9,6 +9,8 @@ import {RingGalleryAScenario} from "./RingGalleryAScenario"
 import {RingGalleryBScenario} from "./RingGalleryBScenario"
 import {PlacementFallbackScenario} from "./PlacementFallbackScenario"
 import {TargetSizesScenario} from "./TargetSizesScenario"
+import {AudioCuesScenario} from "./AudioCuesScenario"
+import {FinishMomentScenario} from "./FinishMomentScenario"
 
 @component
 export class LeafIndex extends BaseScriptComponent {
@@ -23,5 +25,7 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "ring_gallery_b", typename: RingGalleryBScenario.getTypeName()},
     {id: "placement_fallback", typename: PlacementFallbackScenario.getTypeName()},
     {id: "target_sizes", typename: TargetSizesScenario.getTypeName()},
+    {id: "audio_cues_due_only", typename: AudioCuesScenario.getTypeName()},
+    {id: "finish_moment", typename: FinishMomentScenario.getTypeName()},
   ]
 }

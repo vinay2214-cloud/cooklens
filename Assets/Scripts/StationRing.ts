@@ -27,6 +27,9 @@
  * Size: >400 lines because the 5-state visual table, the LEAF debug surface and the torus builder
  *       are one cohesive ring unit (splitting them would leak material/transform internals).
  *
+ * Build 4: steam wisps (VFX Graph, ../VFX/SteamWisps.graphVfx) emit only while the displayed state is
+ *          `now` and not paused; setFinishPose() lets AppController converge the ring for the finish moment.
+ *
  * Must not: own domain state (AppController pushes state in), import AppController or UI
  *           files, use text components or UIKit, or touch other components in onAwake.
  */
@@ -35,6 +38,7 @@ import { InteractableManipulation } from "InteractionKit.lspkg/Components/Intera
 import Event, { PublicApi } from "InteractionKit.lspkg/Utils/Event";
 import { StationId, RingState } from "./RecipeStore";
 import { buildTorusMesh } from "./RingMesh";
+import { loadSteamVfx, createVfx } from "./RingEffects";
 import {
     RING_OBJECT_NAMES,
     COLOR_TEAL,
@@ -80,7 +84,9 @@ export interface RingVisualDebug {
     pulse: number;
     dashed: boolean;
     scale: number;
-    shaderParams: boolean; // false = plain Unlit fallback (baseColor only)
+    shaderParams: boolean;
+    steam: boolean; // steam VFX emitting
+ // false = plain Unlit fallback (baseColor only)
 }
 
 @component
@@ -125,6 +131,11 @@ export class StationRing extends BaseScriptComponent {
     /** Progress used while a debug state is forced (AppController's per-frame setState must not overwrite it). */
     private forcedProgress = 1;
 
+    // Steam wisps + finish pose (build 4)
+    private steam: VFXComponent | null = null;
+    private steamOn = false;
+    private finishScale = 1;
+
     // Displayed visual state
     private visState: RingState | null = null;
     private animTime = 0; // real seconds since visState entered; frozen while paused
@@ -138,6 +149,7 @@ export class StationRing extends BaseScriptComponent {
         pulse: 0,
         dashed: false,
         scale: 1,
+        steam: false,
         shaderParams: false,
     };
 
@@ -210,6 +222,7 @@ export class StationRing extends BaseScriptComponent {
             dashed: o.dashed,
             scale: o.scale,
             shaderParams: o.shaderParams,
+            steam: o.steam,
         };
     }
 
@@ -228,6 +241,7 @@ export class StationRing extends BaseScriptComponent {
     // ---------------------------------------------------------------- lifecycle
 
     private onStart(): void {
+        this.steam = createVfx(this.getSceneObject(), "Steam_" + RING_OBJECT_NAMES[this.station], loadSteamVfx(), new vec3(0, 0.6, 0));
         if (!this.interactable || isNull(this.interactable)) {
             print("StationRing[" + this.station + "]: Interactable missing; pinch disabled");
             return;
@@ -343,7 +357,8 @@ export class StationRing extends BaseScriptComponent {
             alpha = state === "waiting" || state === "pending" ? ALPHA_WAITING : ALPHA_RUNNING;
         }
 
-        this.push(state, paused, forced, new vec4(color.x, color.y, color.z, alpha), progress, pulse, dashed, scale);
+        this.setSteam(state === "now" && !paused);
+        this.push(state, paused, forced, new vec4(color.x, color.y, color.z, alpha), progress, pulse, dashed, scale * this.finishScale);
     }
 
     private push(
@@ -367,6 +382,7 @@ export class StationRing extends BaseScriptComponent {
         o.dashed = dashed;
         o.scale = scale;
         o.shaderParams = this.hasShaderParams;
+        o.steam = this.steamOn;
 
         if (this.material && !isNull(this.material)) {
             const pass = this.material.mainPass;
@@ -382,6 +398,34 @@ export class StationRing extends BaseScriptComponent {
         if (this.ringTransform && this.ringObject && !isNull(this.ringObject)) {
             this.ringTransform.setLocalScale(new vec3(scale, scale, scale));
         }
+    }
+
+    // ---------------------------------------------------------------- steam + finish pose
+
+    private setSteam(on: boolean): void {
+        if (on === this.steamOn) return;
+        this.steamOn = on;
+        if (this.steam && !isNull(this.steam)) {
+            if (on) this.steam.restart();
+            this.steam.emitting = on; // off: live wisps finish their life and fade
+        }
+    }
+
+    /**
+     * Finish moment (AppController drives the animation). worldPos = where the ring child sits (null =
+     * back on its station root), scale multiplies the state scale, visible hides the ring child.
+     */
+    setFinishPose(worldPos: vec3 | null, scale: number, visible: boolean): void {
+        if (!this.ringObject || !this.ringTransform || isNull(this.ringObject)) return;
+        if (worldPos) this.ringTransform.setWorldPosition(worldPos);
+        else this.ringTransform.setLocalPosition(vec3.zero());
+        this.finishScale = scale;
+        if (this.ringObject.enabled !== visible) this.ringObject.enabled = visible;
+    }
+
+    /** World position of the ring child (follows the finish pose). */
+    getRingWorldPosition(): vec3 {
+        return this.ringTransform ? this.ringTransform.getWorldPosition() : this.getSceneObject().getTransform().getWorldPosition();
     }
 
     // ---------------------------------------------------------------- build

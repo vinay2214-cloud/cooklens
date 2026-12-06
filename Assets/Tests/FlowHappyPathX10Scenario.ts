@@ -7,7 +7,7 @@ import {Scenario} from "Leaf.lspkg/Scenarios/scenario/Scenario"
 import {expect} from "Leaf.lspkg/Utils/common/Expect"
 import {findSceneObjectByName, sleep} from "Leaf.lspkg/Utils/common/Utils"
 import {DefaultLeafInteractor} from "Leaf.lspkg/Interactors/interactor/DefaultLeafInteractor"
-import {app, driveToDone, ensureDemo, findTextContaining, log, startToPrep, waitForWelcome} from "./CookLensLeafDriver"
+import {app, driveToDone, ensureDemo, findTextContaining, log, startToPrep, waitForWelcome, doneCardShown} from "./CookLensLeafDriver"
 
 const REAL_TIME_BUDGET_S = 120
 
@@ -27,7 +27,7 @@ export class FlowHappyPathX10Scenario extends Scenario {
     await sleep(300)
 
     const doneCard = findSceneObjectByName("DoneCard")
-    const doneVisible = !!doneCard && doneCard.isEnabledInHierarchy
+    const doneVisible = doneCardShown()
     const headline = !!doneCard && findTextContaining(doneCard, "Landed together")
     log(
       `RESULT flow_happy_path_x10 elapsed_real_s=${elapsed.toFixed(2)} pinches=${res.pinches} ` +

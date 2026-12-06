@@ -9,6 +9,9 @@
  *          label on lock, "Use default layout" after 5 s with no surface). Re-place reopens Placing mid-cook with
  *          the clock paused and returns to the previous state. Labels follow dragged rings. After 8 s idle on a
  *          due task the Now card shows "Pinch the ring or say done".
+ * Build 4: AudioCues (spatial chimes / tick / pop per ring, repeat every 6 recipe-s while `now`, silent while
+ *          paused) and the finish moment: Plated -> Finishing (rings converge into one saffron ring, particle
+ *          burst + C-major bloom) -> Done card.
  * Must not: build UI (UI modules own all text/buttons), read getTime() for recipe time (CookClock is the
  *           only time source; getTime is used only for input guards and the idle hint), or touch sibling
  *           components from onAwake (all cross-component work is in onStart).
@@ -22,6 +25,8 @@ import { CookClock } from "./CookClock";
 import { Conductor } from "./Conductor";
 import { StationPlacer } from "./StationPlacer";
 import { InputRouter, Intent, IntentEvent } from "./InputRouter";
+import { AudioCues, CueEvent } from "./AudioCues";
+import { BURST_EMIT_SEC, loadBurstVfx, createVfx } from "./RingEffects";
 import {
     StationId,
     STATION_IDS,
@@ -48,7 +53,23 @@ import {
     COLOR_STEAM,
 } from "./CookLensSceneContracts";
 
-export type AppState = "Welcome" | "Placing" | "Prep" | "Cooking" | "Plating" | "Done" | "Paused";
+export type AppState = "Welcome" | "Placing" | "Prep" | "Cooking" | "Plating" | "Finishing" | "Done" | "Paused";
+
+/** LEAF finish_moment: progress of the converge -> burst -> Done sequence. */
+export interface FinishInfo {
+    active: boolean;
+    t: number; // real seconds since Plated
+    merged: boolean; // side rings hidden, one saffron ring left
+    burstFired: boolean;
+    chordFired: boolean;
+    target: vec3;
+    ringDistances: number[]; // board/pot/pan ring distance to target (cm)
+}
+
+/** Finish moment timing (real seconds; presentation only, never recipe time). */
+const FINISH_CONVERGE_SEC = 0.9;
+const FINISH_HOLD_SEC = 1.0;
+const FINISH_MERGED_SCALE = 1.2;
 
 type ActiveState = "Prep" | "Cooking" | "Plating";
 
@@ -144,6 +165,10 @@ export class AppController extends BaseScriptComponent {
     private clock!: CookClock;
     private conductor!: Conductor;
     private placer: StationPlacer | null = null;
+    private cues: AudioCues | null = null;
+    private burst: VFXComponent | null = null;
+    private finish: { t: number; starts: vec3[]; target: vec3; merged: boolean; burstFired: boolean; chordFired: boolean; burstOffAt: number } | null = null;
+    private lastFinish: FinishInfo | null = null;
     private router: InputRouter | null = null;
 
     private valid = false;
@@ -228,6 +253,12 @@ export class AppController extends BaseScriptComponent {
             onAllPlaced: () => this.finishPlacement(),
         });
 
+        this.cues = new AudioCues(
+            { board: this.ringBoard.getSceneObject(), pot: this.ringPot.getSceneObject(), pan: this.ringPan.getSceneObject() },
+            this.camera
+        );
+        this.burst = createVfx(this.ringPot.getSceneObject().getParent() || this.ringPot.getSceneObject(), "FinishBurst", loadBurstVfx(), vec3.zero());
+
         this.router = new InputRouter((id: StationId) => this.isRingCoral(id));
         this.router.bind(this.nowCard, this.controlsStrip, this.screenCards, [this.ringBoard, this.ringPot, this.ringPan]);
         this.router.onIntent.add((e: IntentEvent) => this.handleIntent(e));
@@ -261,6 +292,7 @@ export class AppController extends BaseScriptComponent {
         const dt = getDeltaTime();
         if (this.placer) this.placer.update(dt);
         if (this.appState === "Placing") this.pushPlacingCard();
+        if (this.appState === "Finishing") this.updateFinish(dt);
 
         this.clock.tick(dt);
         const now = this.clock.now();
@@ -310,7 +342,7 @@ export class AppController extends BaseScriptComponent {
                 if (this.appState === "Prep" || this.appState === "Cooking") {
                     this.conductor.complete(now);
                 } else if (this.appState === "Plating") {
-                    this.enterDone();
+                    this.enterFinishing();
                 }
                 break;
             case "completeStation":
@@ -326,6 +358,9 @@ export class AppController extends BaseScriptComponent {
                 const snap = this.conductor.snapshot();
                 const cue = snap.current ? STATION_TITLES[snap.current.station] + ": " + snap.current.label : "nothing due";
                 print("AppController: repeat cue -> " + cue);
+                if (snap.current && this.cues && this.appState !== "Paused") {
+                    this.cues.repeat(snap.current.station, snap.current.taskId, now);
+                }
                 break;
             }
             case "toggleDemo": {
@@ -373,6 +408,11 @@ export class AppController extends BaseScriptComponent {
         this.prepStartSec = 0;
         this.totalSec = 0;
         this.resetCaches();
+        this.finish = null;
+        this.lastFinish = null;
+        if (this.cues) this.cues.reset();
+        if (this.burst && !isNull(this.burst)) this.burst.emitting = false;
+        for (const id of STATION_IDS) this.rings[id].setFinishPose(null, 1, true);
 
         this.screenCards.hideDone();
         this.screenCards.hidePlacing();
@@ -387,6 +427,7 @@ export class AppController extends BaseScriptComponent {
 
     private enterPlacing(): void {
         this.appState = "Placing";
+        if (this.cues) this.cues.stopAll();
         this.placingOpenedAt = getTime();
         this.screenCards.hideWelcome();
         this.nowCard.setVisible(false);
@@ -478,9 +519,84 @@ export class AppController extends BaseScriptComponent {
         this.resetCaches();
     }
 
+    /** Plated: freeze the total, hide the HUD, converge the three rings into one saffron ring. */
+    private enterFinishing(): void {
+        this.appState = "Finishing";
+        this.totalSec = Math.max(0, this.clock.now() - this.prepStartSec);
+        this.nowCard.setVisible(false);
+        this.controlsStrip.setVisible(false);
+        this.setLabelsVisible(false);
+        if (this.cues) this.cues.stopAll();
+        const starts: vec3[] = [];
+        let sum = vec3.zero();
+        for (const id of STATION_IDS) {
+            this.rings[id].setState("plating", false, 1);
+            const p = this.rings[id].getRingWorldPosition();
+            starts.push(p);
+            sum = sum.add(p);
+        }
+        const target = sum.uniformScale(1 / STATION_IDS.length);
+        this.finish = { t: 0, starts, target, merged: false, burstFired: false, chordFired: false, burstOffAt: -1 };
+        this.snapshotFinish();
+        print("AppController: finish moment -> converge at " + target.toString());
+    }
+
+    private updateFinish(dt: number): void {
+        const f = this.finish;
+        if (!f) return;
+        f.t += Math.max(0, dt);
+        const k = Math.min(1, f.t / FINISH_CONVERGE_SEC);
+        const ease = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        STATION_IDS.forEach((id, i) => {
+            const pos = vec3.lerp(f.starts[i], f.target, ease);
+            const keep = id === "pot";
+            if (!f.merged) {
+                this.rings[id].setFinishPose(pos, 1 - 0.15 * ease, true);
+            } else {
+                // Merged: one ring blooms to FINISH_MERGED_SCALE (overshoot then settle).
+                const u = Math.min(1, (f.t - FINISH_CONVERGE_SEC) / 0.35);
+                const bloom = 1 + (FINISH_MERGED_SCALE - 1) * Math.sin(u * Math.PI * 0.75) / Math.sin(Math.PI * 0.75);
+                this.rings[id].setFinishPose(f.target, keep ? bloom : 1, keep);
+            }
+        });
+        if (!f.merged && k >= 1) {
+            f.merged = true;
+            if (this.burst && !isNull(this.burst)) {
+                this.burst.getSceneObject().getTransform().setWorldPosition(f.target);
+                this.burst.restart();
+                this.burst.emitting = true;
+                f.burstOffAt = f.t + BURST_EMIT_SEC;
+            }
+            f.burstFired = true;
+            if (this.cues) this.cues.playChord("pot", this.clock.now());
+            f.chordFired = true;
+        }
+        if (f.burstOffAt > 0 && f.t >= f.burstOffAt) {
+            if (this.burst && !isNull(this.burst)) this.burst.emitting = false;
+            f.burstOffAt = -1;
+        }
+        this.snapshotFinish();
+        if (f.t >= FINISH_CONVERGE_SEC + FINISH_HOLD_SEC) this.enterDone();
+    }
+
+    private snapshotFinish(): void {
+        const f = this.finish;
+        if (!f) return;
+        this.lastFinish = {
+            active: this.appState === "Finishing",
+            t: f.t,
+            merged: f.merged,
+            burstFired: f.burstFired,
+            chordFired: f.chordFired,
+            target: f.target,
+            ringDistances: STATION_IDS.map((id) => this.rings[id].getRingWorldPosition().distance(f.target)),
+        };
+    }
+
     private enterDone(): void {
         this.appState = "Done";
-        this.totalSec = Math.max(0, this.clock.now() - this.prepStartSec);
+        if (this.burst && !isNull(this.burst)) this.burst.emitting = false;
+        this.snapshotFinish();
         this.nowCard.setVisible(false);
         this.controlsStrip.setVisible(false);
         this.setLabelsVisible(false);
@@ -545,11 +661,14 @@ export class AppController extends BaseScriptComponent {
 
     private render(): void {
         const state = this.appState;
-        if (state === "Welcome" || state === "Placing" || state === "Done") return;
+        if (state === "Welcome" || state === "Placing" || state === "Finishing" || state === "Done") return;
 
         const paused = state === "Paused";
         const phase: AppState = paused ? this.pausedFrom || "Cooking" : state;
         const snap = this.conductor.snapshot();
+        const nowTaskId = phase !== "Plating" ? this.conductor.getNowTaskId() : null;
+        const dueStation: StationId | null = nowTaskId && snap.current ? snap.current.station : null;
+        const recipeNow = this.clock.now();
 
         for (const id of STATION_IDS) {
             this.syncLabel(id);
@@ -560,6 +679,10 @@ export class AppController extends BaseScriptComponent {
             else ringState = view.state;
             const progress = view.totalSec > 0 ? view.remainingSec / view.totalSec : 1;
             this.rings[id].setState(ringState, paused, progress);
+            if (this.cues) {
+                const due = ringState === "now" && id === dueStation ? view.taskId : null;
+                this.cues.observe(id, ringState, due, dueStation, recipeNow, paused);
+            }
             this.pushLabel(id, ringState, view, paused);
         }
 
@@ -785,6 +908,30 @@ export class AppController extends BaseScriptComponent {
             return;
         }
         ring.debugSetState(state, paused, progress);
+    }
+
+    /** LEAF audio_cues: every chime / tick / pop / chord since the last Welcome (oldest first). */
+    getCueLog(): CueEvent[] {
+        return this.cues ? this.cues.getLog() : [];
+    }
+
+    isAnyCuePlaying(): boolean {
+        return !!this.cues && this.cues.isAnyPlaying();
+    }
+
+    /** LEAF finish_moment: last finish sequence state (null before the first Plated). */
+    getFinishInfo(): FinishInfo | null {
+        return this.lastFinish;
+    }
+
+    getRingWorldPosition(id: StationId): vec3 {
+        const ring = this.rings[id];
+        return ring ? ring.getRingWorldPosition() : vec3.zero();
+    }
+
+    isRingVisible(id: StationId): boolean {
+        const ring = this.rings[id];
+        return !!ring && ring.getRingObject().isEnabledInHierarchy;
     }
 
     // ---------------------------------------------------------------- debug
