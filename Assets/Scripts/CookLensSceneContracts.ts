@@ -37,7 +37,7 @@ export const STATION_ROOT_NAMES: Record<StationId, string> = {
  * between 19.2 cm rings, and every label clears the Now card + Controls strip in screen space.
  */
 export const DEFAULT_LAYOUT_BOARD_X = -23;
-export const DEFAULT_LAYOUT_BOARD_Y = -49;
+export const DEFAULT_LAYOUT_BOARD_Y = -65.5; // build 5: 3 cm above the (stand-in) cutting board
 export const DEFAULT_LAYOUT_BOARD_Z = -110;
 export const DEFAULT_LAYOUT_POT_X = 0;
 export const DEFAULT_LAYOUT_POT_Y = -49;

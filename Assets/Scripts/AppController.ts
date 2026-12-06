@@ -12,6 +12,9 @@
  * Build 4: AudioCues (spatial chimes / tick / pop per ring, repeat every 6 recipe-s while `now`, silent while
  *          paused) and the finish moment: Plated -> Finishing (rings converge into one saffron ring, particle
  *          burst + C-major bloom) -> Done card.
+ * Build 5: ScaleGhosts (02 spec section 6) on the Board, shown only while their task is due; Board default
+ *          layout lowered to y -65.5 so it sits 3 cm above the stand-in cutting board while Pot/Pan rings stay
+ *          12 cm above their rims (spec section 1: board low, cookware rings higher).
  * Must not: build UI (UI modules own all text/buttons), read getTime() for recipe time (CookClock is the
  *           only time source; getTime is used only for input guards and the idle hint), or touch sibling
  *           components from onAwake (all cross-component work is in onStart).
@@ -26,6 +29,7 @@ import { Conductor } from "./Conductor";
 import { StationPlacer } from "./StationPlacer";
 import { InputRouter, Intent, IntentEvent } from "./InputRouter";
 import { AudioCues, CueEvent } from "./AudioCues";
+import { ScaleGhosts, GhostKind, GhostDebug } from "./ScaleGhosts";
 import { BURST_EMIT_SEC, loadBurstVfx, createVfx } from "./RingEffects";
 import {
     StationId,
@@ -115,8 +119,8 @@ export class AppController extends BaseScriptComponent {
 
     @ui.group_start("Default layout")
     @input
-    @hint("Board offset from camera (cm, x right, y up, -z forward). Build 2: inside the preview view")
-    layoutBoard: vec3 = new vec3(-23, -49, -110);
+    @hint("Board offset from camera (cm, x right, y up, -z forward). Build 5: 3 cm above the stand-in board, lower than Pot/Pan")
+    layoutBoard: vec3 = new vec3(-23, -65.5, -110);
 
     @input
     @hint("Pot offset from camera (cm). Build 2: label clears Now card + Controls strip")
@@ -166,6 +170,7 @@ export class AppController extends BaseScriptComponent {
     private conductor!: Conductor;
     private placer: StationPlacer | null = null;
     private cues: AudioCues | null = null;
+    private ghosts: ScaleGhosts | null = null;
     private burst: VFXComponent | null = null;
     private finish: { t: number; starts: vec3[]; target: vec3; merged: boolean; burstFired: boolean; chordFired: boolean; burstOffAt: number } | null = null;
     private lastFinish: FinishInfo | null = null;
@@ -256,6 +261,12 @@ export class AppController extends BaseScriptComponent {
         this.cues = new AudioCues(
             { board: this.ringBoard.getSceneObject(), pot: this.ringPot.getSceneObject(), pan: this.ringPan.getSceneObject() },
             this.camera
+        );
+        this.ghosts = new ScaleGhosts(
+            this.ringBoard.getSceneObject(),
+            this.camera,
+            AppController.loadAsset(() => requireAsset("../Materials/ScaleGhost.mat"), "ScaleGhost.mat") as Material | null,
+            AppController.loadAsset(() => requireAsset("../Fonts/Manrope.ttf"), "Manrope.ttf") as Font | null
         );
         this.burst = createVfx(this.ringPot.getSceneObject().getParent() || this.ringPot.getSceneObject(), "FinishBurst", loadBurstVfx(), vec3.zero());
 
@@ -661,7 +672,10 @@ export class AppController extends BaseScriptComponent {
 
     private render(): void {
         const state = this.appState;
-        if (state === "Welcome" || state === "Placing" || state === "Finishing" || state === "Done") return;
+        if (state === "Welcome" || state === "Placing" || state === "Finishing" || state === "Done") {
+            if (this.ghosts) this.ghosts.show(null);
+            return;
+        }
 
         const paused = state === "Paused";
         const phase: AppState = paused ? this.pausedFrom || "Cooking" : state;
@@ -669,6 +683,7 @@ export class AppController extends BaseScriptComponent {
         const nowTaskId = phase !== "Plating" ? this.conductor.getNowTaskId() : null;
         const dueStation: StationId | null = nowTaskId && snap.current ? snap.current.station : null;
         const recipeNow = this.clock.now();
+        if (this.ghosts) this.ghosts.show(this.activeGhost(snap));
 
         for (const id of STATION_IDS) {
             this.syncLabel(id);
@@ -762,19 +777,41 @@ export class AppController extends BaseScriptComponent {
             this.idleSince = getTime();
         }
         this.idleHintShown = !!nowTask && getTime() - this.idleSince >= this.idleHintSec;
-        if (this.idleHintShown) line2 = AppController.IDLE_HINT; else if (snap.next) {
-            line1 = "● " + STATION_TITLES[snap.next.station].toUpperCase() + " · " + snap.next.label;
-            line2 = this.nextLine(snap.next.station, snap.next.inSec);
-            accent = this.ringStateColor(snap.stations[snap.next.station].state);
-        } else {
-            line1 = "● All on track";
+        if (phase !== "Plating" && !snap.current) {
+            // Nothing due: line 1 previews the next task (or "All on track"). Never overwrites a due task.
+            if (snap.next) {
+                line1 = "● " + STATION_TITLES[snap.next.station].toUpperCase() + " · " + snap.next.label;
+                line2 = this.nextLine(snap.next.station, snap.next.inSec);
+                accent = this.ringStateColor(snap.stations[snap.next.station].state);
+            } else {
+                line1 = "● All on track";
+                line2 = "";
+            }
         }
+        if (this.idleHintShown && snap.current) line2 = AppController.IDLE_HINT;
         if (line1 !== this.lastLine1 || line2 !== this.lastLine2) {
             this.lastLine1 = line1;
             this.lastLine2 = line2;
             this.nowCard.setLines(line1, line2);
         }
         this.pushAccent(accent);
+    }
+
+    /** 02 spec section 6: the ghost of the Board task that is due right now (null otherwise). */
+    private activeGhost(snap: ConductorSnapshot): GhostKind | null {
+        const v = snap.stations.board;
+        if (v.state !== "now" || !v.taskId) return null;
+        const task = getRecipe().tasks.find((t) => t.id === v.taskId);
+        return task && task.ghost ? (task.ghost as GhostKind) : null;
+    }
+
+    private static loadAsset(get: () => Asset, name: string): Asset | null {
+        try {
+            return get();
+        } catch (e) {
+            print("AppController: asset " + name + " missing: " + e);
+            return null;
+        }
     }
 
     private nextLine(station: StationId, inSec: number): string {
@@ -922,6 +959,16 @@ export class AppController extends BaseScriptComponent {
     /** LEAF finish_moment: last finish sequence state (null before the first Plated). */
     getFinishInfo(): FinishInfo | null {
         return this.lastFinish;
+    }
+
+    /** LEAF scale_ghosts: the Now card lines last pushed (line 1 must name the due task while one is due). */
+    getNowCardLines(): string[] {
+        return [this.lastLine1, this.lastLine2];
+    }
+
+    /** LEAF scale_ghosts: which ghost is shown, its world sizes (cm) and where it sits. */
+    getGhostDebug(): GhostDebug | null {
+        return this.ghosts ? this.ghosts.getDebug() : null;
     }
 
     getRingWorldPosition(id: StationId): vec3 {

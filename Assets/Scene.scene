@@ -8,6 +8,8 @@
     - !<own> 62b88691-3ac6-49bf-85a0-815b5ac4ed41
     - !<own> f3bf1850-c861-4cdb-9ef9-fb34ceb6a5a6
     - !<own> ddac475b-7989-4b34-b139-2974af5f3ac7
+    - !<own> b0e8983f-5242-45dd-bf20-1f417eb48c43
+    - !<own> af6f8484-596c-42d5-b953-22ecf4122613
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -350,6 +352,24 @@
     - !<own> d90b4bdf-2fbf-4edc-afa1-d23c2d5ba257
   Components:
     []
+- !<ScriptComponent/0cf1238a-59cf-4551-8d74-901d336afa88>
+  PrefabRemaps:
+    []
+  Name: PreviewStandInKitchen
+  Enabled: true
+  ScriptAsset: !<reference> dd3c677b-cb16-4bb4-86f4-1b75a474cf2c
+  ScriptInputsDefault:
+    previewOnly: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      appController: !<MappingBased.AssignableType_1> 7946f5d6-c1dd-435d-bb34-4e28f39962e0
+      previewOnly: true
+      kitchenMaterial: !<reference.Material> c8b64348-203f-48d0-bf04-60613c387282
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/0cffb60e-73f6-43c5-bb4f-286d39e0f1f6>
   PrefabRemaps:
     []
@@ -527,6 +547,22 @@
     []
   Components:
     - !<own> 79b5c2cf-65fe-47ef-abf1-25061eba6911
+- !<ScriptComponent/1c827ef6-c4c1-4200-a64c-cfd691061f4b>
+  PrefabRemaps:
+    []
+  Name: AgentInspectScript
+  Enabled: true
+  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<RenderMeshVisual/1f969daa-5809-4500-b314-98d91ccba131>
   PrefabRemaps:
     []
@@ -709,6 +745,22 @@
     ring-3_end_end_end: !<reference> b93dfa60-41bd-4999-ac0f-4b2f1df2bdaf
     thumb-3_end_end_end_end: !<reference> 08e3cc22-f2e1-49fb-9ddc-145fe6547ce3
     pinky-3_end_end: !<reference> d08269e3-acd4-4156-b5b9-477ca259611d
+- !<ScriptComponent/2cee679f-8344-458c-a8cb-14e2f20e4879>
+  PrefabRemaps:
+    []
+  Name: AgentInteractScript
+  Enabled: true
+  ScriptAsset: !<reference> 29091811-e792-46be-bfa4-28ddec5f11be
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/2dae2a27-8ce6-466a-8bff-622195c1b3a8>
   PrefabRemaps:
     []
@@ -1365,6 +1417,9 @@
     demoSpeedMultiplier: true
     soonThresholdSec: true
     debugColliders: true
+    idleHintSec: true
+    simulateCounterInPreview: true
+    simulatedCounterOffsetY: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
@@ -1379,13 +1434,16 @@
       labelPot: !<MappingBased.AssignableType_8> 6987606d-98e5-4592-b789-5028fa51518c
       labelPan: !<MappingBased.AssignableType_9> 79b5c2cf-65fe-47ef-abf1-25061eba6911
       camera: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
-      layoutBoard: !<Vec3> {x: -23.000000, y: -49.000000, z: -110.000000}
+      layoutBoard: !<Vec3> {x: -23.000000, y: -65.500000, z: -110.000000}
       layoutPot: !<Vec3> {x: 0.000000, y: -49.000000, z: -110.000000}
       layoutPan: !<Vec3> {x: 23.000000, y: -49.000000, z: -110.000000}
       demoSpeedOnStart: false
       demoSpeedMultiplier: !<float> 10.000000
       soonThresholdSec: !<float> 30.000000
       debugColliders: false
+      idleHintSec: !<float> 8.000000
+      simulateCounterInPreview: false
+      simulatedCounterOffsetY: !<float> -60.000000
   ScriptTypes:
     "":
       {}
@@ -1963,6 +2021,37 @@
     - !<own> f6687ab7-52ac-408d-a892-8a9559125450
   Components:
     []
+- !<SceneObject/af6f8484-596c-42d5-b953-22ecf4122613>
+  PrefabRemaps:
+    []
+  Name: PreviewStandInKitchen
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0cf1238a-59cf-4551-8d74-901d336afa88
+- !<SceneObject/b0e8983f-5242-45dd-bf20-1f417eb48c43>
+  PrefabRemaps:
+    []
+  Name: AiPreviewAgent Handler
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1c827ef6-c4c1-4200-a64c-cfd691061f4b
+    - !<own> 2cee679f-8344-458c-a8cb-14e2f20e4879
 - !<SceneObject/b22d97e6-4c06-4135-af29-d26adb2b9d86>
   PrefabRemaps:
     []

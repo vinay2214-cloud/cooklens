@@ -97,7 +97,7 @@
     - '// @input SceneObject camera {"hint":"Camera SceneObject; default layout is relative to its position + yaw"}'
     - '// @ui {"widget":"group_end"}'
     - '// @ui {"widget":"group_start", "label":"Default layout"}'
-    - '// @input vec3 layoutBoard = {-23,-49,-110} {"hint":"Board offset from camera (cm, x right, y up, -z forward). Build 2: inside the preview view"}'
+    - '// @input vec3 layoutBoard = {-23,-65.5,-110} {"hint":"Board offset from camera (cm, x right, y up, -z forward). Build 5: 3 cm above the stand-in board, lower than Pot/Pan"}'
     - '// @input vec3 layoutPot = {0,-49,-110} {"hint":"Pot offset from camera (cm). Build 2: label clears Now card + Controls strip"}'
     - '// @input vec3 layoutPan = {23,-49,-110} {"hint":"Pan offset from camera (cm). Build 2: 3.8 cm gap to Pot ring"}'
     - '// @ui {"widget":"group_end"}'

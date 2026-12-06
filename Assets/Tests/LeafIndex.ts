@@ -11,6 +11,7 @@ import {PlacementFallbackScenario} from "./PlacementFallbackScenario"
 import {TargetSizesScenario} from "./TargetSizesScenario"
 import {AudioCuesScenario} from "./AudioCuesScenario"
 import {FinishMomentScenario} from "./FinishMomentScenario"
+import {ScaleGhostsScenario} from "./ScaleGhostsScenario"
 
 @component
 export class LeafIndex extends BaseScriptComponent {
@@ -27,5 +28,6 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "target_sizes", typename: TargetSizesScenario.getTypeName()},
     {id: "audio_cues_due_only", typename: AudioCuesScenario.getTypeName()},
     {id: "finish_moment", typename: FinishMomentScenario.getTypeName()},
+    {id: "scale_ghosts", typename: ScaleGhostsScenario.getTypeName()},
   ]
 }

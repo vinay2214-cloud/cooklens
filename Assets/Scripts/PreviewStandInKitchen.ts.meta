@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/7bcea302-7a6a-4184-ab5f-cf7a388cfe79>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> dd3c677b-cb16-4bb4-86f4-1b75a474cf2c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> dd3c677b-cb16-4bb4-86f4-1b75a474cf2c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7796f61a-a7bf-4709-95fb-a8dee5de3720
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7796f61a-a7bf-4709-95fb-a8dee5de3720>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: eddddcc4-b402-4a5a-83c2-9dd67922cbae
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    appController: false
+    kitchenMaterial: false
+    previewOnly: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - appController: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      previewOnly: true
+      kitchenMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 appController {"hint":"AppController: its camera + layoutBoard/Pot/Pan define where the stand-in goes"}'
+    - '// @input bool previewOnly = true {"hint":"PreviewOnly: build only in the Lens Studio Preview (deviceInfoSystem.isEditor()); disabled on device"}'
+    - '// @input Asset.Material kitchenMaterial {"hint":"Dark PBR material (Assets/Materials/StandInKitchen.mat); cloned per part colour"}'
