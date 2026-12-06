@@ -16,8 +16,13 @@
  *   colliderHeightCm number   collider height; actual = max(this, 8) so the pinch target is >= 8 cm
  *   ringMaterial     Material StationRing.graphShader material (falls back to baseColor on a plain Unlit)
  *
- * Produces: onPinched (PublicApi<StationId>), getStationId(), setState(state, paused, progress?),
- *           getState(), getRingObject(), getVisualDebug(), debugSetState(state | null, paused?).
+ *       Grab + drag (02 spec section 1): InteractableManipulation on the ring child moves the STATION ROOT
+ *       on world X/Z only (no Y, rotation or scale). A trigger that moved the root more than
+ *       DRAG_THRESHOLD_CM is a drag (onMoved), anything less is a pinch (onPinched).
+ *
+ * Produces: onPinched (PublicApi<StationId>), onMoved (PublicApi<StationId>), getStationId(),
+ *           setState(state, paused, progress?), getState(), getRingObject(), getVisualDebug(),
+ *           debugSetState(state | null, paused?), getColliderWorldSize().
  *
  * Size: >400 lines because the 5-state visual table, the LEAF debug surface and the torus builder
  *       are one cohesive ring unit (splitting them would leak material/transform internals).
@@ -26,8 +31,10 @@
  *           files, use text components or UIKit, or touch other components in onAwake.
  */
 import { Interactable } from "InteractionKit.lspkg/Components/Interaction/Interactable/Interactable";
+import { InteractableManipulation } from "InteractionKit.lspkg/Components/Interaction/InteractableManipulation/InteractableManipulation";
 import Event, { PublicApi } from "InteractionKit.lspkg/Utils/Event";
 import { StationId, RingState } from "./RecipeStore";
+import { buildTorusMesh } from "./RingMesh";
 import {
     RING_OBJECT_NAMES,
     COLOR_TEAL,
@@ -44,9 +51,9 @@ import {
     DONE_RING_SCALE,
 } from "./CookLensSceneContracts";
 
-const MAJOR_SEGMENTS = 64;
-const MINOR_SEGMENTS = 12;
 const MIN_COLLIDER_HEIGHT_CM = 8;
+/** Root travel during one trigger above which the trigger counts as a drag, not a pinch. */
+const DRAG_THRESHOLD_CM = 1.5;
 
 /** Breathing / pulse: scale 1.00 -> 1.03 (spec section 4). Periods in real seconds. */
 const BREATH_AMPLITUDE = 0.03;
@@ -103,6 +110,9 @@ export class StationRing extends BaseScriptComponent {
     private material: Material | null = null;
     private hasShaderParams = false;
     private interactable: Interactable | null = null;
+    private manipulation: InteractableManipulation | null = null;
+    private collider: ColliderComponent | null = null;
+    private triggerStartPos: vec3 | null = null;
 
     // Logical state pushed by AppController
     private state: RingState = "idle";
@@ -132,9 +142,23 @@ export class StationRing extends BaseScriptComponent {
     };
 
     private pinchedEvent: Event<StationId> = new Event<StationId>();
+    private movedEvent: Event<StationId> = new Event<StationId>();
 
     get onPinched(): PublicApi<StationId> {
         return this.pinchedEvent.publicApi();
+    }
+
+    /** Fires when a grab + drag released the station at a new X/Z position. */
+    get onMoved(): PublicApi<StationId> {
+        return this.movedEvent.publicApi();
+    }
+
+    /** World-space size of the pinch collider (box size x ring-child world scale), cm. LEAF target_sizes. */
+    getColliderWorldSize(): vec3 {
+        if (!this.collider || isNull(this.collider) || !this.ringObject) return vec3.zero();
+        const shape = this.collider.shape as BoxShape;
+        const s = this.ringObject.getTransform().getWorldScale();
+        return new vec3(shape.size.x * s.x, shape.size.y * s.y, shape.size.z * s.z);
     }
 
     getStationId(): StationId {
@@ -208,8 +232,23 @@ export class StationRing extends BaseScriptComponent {
             print("StationRing[" + this.station + "]: Interactable missing; pinch disabled");
             return;
         }
+        const rootT = this.getSceneObject().getTransform();
+        this.interactable.onTriggerStart.add(() => {
+            this.triggerStartPos = rootT.getWorldPosition();
+        });
+        this.interactable.onTriggerCanceled.add(() => {
+            this.triggerStartPos = null;
+        });
         this.interactable.onTriggerEnd.add(() => {
-            this.pinchedEvent.invoke(this.station);
+            const start = this.triggerStartPos;
+            this.triggerStartPos = null;
+            const moved = start ? rootT.getWorldPosition().distance(start) : 0;
+            if (moved > DRAG_THRESHOLD_CM) {
+                print("StationRing[" + this.station + "]: dragged " + moved.toFixed(1) + " cm");
+                this.movedEvent.invoke(this.station);
+            } else {
+                this.pinchedEvent.invoke(this.station);
+            }
         });
     }
 
@@ -370,7 +409,7 @@ export class StationRing extends BaseScriptComponent {
         const majorR = Math.max(0.01, this.ringDiameterCm / 2);
         const minorR = Math.max(0.01, this.tubeCm / 2);
         const visual = child.createComponent("Component.RenderMeshVisual");
-        visual.mesh = this.buildTorusMesh(majorR, minorR);
+        visual.mesh = buildTorusMesh(majorR, minorR);
         if (this.ringMaterial && !isNull(this.ringMaterial)) {
             this.material = this.ringMaterial.clone();
             visual.mainMaterial = this.material;
@@ -390,8 +429,27 @@ export class StationRing extends BaseScriptComponent {
         box.size = new vec3(span, height, span);
         collider.shape = box;
         collider.fitVisual = false;
+        this.collider = collider;
 
         this.interactable = child.createComponent(Interactable.getTypeName());
+
+        // Grab + drag the whole station on world X/Z. Created after the Interactable and bound
+        // explicitly: a runtime-created component runs its own onStart inline at creation.
+        const manip = child.createComponent(InteractableManipulation.getTypeName()) as InteractableManipulation;
+        if (manip) {
+            manip.setManipulateRoot(root.getTransform());
+            manip.setCanRotate(false);
+            manip.setCanScale(false);
+            manip.setCanTranslate(true);
+            manip.enableXTranslation = true;
+            manip.enableYTranslation = false;
+            manip.enableZTranslation = true;
+            manip.enableStretchZ = false;
+            manip.setNewInteractable(this.interactable);
+            this.manipulation = manip;
+        } else {
+            print("StationRing[" + this.station + "]: InteractableManipulation could not be created; drag disabled");
+        }
     }
 
     private detectShaderParams(mat: Material): boolean {
@@ -401,59 +459,5 @@ export class StationRing extends BaseScriptComponent {
         } catch (e) {
             return false;
         }
-    }
-
-    /**
-     * Torus flat in XZ (axis +Y). texture0.x = i / MAJOR_SEGMENTS goes +X -> +Z -> -X -> -Z,
-     * i.e. clockwise seen from above; the shader starts the arc at 12 o'clock (-Z, u = 0.75).
-     */
-    private buildTorusMesh(majorR: number, minorR: number): RenderMesh {
-        const builder = new MeshBuilder([
-            { name: "position", components: 3 },
-            { name: "normal", components: 3, normalized: true },
-            { name: "texture0", components: 2 },
-        ]);
-        builder.topology = MeshTopology.Triangles;
-        builder.indexType = MeshIndexType.UInt16;
-
-        const verts: number[] = [];
-        for (let i = 0; i <= MAJOR_SEGMENTS; i++) {
-            const u = (i / MAJOR_SEGMENTS) * Math.PI * 2;
-            const cu = Math.cos(u);
-            const su = Math.sin(u);
-            for (let j = 0; j <= MINOR_SEGMENTS; j++) {
-                const v = (j / MINOR_SEGMENTS) * Math.PI * 2;
-                const cv = Math.cos(v);
-                const sv = Math.sin(v);
-                const a = majorR + minorR * cv;
-                verts.push(
-                    cu * a, minorR * sv, su * a,          // position (flat in XZ, axis +Y)
-                    cu * cv, sv, su * cv,                 // normal
-                    i / MAJOR_SEGMENTS, j / MINOR_SEGMENTS // texture0 (x = angle around ring)
-                );
-            }
-        }
-        builder.appendVerticesInterleaved(verts);
-
-        const indices: number[] = [];
-        const row = MINOR_SEGMENTS + 1;
-        for (let i = 0; i < MAJOR_SEGMENTS; i++) {
-            for (let j = 0; j < MINOR_SEGMENTS; j++) {
-                const a = i * row + j;
-                const b = (i + 1) * row + j;
-                const c = (i + 1) * row + j + 1;
-                const d = i * row + j + 1;
-                // Winding chosen so face normals point outward from the tube.
-                indices.push(a, d, b, b, d, c);
-            }
-        }
-        builder.appendIndices(indices);
-
-        if (builder.isValid()) {
-            builder.updateMesh();
-        } else {
-            print("StationRing[" + this.station + "]: torus MeshBuilder data invalid");
-        }
-        return builder.getMesh();
     }
 }

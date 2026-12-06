@@ -96,6 +96,7 @@ export class ScreenCards extends BaseScriptComponent {
   private welcomeVisible = true
   private placingVisible = false
   private noSurface = false
+  private placingTitle = "Pinch to place Board · 1/3"
   private doneVisible = false
   private totalText = "Total 0:00"
 
@@ -138,17 +139,19 @@ export class ScreenCards extends BaseScriptComponent {
       button: {name: "StartButton", text: "Start", textSize: 110, width: 14, height: 7}
     }, () => this._onStart.invoke())
 
-    // Placing: inner 46 x 20. Heights 2.75 + 2.31 + 7 + 2 gaps x 1.0 = 14.1 <= 20.
+    // Placing: inner 46 x 20. Title 2.42 + Instruction 2.31 + Hint 2.31 + button 7 + 3 gaps x 1.0 = 17.0 <= 20.
+    // Hint + button show only after 5 s with no surface (02 spec section 9).
     this.placing = this.buildCard(this.placingRoot, "PlacingPanel", {
       key: "PlacingPanel",
       outer: new vec2(50, 24),
       inner: new vec2(46, 20),
       gap: 1.0,
       labels: [
-        {name: "Title", text: "Place Board, Pot, Pan", textSize: 125, color: BONE, height: 125 * LINE_H},
+        {name: "Title", text: this.placingTitle, textSize: 110, color: BONE, height: 110 * LINE_H},
+        {name: "Instruction", text: "Look at the counter and pinch", textSize: 100, color: STEAM, height: 100 * LINE_H},
         {name: "Hint", text: "Can't find your counter.", textSize: 105, color: STEAM, height: 105 * LINE_H}
       ],
-      button: {name: "UseDefaultLayoutButton", text: "Default layout", textSize: 100, width: 24, height: 7}
+      button: {name: "UseDefaultLayoutButton", text: "Use default layout", textSize: 100, width: 28, height: 7}
     }, () => this._onUseDefaultLayout.invoke())
 
     // Done: inner 46 x 22. Heights 3.74 + 2.86 + 7 + 2 gaps x 1.0 = 15.6 <= 22.
@@ -194,6 +197,14 @@ export class ScreenCards extends BaseScriptComponent {
     this.applyPlacing()
   }
 
+  /** Placing card headline, e.g. "Pinch to place Pot · 2/3". */
+  public setPlacingTitle(text: string): void {
+    this.placingTitle = text ?? ""
+    if (!this.placing) return
+    const title = this.placing.labels["Title"]
+    if (title && title.content.text !== this.placingTitle) title.content.text = this.placingTitle
+  }
+
   public hidePlacing(): void {
     this.placingVisible = false
     this.applyPlacing()
@@ -226,11 +237,21 @@ export class ScreenCards extends BaseScriptComponent {
 
   private applyPlacing(): void {
     if (!this.placing) return
+    const title = this.placing.labels["Title"]
+    if (title && title.content.text !== this.placingTitle) title.content.text = this.placingTitle
+    // Fallback (no surface): hint + "Use default layout" button appear together.
     const hint = this.placing.labels["Hint"]
+    const btnObj = this.placing.button.getSceneObject()
+    let changed = false
     if (hint && hint.obj.enabled !== this.noSurface) {
       hint.obj.enabled = this.noSurface
-      this.placing.layout.refreshChildren()
+      changed = true
     }
+    if (btnObj && btnObj.enabled !== this.noSurface) {
+      btnObj.enabled = this.noSurface
+      changed = true
+    }
+    if (changed) this.placing.layout.refreshChildren()
     this.placing.panel.enabled = this.placingVisible
   }
 

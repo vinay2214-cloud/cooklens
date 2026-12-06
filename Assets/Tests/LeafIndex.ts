@@ -7,6 +7,8 @@ import {PauseResumePreservesTimeScenario} from "./PauseResumePreservesTimeScenar
 import {RingVisualStatesScenario} from "./RingVisualStatesScenario"
 import {RingGalleryAScenario} from "./RingGalleryAScenario"
 import {RingGalleryBScenario} from "./RingGalleryBScenario"
+import {PlacementFallbackScenario} from "./PlacementFallbackScenario"
+import {TargetSizesScenario} from "./TargetSizesScenario"
 
 @component
 export class LeafIndex extends BaseScriptComponent {
@@ -19,5 +21,7 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "ring_visual_states", typename: RingVisualStatesScenario.getTypeName()},
     {id: "ring_gallery_a", typename: RingGalleryAScenario.getTypeName()},
     {id: "ring_gallery_b", typename: RingGalleryBScenario.getTypeName()},
+    {id: "placement_fallback", typename: PlacementFallbackScenario.getTypeName()},
+    {id: "target_sizes", typename: TargetSizesScenario.getTypeName()},
   ]
 }

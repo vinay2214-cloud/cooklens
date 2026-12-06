@@ -5,8 +5,13 @@
  *       snapshot into rings / labels / NowCard / ControlsStrip, and the LEAF test surface.
  * Size: >400 lines because it carries the state machine, render push and the LEAF test surface in one entry class.
  * @inputs: NowCard, ControlsStrip, ScreenCards, 3 StationRing, 3 StationLabel, camera, default layout, settings.
+ * Build 3: Placing runs a StationPlacer World Query session (ghost ring, pinch Board -> Pot -> Pan, ripple +
+ *          label on lock, "Use default layout" after 5 s with no surface). Re-place reopens Placing mid-cook with
+ *          the clock paused and returns to the previous state. Labels follow dragged rings. After 8 s idle on a
+ *          due task the Now card shows "Pinch the ring or say done".
  * Must not: build UI (UI modules own all text/buttons), read getTime() for recipe time (CookClock is the
- *           only time source), or touch sibling components from onAwake (all cross-component work is in onStart).
+ *           only time source; getTime is used only for input guards and the idle hint), or touch sibling
+ *           components from onAwake (all cross-component work is in onStart).
  */
 import { NowCard } from "./NowCard";
 import { ControlsStrip } from "./ControlsStrip";
@@ -119,6 +124,21 @@ export class AppController extends BaseScriptComponent {
     @input
     @hint("Wireframe every ring collider (takes effect on preview restart)")
     debugColliders: boolean = false;
+
+    @input
+    @widget(new SliderWidget(3, 30, 1))
+    @hint("Real seconds a task can sit in 'now' before the Now card hints 'Pinch the ring or say done'")
+    idleHintSec: number = 8;
+    @ui.group_end
+
+    @ui.group_start("Preview stand-in")
+    @input
+    @hint("Editor Preview only: a flat counter plane the placement ghost can snap to (World Query has no real surfaces in Preview). Off = default-layout fallback after 5 s.")
+    simulateCounterInPreview: boolean = false;
+
+    @input
+    @hint("Simulated counter height relative to the camera (cm)")
+    simulatedCounterOffsetY: number = -60;
     @ui.group_end
 
     private clock!: CookClock;
@@ -135,9 +155,17 @@ export class AppController extends BaseScriptComponent {
     private prepStartSec = 0;
     /** Real time (getTime) when Placing opened; input-guard only, never recipe time. */
     private placingOpenedAt = -1;
+    /** State to return to when a Re-place session ends (null = first placement, go to Prep). */
+    private placingReturn: AppState | null = null;
+    private lastFallbackShown = false;
+    /** Idle hint (02 spec section 8): real time since the due task changed or the user last acted. */
+    private idleTaskId: string | null = null;
+    private idleSince = 0;
+    private idleHintShown = false;
     /** The Placing panel opens where Start was; ignore the same pinch landing on it. */
     private static readonly PLACING_INPUT_GUARD_SEC = 0.6;
     private totalSec = 0;
+    private static readonly IDLE_HINT = "Pinch the ring or say done";
 
     private rings: Record<StationId, StationRing> = {} as Record<StationId, StationRing>;
     private labels: Record<StationId, StationLabel | null> = {} as Record<StationId, StationLabel | null>;
@@ -189,12 +217,26 @@ export class AppController extends BaseScriptComponent {
                 pot: this.ringPot.getSceneObject(),
                 pan: this.ringPan.getSceneObject(),
             },
-            { board: this.layoutBoard, pot: this.layoutPot, pan: this.layoutPan }
+            { board: this.layoutBoard, pot: this.layoutPot, pan: this.layoutPan },
+            this.ringBoard.ringMaterial || null,
+            this.ringBoard.getSceneObject().getParent(),
+            this.ringBoard.ringDiameterCm,
+            this.ringBoard.tubeCm
         );
+        this.placer.setCallbacks({
+            onLocked: (id: StationId) => this.onStationLocked(id),
+            onAllPlaced: () => this.finishPlacement(),
+        });
 
         this.router = new InputRouter((id: StationId) => this.isRingCoral(id));
         this.router.bind(this.nowCard, this.controlsStrip, this.screenCards, [this.ringBoard, this.ringPot, this.ringPan]);
         this.router.onIntent.add((e: IntentEvent) => this.handleIntent(e));
+        for (const ring of [this.ringBoard, this.ringPot, this.ringPan]) {
+            ring.onMoved.add((id: StationId) => {
+                this.syncLabel(id);
+                print("AppController: " + id + " moved to " + this.getStationWorldPosition(id).toString());
+            });
+        }
 
         for (const id of STATION_IDS) {
             const label = this.labels[id];
@@ -216,7 +258,11 @@ export class AppController extends BaseScriptComponent {
             return;
         }
 
-        this.clock.tick(getDeltaTime());
+        const dt = getDeltaTime();
+        if (this.placer) this.placer.update(dt);
+        if (this.appState === "Placing") this.pushPlacingCard();
+
+        this.clock.tick(dt);
         const now = this.clock.now();
         if (this.isActive(this.appState) || this.appState === "Paused") {
             this.conductor.update(now);
@@ -242,9 +288,13 @@ export class AppController extends BaseScriptComponent {
     private handleIntent(e: IntentEvent): void {
         if (!this.started || !this.painted) return;
         const now = this.clock.now();
+        this.idleSince = getTime();
         switch (e.intent) {
             case "start":
-                if (this.appState === "Welcome") this.enterPlacing();
+                if (this.appState === "Welcome") {
+                    this.placingReturn = null;
+                    this.enterPlacing();
+                }
                 break;
             case "useDefaultLayout":
                 if (this.appState === "Placing") {
@@ -253,8 +303,7 @@ export class AppController extends BaseScriptComponent {
                         break;
                     }
                     this.placeStations();
-                    this.screenCards.hidePlacing();
-                    this.enterPrep();
+                    this.finishPlacement();
                 }
                 break;
             case "complete":
@@ -285,7 +334,15 @@ export class AppController extends BaseScriptComponent {
                 break;
             }
             case "replace":
-                if (this.isActive(this.appState) || this.appState === "Paused") this.placeStations();
+                if (this.isActive(this.appState)) {
+                    // Freeze recipe time while the user re-places; resumes when Placing finishes.
+                    this.placingReturn = this.appState;
+                    this.clock.pause();
+                    this.enterPlacing();
+                } else if (this.appState === "Paused") {
+                    this.placingReturn = "Paused";
+                    this.enterPlacing();
+                }
                 break;
             case "cookAgain":
                 if (this.appState === "Done") this.enterWelcome();
@@ -312,6 +369,7 @@ export class AppController extends BaseScriptComponent {
         this.conductor.setSoonThreshold(this.soonThresholdSec);
         this.conductor.reset();
         if (this.placer) this.placer.clear();
+        this.placingReturn = null;
         this.prepStartSec = 0;
         this.totalSec = 0;
         this.resetCaches();
@@ -331,8 +389,66 @@ export class AppController extends BaseScriptComponent {
         this.appState = "Placing";
         this.placingOpenedAt = getTime();
         this.screenCards.hideWelcome();
-        // No World Query this pass: there is never a surface, so the default-layout button shows at once.
-        this.screenCards.showPlacing(true);
+        this.nowCard.setVisible(false);
+        this.controlsStrip.setVisible(false);
+        this.setLabelsVisible(false);
+        if (this.placer) {
+            const simulate = this.simulateCounterInPreview && global.deviceInfoSystem.isEditor();
+            this.placer.setSimulatedCounter(simulate ? this.simulatedCounterOffsetY : null);
+            this.placer.begin();
+        }
+        this.lastFallbackShown = false;
+        this.screenCards.setPlacingTitle(this.placingTitle());
+        this.screenCards.showPlacing(false);
+    }
+
+    /** Per frame while Placing: fallback hint/button + next-station title. */
+    private pushPlacingCard(): void {
+        if (!this.placer) return;
+        const fallback = this.placer.isFallbackVisible();
+        if (fallback !== this.lastFallbackShown) {
+            this.lastFallbackShown = fallback;
+            this.screenCards.showPlacing(fallback);
+        }
+    }
+
+    private placingTitle(): string {
+        const next = this.placer ? this.placer.getNextStation() : "board";
+        if (!next) return "All stations placed";
+        const idx = STATION_IDS.indexOf(next) + 1;
+        return "Pinch to place " + STATION_TITLES[next] + " · " + idx + "/" + STATION_IDS.length;
+    }
+
+    /** Ripple is the placer's; the label chip appears over the locked station. */
+    private onStationLocked(id: StationId): void {
+        const label = this.labels[id];
+        if (label) {
+            this.syncLabel(id);
+            label.setTime("Placed");
+            label.setColor(COLOR_SAGE);
+            label.setVisible(true);
+        }
+        this.screenCards.setPlacingTitle(this.placingTitle());
+    }
+
+    /** Pinch session or default layout finished: go to Prep, or back to where Re-place was opened. */
+    private finishPlacement(): void {
+        if (this.appState !== "Placing") return;
+        if (this.placer) this.placer.end();
+        this.placeLabels();
+        this.screenCards.hidePlacing();
+        const ret = this.placingReturn;
+        this.placingReturn = null;
+        if (ret === null) {
+            this.enterPrep();
+            return;
+        }
+        this.appState = ret;
+        this.nowCard.setVisible(true);
+        this.controlsStrip.setVisible(true);
+        this.setLabelsVisible(true);
+        if (ret !== "Paused") this.clock.resume();
+        this.resetCaches();
     }
 
     private enterPrep(): void {
@@ -401,12 +517,21 @@ export class AppController extends BaseScriptComponent {
         if (!this.placer) return;
         this.placer.setLayout({ board: this.layoutBoard, pot: this.layoutPot, pan: this.layoutPan });
         this.placer.useDefaultLayout();
-        for (const id of STATION_IDS) {
-            const label = this.labels[id];
-            if (!label || !this.placer.isPlaced(id)) continue;
-            const p = this.placer.getStationWorldPosition(id);
-            label.getSceneObject().getTransform().setWorldPosition(new vec3(p.x, p.y + LABEL_OFFSET_Y_CM, p.z));
-        }
+        this.placeLabels();
+    }
+
+    private placeLabels(): void {
+        for (const id of STATION_IDS) this.syncLabel(id);
+    }
+
+    /** Keeps the station label chip above its ring (rings can be dragged on X/Z). */
+    private syncLabel(id: StationId): void {
+        const label = this.labels[id];
+        if (!label || !this.placer || !this.placer.isPlaced(id)) return;
+        const p = this.placer.getStationWorldPosition(id);
+        const target = new vec3(p.x, p.y + LABEL_OFFSET_Y_CM, p.z);
+        const t = label.getSceneObject().getTransform();
+        if (t.getWorldPosition().distance(target) > 0.05) t.setWorldPosition(target);
     }
 
     private setLabelsVisible(visible: boolean): void {
@@ -427,6 +552,7 @@ export class AppController extends BaseScriptComponent {
         const snap = this.conductor.snapshot();
 
         for (const id of STATION_IDS) {
+            this.syncLabel(id);
             const view = snap.stations[id];
             let ringState: RingState;
             if (phase === "Plating") ringState = "plating";
@@ -437,7 +563,12 @@ export class AppController extends BaseScriptComponent {
             this.pushLabel(id, ringState, view, paused);
         }
 
-        if (!paused) this.pushNowCard(phase, snap);
+        if (paused) {
+            this.idleSince = getTime(); // the idle hint never counts paused time
+            this.idleHintShown = false;
+        } else {
+            this.pushNowCard(phase, snap);
+        }
     }
 
     private pushLabel(id: StationId, ringState: RingState, view: StationView, paused: boolean): void {
@@ -499,7 +630,16 @@ export class AppController extends BaseScriptComponent {
             line1 = "● " + STATION_TITLES[snap.current.station].toUpperCase() + " · " + snap.current.label;
             line2 = snap.next ? this.nextLine(snap.next.station, snap.next.inSec) : "";
             accent = this.ringStateColor(snap.stations[snap.current.station].state);
-        } else if (snap.next) {
+        }
+
+        // Idle hint (02 spec section 8): a task has been due ('now') for idleHintSec real seconds untouched.
+        const nowTask = phase !== "Plating" ? this.conductor.getNowTaskId() : null;
+        if (nowTask !== this.idleTaskId) {
+            this.idleTaskId = nowTask;
+            this.idleSince = getTime();
+        }
+        this.idleHintShown = !!nowTask && getTime() - this.idleSince >= this.idleHintSec;
+        if (this.idleHintShown) line2 = AppController.IDLE_HINT; else if (snap.next) {
             line1 = "● " + STATION_TITLES[snap.next.station].toUpperCase() + " · " + snap.next.label;
             line2 = this.nextLine(snap.next.station, snap.next.inSec);
             accent = this.ringStateColor(snap.stations[snap.next.station].state);
@@ -588,6 +728,44 @@ export class AppController extends BaseScriptComponent {
 
     getTotalTimeSec(): number {
         return this.totalSec;
+    }
+
+    /** LEAF placement_fallback: "Use default layout" offered (5 s with no surface). */
+    isPlacementFallbackVisible(): boolean {
+        return !!this.placer && this.placer.isFallbackVisible();
+    }
+
+    /** Station the next placement pinch locks (null when none is pending or not Placing). */
+    getPlacingNextStation(): StationId | null {
+        return this.placer && this.placer.isActive() ? this.placer.getNextStation() : null;
+    }
+
+    isPlacementGhostOnSurface(): boolean {
+        return !!this.placer && this.placer.isGhostOnSurface();
+    }
+
+    getStationWorldPosition(id: StationId): vec3 {
+        return this.placer ? this.placer.getStationWorldPosition(id) : vec3.zero();
+    }
+
+    /** Test fixture: the placer ignores every surface hit (no counter visible). */
+    debugSuppressPlacementHits(suppress: boolean): void {
+        if (this.placer) this.placer.setHitsSuppressed(suppress);
+    }
+
+    /** Test / preview fixture: flat counter at camera Y + offsetY cm (null = off). Applies immediately. */
+    debugSetSimulatedCounter(offsetY: number | null): void {
+        if (this.placer) this.placer.setSimulatedCounter(offsetY);
+    }
+
+    isIdleHintVisible(): boolean {
+        return this.idleHintShown;
+    }
+
+    /** LEAF target_sizes: world size of a ring's pinch collider (cm). */
+    getRingColliderWorldSize(id: StationId): vec3 {
+        const ring = this.rings[id];
+        return ring ? ring.getColliderWorldSize() : vec3.zero();
     }
 
     /** LEAF ring_visual_states: values the ring last pushed to its material + transform. */

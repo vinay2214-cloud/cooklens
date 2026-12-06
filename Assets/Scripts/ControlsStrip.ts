@@ -21,11 +21,12 @@ const BUTTON_H = 6
 //  "Demo ×10"/"Demo on" (8) -> 10.08 + 2.3 = 12.4   "Re-place" (8) -> 12.4
 const PAUSE_W = 10.2
 const REPEAT_W = 10.2
-const DEMO_W = 12.4
+const DEMO_W = 14.4
 const REPLACE_W = 12.4
-const COLUMN_GAP = 1.5
+const COLUMN_GAP = 1.2
 
-// Inner = 10.2 + 10.2 + 12.4 + 12.4 + 3 * 1.5 = 49.7 x 6.5; outer = inner + 2 * margin = 51.7 x 8.5
+// Build 3: "DEMO ×10" is always spelled out (on = "● DEMO ×10") so recordings can't hide the speed-up.
+// Inner = 10.2 + 10.2 + 14.4 + 12.4 + 3 * 1.2 = 50.8 x 6.5; outer = inner + 2 * margin = 52.8 x 8.5
 // (budget: outer width <= 53, outer height <= 9).
 const INNER_W = PAUSE_W + REPEAT_W + DEMO_W + REPLACE_W + 3 * COLUMN_GAP
 const INNER_H = 6.5
@@ -36,8 +37,8 @@ const INK_Z = 0.05
 const LABEL_PAUSE = "Pause"
 const LABEL_RESUME = "Resume"
 const LABEL_REPEAT = "Repeat"
-const LABEL_DEMO_OFF = "Demo ×10"
-const LABEL_DEMO_ON = "Demo on"
+const LABEL_DEMO_OFF = "DEMO ×10"
+const LABEL_DEMO_ON = "● DEMO ×10"
 const LABEL_REPLACE = "Re-place"
 
 function applyFont(content: ElementContent | null, font: Font | null): void {

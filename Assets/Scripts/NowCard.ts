@@ -278,7 +278,9 @@ export class NowCard extends BaseScriptComponent {
     }
 
     // Single show/hide host carrying backing + content.
-    const panel = createChildSceneObjectWithParentLayer("Panel", root)
+    // Named so LEAF / preview tools can address the grabbable frame (02 spec section 1: Now card is a
+    // UI Kit Frame/Container you can grab).
+    const panel = createChildSceneObjectWithParentLayer("NowCardFrame", root)
     this._panel = panel
 
     // Backing frame (display surface, not a window).
@@ -287,7 +289,7 @@ export class NowCard extends BaseScriptComponent {
       print("[NowCard] Frame could not be created; build aborted")
       return
     }
-    frame.allowTranslation = false
+    frame.allowTranslation = true // grab + drag the card anywhere (Container behaviour)
     frame.autoShowHide = false
     frame.innerSize = new vec2(INNER_W, INNER_H)
     frame.onInitialized.add(() => {

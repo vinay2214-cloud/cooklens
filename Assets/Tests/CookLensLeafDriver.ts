@@ -20,8 +20,8 @@ export const RING_NAMES: {[station: string]: string} = {
 
 /** Spacing between two pinches so InputRouter's 0.15 s same-intent debounce never eats one. */
 const PINCH_GAP_MS = 250
-/** Longer than AppController.PLACING_INPUT_GUARD_SEC (0.6 s). */
-const PLACING_GUARD_WAIT_MS = 800
+/** Placing offers "Use default layout" after 5 s with no surface; allow slack for frame timing. */
+export const FALLBACK_WAIT_MS = 8000
 
 export function log(msg: string): void {
   print(TAG + " " + msg)
@@ -67,15 +67,17 @@ export async function pinch(
   await interactor.trigger(target!)
 }
 
-/** Welcome -> Start -> Use default layout -> Prep. */
+/**
+ * Welcome -> Start -> (no surface for 5 s) -> Use default layout -> Prep.
+ * Build 3: Placing runs a World Query session. Hits are suppressed for the run so the flow takes the
+ * no-surface path deterministically (the reliable demo path) whether or not Preview finds a surface.
+ */
 export async function startToPrep(interactor: DefaultLeafInteractor): Promise<void> {
   await waitForWelcome()
+  app().debugSuppressPlacementHits(true)
   await pinch(interactor, "StartButton")
   await waitUntil(() => app().getAppState() === "Placing", 5000, () => "Start pinch did not reach Placing; state=" + stateOf())
-  // AppController ignores Use default layout for 0.6 s after Placing opens (stops the
-  // Start pinch falling through to the button that appears in the same spot).
-  await sleep(PLACING_GUARD_WAIT_MS)
-  await pinch(interactor, "UseDefaultLayoutButton")
+  await pinch(interactor, "UseDefaultLayoutButton", FALLBACK_WAIT_MS)
   await waitUntil(() => app().getAppState() === "Prep", 5000, () => "UseDefaultLayout pinch did not reach Prep; state=" + stateOf())
   if (app().getPlacedCount() !== 3) {
     throw new Error("expected 3 placed stations after default layout, got " + app().getPlacedCount())
