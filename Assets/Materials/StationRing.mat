@@ -1,0 +1,76 @@
+- !<Material/552e4d50-e5ed-4c3d-8937-4a72cb44ffff>
+  PackagePath: ""
+  PassesInfo:
+    - !<own> 59653493-d9cf-46f0-bba1-67dfc3bdc945
+- !<PassInfo/59653493-d9cf-46f0-bba1-67dfc3bdc945>
+  CachedProperties:
+    - Port_Depth_N006:
+        typeIdx: 1
+        value: 1.000000
+    - Port_FinalColor1_N006:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Port_FinalColor2_N006:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Port_FinalColor3_N006:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Port_GSplatPointSize_N006:
+        typeIdx: 1
+        value: 0.000000
+    - Port_GSplatRotation_N006:
+        typeIdx: 5
+        value: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    - Port_GSplatScale_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 0.000000, z: 0.000000}
+    - Port_PrevWorldPosition_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 0.000000, z: 0.000000}
+    - Port_RayDirection_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 1.000000, z: 0.000000}
+    - Port_RayOrigin_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 0.000000, z: 0.000000}
+    - Port_WorldNormal_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 1.000000, z: 0.000000}
+    - Port_WorldPosition_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 0.000000, z: 0.000000}
+    - Port_WorldTangent_N006:
+        typeIdx: 4
+        value: {x: 0.000000, y: 0.000000, z: 1.000000}
+  DepthWrite: false
+  DepthTest: true
+  DepthFunction: LessEqual
+  ShadingRate: Rate1x1
+  TwoSided: true
+  ColorMask: {x: true, y: true, z: true, w: true}
+  CullMode: Back
+  PolygonOffset: {x: 0.000000, y: 0.000000}
+  FrustumCulling: Auto
+  FrustumCullPad: 0.000000
+  InstanceCount: 1
+  Defines:
+    []
+  BlendMode: Normal
+  Properties:
+    PreviewEnabled:
+      typeIdx: 0
+      value: 0
+    dashed:
+      typeIdx: 1
+      value: 0.000000
+    progress:
+      typeIdx: 1
+      value: 1.000000
+    pulse:
+      typeIdx: 1
+      value: 0.000000
+    ringColor:
+      typeIdx: 5
+      value: {x: 0.247000, y: 0.878000, z: 0.773000, w: 0.800000}
+  Pass: !<reference> e0f72db7-3768-42a0-8e96-e7b98b59963a

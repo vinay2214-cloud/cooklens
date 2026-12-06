@@ -907,7 +907,7 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -26.600000, z: -106.699997}
+    Position: {x: 0.000000, y: -16.600000, z: -106.699997}
     Rotation: {x: 14.000000, y: 0.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
@@ -1361,9 +1361,6 @@
   Enabled: true
   ScriptAsset: !<reference> 0c3cae06-4966-4079-a0a6-afc29cb22a5b
   ScriptInputsDefault:
-    layoutBoard: true
-    layoutPot: true
-    layoutPan: true
     demoSpeedOnStart: true
     demoSpeedMultiplier: true
     soonThresholdSec: true
@@ -1382,9 +1379,9 @@
       labelPot: !<MappingBased.AssignableType_8> 6987606d-98e5-4592-b789-5028fa51518c
       labelPan: !<MappingBased.AssignableType_9> 79b5c2cf-65fe-47ef-abf1-25061eba6911
       camera: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
-      layoutBoard: !<Vec3> {x: -35.000000, y: -45.000000, z: -80.000000}
-      layoutPot: !<Vec3> {x: 0.000000, y: -40.000000, z: -95.000000}
-      layoutPan: !<Vec3> {x: 35.000000, y: -40.000000, z: -90.000000}
+      layoutBoard: !<Vec3> {x: -23.000000, y: -49.000000, z: -110.000000}
+      layoutPot: !<Vec3> {x: 0.000000, y: -49.000000, z: -110.000000}
+      layoutPan: !<Vec3> {x: 23.000000, y: -49.000000, z: -110.000000}
       demoSpeedOnStart: false
       demoSpeedMultiplier: !<float> 10.000000
       soonThresholdSec: !<float> 30.000000
@@ -1567,7 +1564,7 @@
       ringDiameterCm: !<float> 18.000000
       tubeCm: 1.200000
       colliderHeightCm: !<float> 4.000000
-      ringMaterial: !<reference.Material> a9c72f3a-b1c3-4c67-9ad0-6342c03343d8
+      ringMaterial: !<reference.Material> 552e4d50-e5ed-4c3d-8937-4a72cb44ffff
   ScriptTypes:
     "":
       {}
@@ -2551,7 +2548,7 @@
       ringDiameterCm: !<float> 18.000000
       tubeCm: 1.200000
       colliderHeightCm: !<float> 4.000000
-      ringMaterial: !<reference.Material> a9c72f3a-b1c3-4c67-9ad0-6342c03343d8
+      ringMaterial: !<reference.Material> 552e4d50-e5ed-4c3d-8937-4a72cb44ffff
   ScriptTypes:
     "":
       {}
@@ -2670,7 +2667,7 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -39.599998, z: -106.199997}
+    Position: {x: 0.000000, y: -29.100000, z: -106.199997}
     Rotation: {x: 14.000000, y: 0.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
@@ -2716,7 +2713,7 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -26.600000, z: -106.699997}
+    Position: {x: 0.000000, y: -16.600000, z: -106.699997}
     Rotation: {x: 14.000000, y: 0.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
@@ -2773,7 +2770,7 @@
       ringDiameterCm: !<float> 18.000000
       tubeCm: 1.200000
       colliderHeightCm: !<float> 4.000000
-      ringMaterial: !<reference.Material> a9c72f3a-b1c3-4c67-9ad0-6342c03343d8
+      ringMaterial: !<reference.Material> 552e4d50-e5ed-4c3d-8937-4a72cb44ffff
   ScriptTypes:
     "":
       {}
@@ -2863,7 +2860,7 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -26.600000, z: -106.699997}
+    Position: {x: 0.000000, y: -16.600000, z: -106.699997}
     Rotation: {x: 14.000000, y: 0.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
@@ -2878,7 +2875,7 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -26.600000, z: -106.699997}
+    Position: {x: 0.000000, y: -16.600000, z: -106.699997}
     Rotation: {x: 14.000000, y: 0.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false

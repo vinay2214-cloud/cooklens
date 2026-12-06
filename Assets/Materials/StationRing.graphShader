@@ -1,0 +1,341 @@
+SchemaVersion: 1
+Nodes:
+  ChildNodes:
+    Node0:
+      DependencyIndex: 0
+      LevelID: 1
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [1.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: true
+        EnableMin:
+          Variable: true
+        Group:
+          String: Ring
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: progress
+        SortIndex:
+          Variable: 0
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Progress
+        Tooltip:
+          String: ""
+      PositionX: -420
+      PositionY: -120
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Progress
+    Node1:
+      DependencyIndex: 1
+      LevelID: 2
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.247, 0.878, 0.773, 0.8]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: Ring
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: ringColor
+        SortIndex:
+          Variable: 1
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Ring Color
+        Tooltip:
+          String: ""
+      PositionX: -420
+      PositionY: 40
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Ring Color
+    Node2:
+      DependencyIndex: 2
+      LevelID: 3
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: true
+        EnableMin:
+          Variable: true
+        Group:
+          String: Ring
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: pulse
+        SortIndex:
+          Variable: 2
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Pulse
+        Tooltip:
+          String: ""
+      PositionX: -420
+      PositionY: 200
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Pulse
+    Node3:
+      DependencyIndex: 3
+      LevelID: 4
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: true
+        EnableMin:
+          Variable: true
+        Group:
+          String: Ring
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: dashed
+        SortIndex:
+          Variable: 3
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Dashed
+        Tooltip:
+          String: ""
+      PositionX: -420
+      PositionY: 360
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Dashed
+    Node4:
+      DependencyIndex: 4
+      LevelID: 5
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Code:
+          ClassType1: TEXT
+          String: |-
+            input_float uProgress;
+            input_vec4 uColor;
+            input_float uPulse;
+            input_float uDashed;
+            output_vec4 result;
+            
+            // StationRing: unlit emissive torus.
+            // texture0.x = angle around the ring (0 at +X, increasing clockwise seen from above).
+            // Arc starts at 12 o'clock (far side, -Z = uv.x 0.75) and runs clockwise for uProgress of the turn.
+            void main()
+            {
+            	vec2 uv = system.getSurfaceUVCoord0();
+            	float a = fract(uv.x + 0.25);
+            	float prog = clamp(uProgress, 0.0, 1.0);
+            	float inArc = step(a, prog) * step(0.001, prog);
+            
+            	float stateA = clamp(uColor.a, 0.0, 1.0);
+            	float trackA = min(0.2, stateA);
+            	float alpha = mix(trackA, stateA, inArc);
+            
+            	// 12 faint tick marks
+            	float td = abs(fract(a * 12.0 + 0.5) - 0.5);
+            	float tick = 1.0 - step(0.03, td);
+            	alpha = alpha + tick * 0.12 * (1.0 - inArc) - tick * 0.25 * stateA * inArc;
+            
+            	// waiting: dashed (24 dashes), gaps fully transparent
+            	float dash = step(0.5, fract(a * 24.0));
+            	alpha = alpha * mix(1.0, dash, step(0.5, uDashed));
+            
+            	// simple fresnel rim glow
+            	vec3 N = normalize(system.getSurfaceNormalWorldSpace());
+            	vec3 V = normalize(system.getCameraPosition() - system.getSurfacePositionWorldSpace());
+            	float fres = pow(1.0 - clamp(abs(dot(N, V)), 0.0, 1.0), 2.0);
+            
+            	float pulse = clamp(uPulse, 0.0, 1.0);
+            	vec3 rgb = uColor.rgb * (1.0 + 0.5 * fres + 0.6 * pulse);
+            	alpha = clamp(alpha * (1.0 + 0.4 * fres) + 0.2 * pulse * inArc * stateA, 0.0, 1.0);
+            	result = vec4(rgb, alpha);
+            }
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : Input/Output/Global Types : Extra Functions : Procedural Execution : Lighting Loop : System Built-In Values/Functions"
+        ID:
+          Variable: 5
+        Locked:
+          Variable: false
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          ClassType1: STRING
+          String: Station Ring
+        UseExternalFile:
+          Variable: false
+        uColor:
+          Connection0:
+            NodeLevelID: 2
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        uDashed:
+          Connection0:
+            NodeLevelID: 4
+            PortID: Output
+          Variable: 0.0
+        uProgress:
+          Connection0:
+            NodeLevelID: 1
+            PortID: Output
+          Variable: 0.0
+        uPulse:
+          Connection0:
+            NodeLevelID: 3
+            PortID: Output
+          Variable: 0.0
+        ngs_Height:
+          Variable: 400
+        ngs_Version:
+          String: 0.1.0
+        result:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+      PositionX: -100
+      PositionY: 100
+      TemplateID: node_util_custom
+      TemplateVersionMinor: 2
+      Title1: Station Ring
+    Node5:
+      CommentSizeX: 0
+      CommentSizeY: 0
+      DependencyIndex: 5
+      LevelID: 6
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Depth:
+          Variable: 1.0
+        DepthMode:
+          ItemIndex: 0
+          ItemList: "Non-Linear - Normalized [0 to 1] : Linear - Normalized [-1 to 1] : View Space - Non-Normalized [-near to -far]"
+        DontFreezeSpec:
+          Variable: false
+        FinalColor:
+          ClassType1: COLOR
+          Connection0:
+            NodeLevelID: 5
+            PortID: result
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor1:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor2:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor3:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        GSplatPointSize:
+          Variable: 0.0
+        GSplatRotation:
+          Variable: [0.0, 0.0, 0.0, 1.0]
+        GSplatScale:
+          Variable: [0.0, 0.0, 0.0]
+        Motion Vector Pass:
+          ItemIndex: 0
+          ItemList: "Write Velocity and Depth : Discard Velocity but Write Depth : Discard Velocity and Depth"
+        Negative:
+          Variable: false
+        PrevWorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        RayDirection:
+          Variable: [0.0, 1.0, 0.0]
+        RayOrigin:
+          Variable: [0.0, 0.0, 0.0]
+        ShowPrevPos:
+          Variable: false
+        Targets:
+          ItemIndex: 0
+          ItemList: "1 : 2 : 3 : 4"
+        Type:
+          ItemIndex: 0
+          ItemList: "3D : Post Effect : Hair : Gaussian Splatting"
+        WorldNormal:
+          Variable: [0.0, 1.0, 0.0]
+        WorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        WorldTangent:
+          Variable: [0.0, 0.0, 1.0]
+        WriteDepth:
+          Variable: false
+      PositionX: 200
+      PositionY: 90
+      TemplateID: nodes_main_graph
+      Title1: Shader
+      Title2: 3D
+  IsSubGraph0: true
+  IsSubGraph1: true
+  IsSubGraph2: true
+  IsSubGraph3: true
+  IsSubGraph4: true
+  IsSubGraph5: true
+  LevelID: 0
+  NodeType: 3
+  PositionX: 0
+  PositionY: 0
+  TemplateID: nodes_main_subgraph
+  Title1: ""
+SystemID: dev.snap.shaders

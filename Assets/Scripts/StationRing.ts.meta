@@ -56,4 +56,4 @@
     - // @input float ringDiameterCm = 18
     - // @input float tubeCm = 1.2
     - '// @input float colliderHeightCm = 4 {"hint":"Actual collider height is max(this, 8) so the pinch target is >= 8 cm"}'
-    - // @input Asset.Material ringMaterial
+    - '// @input Asset.Material ringMaterial {"hint":"Material from Assets/Materials/StationRing.graphShader (params progress, ringColor, pulse, dashed)"}'

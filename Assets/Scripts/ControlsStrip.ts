@@ -7,31 +7,52 @@ import {FlexItem} from "UIKit.lspkg/Scripts/Components/Layout2D/Flex/FlexItem"
 import {FlexDirection, FlexJustify, FlexAlign} from "UIKit.lspkg/Scripts/Components/Layout2D/Flex/FlexTypes"
 import {CanvasController} from "UIKit.lspkg/Scripts/Utility/CanvasController"
 import {createChildSceneObjectWithParentLayer} from "UIKit.lspkg/Scripts/Utility/SceneUtilities"
+import {RoundedRectangle} from "UIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangle"
 import Event, {PublicApi} from "InteractionKit.lspkg/Utils/Event"
 
 const BONE = new vec4(0.957, 0.937, 0.902, 1)
+const INK = new vec4(0.043, 0.055, 0.071, 0.64)
 
-const INNER_W = 30
-const INNER_H = 6
+// Strip-button tier: textSize 90 -> cap ~1.2 cm, glyph advance ~0.014 * 90 = 1.26 cm/char.
+const BUTTON_TEXT_SIZE = 90
+const BUTTON_H = 6
+// Width per button = longest label chars * 1.26 cm + ~2.5 cm padding.
+//  "Pause"/"Resume" (6) -> 7.56 + 2.6 = 10.2   "Repeat" (6) -> 10.2
+//  "Demo ×10"/"Demo on" (8) -> 10.08 + 2.3 = 12.4   "Re-place" (8) -> 12.4
+const PAUSE_W = 10.2
+const REPEAT_W = 10.2
+const DEMO_W = 12.4
+const REPLACE_W = 12.4
+const COLUMN_GAP = 1.5
+
+// Inner = 10.2 + 10.2 + 12.4 + 12.4 + 3 * 1.5 = 49.7 x 6.5; outer = inner + 2 * margin = 51.7 x 8.5
+// (budget: outer width <= 53, outer height <= 9).
+const INNER_W = PAUSE_W + REPEAT_W + DEMO_W + REPLACE_W + 3 * COLUMN_GAP
+const INNER_H = 6.5
 const FRAME_MARGIN = 1
 const CONTENT_Z = 0.6
-
-const BUTTON_W = 6.5
-const BUTTON_H = 6
-const BUTTON_TEXT_SIZE = 28
-// Four 6.5 cm buttons + 3 gaps must fit the 30 cm inner width: 26 + 3 * 1.1 = 29.3 cm.
-// (The requested 2 cm gap would need 32 cm and overflow the frame's inner area.)
-const COLUMN_GAP = 1.1
+const INK_Z = 0.05
 
 const LABEL_PAUSE = "Pause"
 const LABEL_RESUME = "Resume"
 const LABEL_REPEAT = "Repeat"
-const LABEL_DEMO_OFF = "DEMO ×10"
-const LABEL_DEMO_ON = "DEMO ×10 ON"
+const LABEL_DEMO_OFF = "Demo ×10"
+const LABEL_DEMO_ON = "Demo on"
 const LABEL_REPLACE = "Re-place"
 
+function applyFont(content: ElementContent | null, font: Font | null): void {
+  if (!content || !font) return
+  ;(content as unknown as {_font: Font})._font = font
+  const t = content.textComponent
+  if (t) t.font = font
+  content.onInitialized.add(() => {
+    const tc = content.textComponent
+    if (tc) tc.font = font
+  })
+}
+
 /**
- * Passive controls strip: four capsule buttons in a framed row.
+ * Passive controls strip: four capsule buttons in a framed ink-backed row.
  * Renders pushed state (paused, demo, visibility) and reports intent via events.
  */
 @component
@@ -63,6 +84,7 @@ export class ControlsStrip extends BaseScriptComponent {
   private _panel: SceneObject | null = null
   private _pauseContent: ElementContent | null = null
   private _demoContent: ElementContent | null = null
+  private _font: Font | null = null
 
   onAwake(): void {
     this.build()
@@ -91,6 +113,20 @@ export class ControlsStrip extends BaseScriptComponent {
       return
     }
 
+    let font: Font | null = null
+    try {
+      font = requireAsset("../Fonts/Manrope.ttf") as Font
+    } catch (e) {
+      print("[ControlsStrip] font missing: " + e)
+    }
+    this._font = font
+    let ink: Texture | null = null
+    try {
+      ink = requireAsset("../Textures/InkNoise.png") as Texture
+    } catch (e) {
+      print("[ControlsStrip] ink texture missing: " + e)
+    }
+
     // Panel host: carries backing + content; toggled for show/hide.
     const panel = createChildSceneObjectWithParentLayer("Panel", root)
     this._panel = panel
@@ -104,18 +140,39 @@ export class ControlsStrip extends BaseScriptComponent {
     frame.autoShowHide = false
     frame.allowScaling = false
     frame.innerSize = new vec2(INNER_W, INNER_H)
-    // Close/follow buttons and margin touch Frame internals that only exist
-    // after initialization; writing them earlier throws (enableCloseButton of null).
+    // Close/follow buttons, margin and cutOutCenter touch Frame internals that only exist
+    // after initialization; writing them earlier throws.
     frame.onInitialized.add(() => {
       frame.allowScaling = false
       frame.showCloseButton = false
       frame.showFollowButton = false
       frame.margin = FRAME_MARGIN
+      frame.cutOutCenter = true
       frame.innerSize = new vec2(INNER_W, INNER_H)
     })
 
-    // Depth separation: Canvas on the panel root + one absolute +Z for the content layer.
+    // Depth separation: Canvas on the panel host + one absolute +Z for the content layer.
     new CanvasController(panel).ensure(new vec2(INNER_W + 2 * FRAME_MARGIN, INNER_H + 2 * FRAME_MARGIN))
+
+    // Ink backing fills the Frame's cut-out centre (created before Content so it renders beneath).
+    const inkObj = createChildSceneObjectWithParentLayer("InkBacking", panel)
+    inkObj.getTransform().setLocalPosition(new vec3(0, 0, INK_Z))
+    const inkRect = inkObj.createComponent(RoundedRectangle.getTypeName()) as RoundedRectangle
+    if (inkRect) {
+      inkRect.size = new vec2(INNER_W + 2, INNER_H + 2)
+      inkRect.cornerRadius = 1.2
+      if (ink) {
+        inkRect.useTexture = true
+        inkRect.texture = ink
+        inkRect.textureMode = "Stretch"
+        inkRect.backgroundColor = new vec4(1, 1, 1, 1)
+      } else {
+        inkRect.backgroundColor = INK
+      }
+      inkRect.initialize()
+    } else {
+      print("[ControlsStrip] failed to create ink backing")
+    }
 
     const content = createChildSceneObjectWithParentLayer("Content", panel)
     content.getTransform().setLocalPosition(new vec3(0, 0, CONTENT_Z))
@@ -132,10 +189,17 @@ export class ControlsStrip extends BaseScriptComponent {
     row.alignItems = FlexAlign.Center
     row.columnGap = COLUMN_GAP
 
-    this._pauseContent = this.createButton(content, "PauseResumeButton", LABEL_PAUSE, "Primary", this._onPauseResume)
-    this.createButton(content, "RepeatButton", LABEL_REPEAT, "Secondary", this._onRepeat)
-    this._demoContent = this.createButton(content, "DemoButton", LABEL_DEMO_OFF, "Secondary", this._onDemo)
-    this.createButton(content, "ReplaceButton", LABEL_REPLACE, "Secondary", this._onReplace)
+    this._pauseContent = this.createButton(
+      content,
+      "PauseResumeButton",
+      LABEL_PAUSE,
+      PAUSE_W,
+      "Primary",
+      this._onPauseResume
+    )
+    this.createButton(content, "RepeatButton", LABEL_REPEAT, REPEAT_W, "Secondary", this._onRepeat)
+    this._demoContent = this.createButton(content, "DemoButton", LABEL_DEMO_OFF, DEMO_W, "Secondary", this._onDemo)
+    this.createButton(content, "ReplaceButton", LABEL_REPLACE, REPLACE_W, "Secondary", this._onReplace)
 
     row.refreshChildren()
 
@@ -150,13 +214,14 @@ export class ControlsStrip extends BaseScriptComponent {
     parent: SceneObject,
     name: string,
     label: string,
+    width: number,
     style: string,
     event: Event<void>
   ): ElementContent | null {
     const obj = createChildSceneObjectWithParentLayer(name, parent)
     const item = obj.createComponent(FlexItem.getTypeName()) as FlexItem
     if (item) {
-      item.overrideWidth = BUTTON_W
+      item.overrideWidth = width
       item.overrideHeight = BUTTON_H
       item.flexShrink = 0
     }
@@ -167,13 +232,14 @@ export class ControlsStrip extends BaseScriptComponent {
       return null
     }
     button.setVariant({theme: "System3", shape: "Capsule", style: style})
-    button.size = new vec3(BUTTON_W, BUTTON_H, 1)
+    button.size = new vec3(width, BUTTON_H, 1)
     button.initialize()
 
     const text = addContentToElement(obj, {text: label, textSize: BUTTON_TEXT_SIZE})
     if (text) {
       text.useTextColorOverride = true
       text.textColorOverride = BONE
+      applyFont(text, this._font)
     }
 
     button.onTriggerUp.add(() => event.invoke())

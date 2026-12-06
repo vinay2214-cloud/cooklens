@@ -1,19 +1,26 @@
 /**
  * StationRing.ts
  *
- * Owns: one station's ring visual (code-built torus, flat in local XZ, normal +Y)
- *       and its pinch target (box ColliderComponent + SIK Interactable) on a child
- *       SceneObject named RING_OBJECT_NAMES[stationId]. One instance per station root
- *       (Station_Board / Station_Pot / Station_Pan).
+ * Owns: one station's ring visual (code-built torus, flat in local XZ, normal +Y, texture0.x =
+ *       angle around the ring, clockwise seen from above) and its pinch target (box ColliderComponent
+ *       + SIK Interactable) on a child SceneObject named RING_OBJECT_NAMES[stationId]. One instance per
+ *       station root (Station_Board / Station_Pot / Station_Pan).
+ *       Visual states (02 spec section 4) drive the StationRing.graphShader params
+ *       progress / ringColor / pulse / dashed plus the ring child's scale. Motion uses its own
+ *       real-time animation clock that stops while paused; it never reads or alters recipe time.
  *
  * @inputs:
  *   stationId        string   "board" | "pot" | "pan"
  *   ringDiameterCm   number   ring outer-centerline diameter (cm)
  *   tubeCm           number   ring tube thickness (cm)
  *   colliderHeightCm number   collider height; actual = max(this, 8) so the pinch target is >= 8 cm
- *   ringMaterial     Material unlit material; cloned per instance
+ *   ringMaterial     Material StationRing.graphShader material (falls back to baseColor on a plain Unlit)
  *
- * Produces: onPinched (PublicApi<StationId>), getStationId(), setState(), getState(), getRingObject().
+ * Produces: onPinched (PublicApi<StationId>), getStationId(), setState(state, paused, progress?),
+ *           getState(), getRingObject(), getVisualDebug(), debugSetState(state | null, paused?).
+ *
+ * Size: >400 lines because the 5-state visual table, the LEAF debug surface and the torus builder
+ *       are one cohesive ring unit (splitting them would leak material/transform internals).
  *
  * Must not: own domain state (AppController pushes state in), import AppController or UI
  *           files, use text components or UIKit, or touch other components in onAwake.
@@ -37,11 +44,37 @@ import {
     DONE_RING_SCALE,
 } from "./CookLensSceneContracts";
 
-const MAJOR_SEGMENTS = 48;
+const MAJOR_SEGMENTS = 64;
 const MINOR_SEGMENTS = 12;
 const MIN_COLLIDER_HEIGHT_CM = 8;
-const PULSE_AMPLITUDE = 0.03; // <= 4%
-const PULSE_HZ = 1;
+
+/** Breathing / pulse: scale 1.00 -> 1.03 (spec section 4). Periods in real seconds. */
+const BREATH_AMPLITUDE = 0.03;
+const BREATH_PERIOD_RUNNING = 4;
+const BREATH_PERIOD_SOON = 2;
+const PULSE_PERIOD_NOW = 1;
+/** Glow boost (shader `pulse`) at the top of each breath. */
+const GLOW_RUNNING = 0.25;
+const GLOW_SOON = 0.5;
+const GLOW_NOW = 1.0;
+/** Done: shrink to 60 % then fade to 40 % alpha (real seconds). */
+const DONE_SHRINK_SEC = 0.35;
+const DONE_HOLD_SEC = 0.25;
+const DONE_FADE_SEC = 0.6;
+
+/** Values actually pushed to the material + transform (LEAF ring_visual_states). */
+export interface RingVisualDebug {
+    state: string;
+    paused: boolean;
+    forced: boolean;
+    color: vec4; // rgb + alpha as pushed to ringColor (or baseColor in the fallback)
+    alpha: number;
+    progress: number;
+    pulse: number;
+    dashed: boolean;
+    scale: number;
+    shaderParams: boolean; // false = plain Unlit fallback (baseColor only)
+}
 
 @component
 export class StationRing extends BaseScriptComponent {
@@ -61,18 +94,42 @@ export class StationRing extends BaseScriptComponent {
 
     @input
     @allowUndefined
+    @hint("Material from Assets/Materials/StationRing.graphShader (params progress, ringColor, pulse, dashed)")
     ringMaterial: Material;
 
     private station: StationId = "board";
     private ringObject: SceneObject | null = null;
     private ringTransform: Transform | null = null;
     private material: Material | null = null;
+    private hasShaderParams = false;
     private interactable: Interactable | null = null;
 
+    // Logical state pushed by AppController
     private state: RingState = "idle";
     private paused: boolean = false;
-    private hasApplied: boolean = false;
-    private baseScale: number = 1;
+    private progressIn: number = 1;
+
+    // Debug override (tests only)
+    private forcedState: RingState | null = null;
+    private forcedPaused = false;
+    /** Progress used while a debug state is forced (AppController's per-frame setState must not overwrite it). */
+    private forcedProgress = 1;
+
+    // Displayed visual state
+    private visState: RingState | null = null;
+    private animTime = 0; // real seconds since visState entered; frozen while paused
+    private out: RingVisualDebug = {
+        state: "idle",
+        paused: false,
+        forced: false,
+        color: new vec4(COLOR_TEAL.x, COLOR_TEAL.y, COLOR_TEAL.z, ALPHA_IDLE),
+        alpha: ALPHA_IDLE,
+        progress: 0,
+        pulse: 0,
+        dashed: false,
+        scale: 1,
+        shaderParams: false,
+    };
 
     private pinchedEvent: Event<StationId> = new Event<StationId>();
 
@@ -84,6 +141,7 @@ export class StationRing extends BaseScriptComponent {
         return this.station;
     }
 
+    /** Logical state last pushed by AppController (unaffected by debugSetState). */
     getState(): RingState {
         return this.state;
     }
@@ -95,72 +153,52 @@ export class StationRing extends BaseScriptComponent {
     onAwake(): void {
         this.station = this.resolveStationId(this.stationId);
         this.buildRing();
-        this.setState("idle", false);
+        this.setState("idle", false, 0);
+        this.refreshVisual(0);
 
         this.createEvent("OnStartEvent").bind(() => this.onStart());
         this.createEvent("UpdateEvent").bind(() => this.onUpdate());
     }
 
-    setState(state: RingState, paused: boolean): void {
-        if (this.hasApplied && state === this.state && paused === this.paused) {
-            return;
-        }
+    /**
+     * progress = remaining / total of the running timer (0..1). Used by running / soon only;
+     * waiting, now, done and plating draw the full ring, idle draws the bare track.
+     */
+    setState(state: RingState, paused: boolean, progress: number = 1): void {
         this.state = state;
         this.paused = paused;
-        this.hasApplied = true;
+        this.progressIn = isFinite(progress) ? Math.min(1, Math.max(0, progress)) : 1;
+    }
 
-        let color: vec4 = COLOR_TEAL;
-        let alpha: number = ALPHA_IDLE;
-        let scale = 1;
+    // ---------------------------------------------------------------- LEAF / debug surface
 
-        if (paused && state !== "idle" && state !== "done") {
-            color = COLOR_GREY_TEAL;
-            alpha = ALPHA_RUNNING;
-        } else {
-            switch (state) {
-                case "idle":
-                    color = COLOR_TEAL;
-                    alpha = ALPHA_IDLE;
-                    break;
-                case "pending":
-                case "waiting":
-                    color = COLOR_TEAL;
-                    alpha = ALPHA_WAITING;
-                    break;
-                case "running":
-                    color = COLOR_TEAL;
-                    alpha = ALPHA_RUNNING;
-                    break;
-                case "soon":
-                    color = COLOR_AMBER;
-                    alpha = ALPHA_FULL;
-                    break;
-                case "now":
-                    color = COLOR_CORAL;
-                    alpha = ALPHA_FULL;
-                    break;
-                case "done":
-                    color = COLOR_SAGE;
-                    alpha = ALPHA_DONE;
-                    scale = DONE_RING_SCALE;
-                    break;
-                case "plating":
-                    color = COLOR_SAFFRON;
-                    alpha = ALPHA_FULL;
-                    break;
-                default:
-                    color = COLOR_TEAL;
-                    alpha = ALPHA_IDLE;
-                    break;
-            }
-        }
+    /** Values pushed to the material + ring transform on the last refresh. Read-only copy. */
+    getVisualDebug(): RingVisualDebug {
+        const o = this.out;
+        return {
+            state: o.state,
+            paused: o.paused,
+            forced: o.forced,
+            color: new vec4(o.color.x, o.color.y, o.color.z, o.color.w),
+            alpha: o.alpha,
+            progress: o.progress,
+            pulse: o.pulse,
+            dashed: o.dashed,
+            scale: o.scale,
+            shaderParams: o.shaderParams,
+        };
+    }
 
-        if (this.material && !isNull(this.material)) {
-            this.material.mainPass.baseColor = new vec4(color.x, color.y, color.z, alpha);
-        }
-
-        this.baseScale = scale;
-        this.applyScale(scale);
+    /**
+     * Force the displayed visual state (tests / debug only). Pass null to return to the state
+     * AppController pushes. Never touches Conductor, CookClock or the pinch logic. Applies at once,
+     * so a test can read getVisualDebug() in the same frame. progress defaults to 1 (full arc).
+     */
+    debugSetState(state: RingState | null, paused: boolean = false, progress: number = 1): void {
+        this.forcedState = state;
+        this.forcedPaused = paused;
+        if (state !== null) this.forcedProgress = isFinite(progress) ? Math.min(1, Math.max(0, progress)) : 1;
+        this.refreshVisual(0);
     }
 
     // ---------------------------------------------------------------- lifecycle
@@ -176,11 +214,135 @@ export class StationRing extends BaseScriptComponent {
     }
 
     private onUpdate(): void {
-        if (this.state !== "now" || this.paused) {
-            return;
+        this.refreshVisual(getDeltaTime());
+    }
+
+    private refreshVisual(dt: number): void {
+        const forced = this.forcedState !== null;
+        const state: RingState = forced ? this.forcedState : this.state;
+        const paused = forced ? this.forcedPaused : this.paused;
+        const progressIn = forced ? this.forcedProgress : this.progressIn;
+
+        if (state !== this.visState) {
+            this.visState = state;
+            this.animTime = 0;
+        } else if (!paused) {
+            this.animTime += Math.max(0, dt);
         }
-        const pulse = 1 + PULSE_AMPLITUDE * Math.sin(getTime() * Math.PI * 2 * PULSE_HZ);
-        this.applyScale(this.baseScale * pulse);
+
+        let color: vec4 = COLOR_TEAL;
+        let alpha = ALPHA_IDLE;
+        let progress = 1;
+        let dashed = false;
+        let breathPeriod = 0;
+        let glowMax = 0;
+        let scale = 1;
+        const t = this.animTime;
+
+        switch (state) {
+            case "idle":
+                color = COLOR_TEAL;
+                alpha = ALPHA_IDLE;
+                progress = 0;
+                break;
+            case "pending":
+            case "waiting":
+                color = COLOR_TEAL;
+                alpha = ALPHA_WAITING;
+                dashed = true;
+                break;
+            case "running":
+                color = COLOR_TEAL;
+                alpha = ALPHA_RUNNING;
+                progress = progressIn;
+                breathPeriod = BREATH_PERIOD_RUNNING;
+                glowMax = GLOW_RUNNING;
+                break;
+            case "soon":
+                color = COLOR_AMBER;
+                alpha = ALPHA_FULL;
+                progress = progressIn;
+                breathPeriod = BREATH_PERIOD_SOON;
+                glowMax = GLOW_SOON;
+                break;
+            case "now":
+                color = COLOR_CORAL;
+                alpha = ALPHA_FULL;
+                breathPeriod = PULSE_PERIOD_NOW;
+                glowMax = GLOW_NOW;
+                break;
+            case "done": {
+                color = COLOR_SAGE;
+                const shrinkK = Math.min(1, t / DONE_SHRINK_SEC);
+                const ease = 1 - (1 - shrinkK) * (1 - shrinkK);
+                scale = 1 + (DONE_RING_SCALE - 1) * ease;
+                const fadeK = Math.min(1, Math.max(0, (t - DONE_SHRINK_SEC - DONE_HOLD_SEC) / DONE_FADE_SEC));
+                alpha = ALPHA_FULL + (ALPHA_DONE - ALPHA_FULL) * fadeK;
+                break;
+            }
+            case "plating":
+                color = COLOR_SAFFRON;
+                alpha = ALPHA_FULL;
+                break;
+            default:
+                color = COLOR_TEAL;
+                alpha = ALPHA_IDLE;
+                progress = 0;
+                break;
+        }
+
+        let pulse = 0;
+        if (breathPeriod > 0) {
+            // 0 -> 1 -> 0 over one period; frozen (animTime not advancing) while paused.
+            const phase = 0.5 - 0.5 * Math.cos((t / breathPeriod) * Math.PI * 2);
+            scale = 1 + BREATH_AMPLITUDE * phase;
+            pulse = glowMax * phase;
+        }
+
+        if (paused && state !== "idle" && state !== "done") {
+            color = COLOR_GREY_TEAL;
+            alpha = state === "waiting" || state === "pending" ? ALPHA_WAITING : ALPHA_RUNNING;
+        }
+
+        this.push(state, paused, forced, new vec4(color.x, color.y, color.z, alpha), progress, pulse, dashed, scale);
+    }
+
+    private push(
+        state: RingState,
+        paused: boolean,
+        forced: boolean,
+        c: vec4,
+        progress: number,
+        pulse: number,
+        dashed: boolean,
+        scale: number
+    ): void {
+        const o = this.out;
+        o.state = state;
+        o.paused = paused;
+        o.forced = forced;
+        o.color = c;
+        o.alpha = c.w;
+        o.progress = progress;
+        o.pulse = pulse;
+        o.dashed = dashed;
+        o.scale = scale;
+        o.shaderParams = this.hasShaderParams;
+
+        if (this.material && !isNull(this.material)) {
+            const pass = this.material.mainPass;
+            if (this.hasShaderParams) {
+                pass.ringColor = c;
+                pass.progress = progress;
+                pass.pulse = pulse;
+                pass.dashed = dashed ? 1 : 0;
+            } else {
+                pass.baseColor = c;
+            }
+        }
+        if (this.ringTransform && this.ringObject && !isNull(this.ringObject)) {
+            this.ringTransform.setLocalScale(new vec3(scale, scale, scale));
+        }
     }
 
     // ---------------------------------------------------------------- build
@@ -212,6 +374,10 @@ export class StationRing extends BaseScriptComponent {
         if (this.ringMaterial && !isNull(this.ringMaterial)) {
             this.material = this.ringMaterial.clone();
             visual.mainMaterial = this.material;
+            this.hasShaderParams = this.detectShaderParams(this.material);
+            if (!this.hasShaderParams) {
+                print("StationRing[" + this.station + "]: ringMaterial has no StationRing shader params; using baseColor fallback");
+            }
         } else {
             print("StationRing[" + this.station + "]: ringMaterial not wired");
         }
@@ -228,6 +394,19 @@ export class StationRing extends BaseScriptComponent {
         this.interactable = child.createComponent(Interactable.getTypeName());
     }
 
+    private detectShaderParams(mat: Material): boolean {
+        try {
+            const pass = mat.mainPass;
+            return pass.ringColor !== undefined && pass.ringColor !== null && pass.progress !== undefined && pass.progress !== null;
+        } catch (e) {
+            return false;
+        }
+    }
+
+    /**
+     * Torus flat in XZ (axis +Y). texture0.x = i / MAJOR_SEGMENTS goes +X -> +Z -> -X -> -Z,
+     * i.e. clockwise seen from above; the shader starts the arc at 12 o'clock (-Z, u = 0.75).
+     */
     private buildTorusMesh(majorR: number, minorR: number): RenderMesh {
         const builder = new MeshBuilder([
             { name: "position", components: 3 },
@@ -250,7 +429,7 @@ export class StationRing extends BaseScriptComponent {
                 verts.push(
                     cu * a, minorR * sv, su * a,          // position (flat in XZ, axis +Y)
                     cu * cv, sv, su * cv,                 // normal
-                    i / MAJOR_SEGMENTS, j / MINOR_SEGMENTS // texture0
+                    i / MAJOR_SEGMENTS, j / MINOR_SEGMENTS // texture0 (x = angle around ring)
                 );
             }
         }
@@ -276,12 +455,5 @@ export class StationRing extends BaseScriptComponent {
             print("StationRing[" + this.station + "]: torus MeshBuilder data invalid");
         }
         return builder.getMesh();
-    }
-
-    private applyScale(s: number): void {
-        if (!this.ringTransform || !this.ringObject || isNull(this.ringObject)) {
-            return;
-        }
-        this.ringTransform.setLocalScale(new vec3(s, s, s));
     }
 }

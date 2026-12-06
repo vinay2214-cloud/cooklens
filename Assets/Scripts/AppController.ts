@@ -12,7 +12,7 @@ import { NowCard } from "./NowCard";
 import { ControlsStrip } from "./ControlsStrip";
 import { ScreenCards } from "./ScreenCards";
 import { StationLabel } from "./StationLabel";
-import { StationRing } from "./StationRing";
+import { StationRing, RingVisualDebug } from "./StationRing";
 import { CookClock } from "./CookClock";
 import { Conductor } from "./Conductor";
 import { StationPlacer } from "./StationPlacer";
@@ -89,16 +89,16 @@ export class AppController extends BaseScriptComponent {
 
     @ui.group_start("Default layout")
     @input
-    @hint("Board offset from camera (cm, x right, y up, -z forward). GUESS - tune in Preview")
-    layoutBoard: vec3 = new vec3(-35, -45, -80);
+    @hint("Board offset from camera (cm, x right, y up, -z forward). Build 2: inside the preview view")
+    layoutBoard: vec3 = new vec3(-23, -49, -110);
 
     @input
-    @hint("Pot offset from camera (cm). GUESS - tune in Preview")
-    layoutPot: vec3 = new vec3(0, -40, -95);
+    @hint("Pot offset from camera (cm). Build 2: label clears Now card + Controls strip")
+    layoutPot: vec3 = new vec3(0, -49, -110);
 
     @input
-    @hint("Pan offset from camera (cm). GUESS - tune in Preview")
-    layoutPan: vec3 = new vec3(35, -40, -90);
+    @hint("Pan offset from camera (cm). Build 2: 3.8 cm gap to Pot ring")
+    layoutPan: vec3 = new vec3(23, -49, -110);
     @ui.group_end
 
     @ui.group_start("Settings")
@@ -145,6 +145,7 @@ export class AppController extends BaseScriptComponent {
     // Change caches so per-frame pushes only touch UI when something changed.
     private lastLine1 = "";
     private lastLine2 = "";
+    private lastAccent = "";
     private lastLabelTime: Record<string, string> = {};
     private lastLabelColor: Record<string, string> = {};
 
@@ -376,6 +377,7 @@ export class AppController extends BaseScriptComponent {
         this.appState = "Paused";
         this.clock.pause();
         this.nowCard.setPaused(true);
+        this.pushAccent(COLOR_GREY_TEAL);
         this.controlsStrip.setPaused(true);
     }
 
@@ -430,7 +432,8 @@ export class AppController extends BaseScriptComponent {
             if (phase === "Plating") ringState = "plating";
             else if (phase === "Prep" && id !== "board") ringState = "idle";
             else ringState = view.state;
-            this.rings[id].setState(ringState, paused);
+            const progress = view.totalSec > 0 ? view.remainingSec / view.totalSec : 1;
+            this.rings[id].setState(ringState, paused, progress);
             this.pushLabel(id, ringState, view, paused);
         }
 
@@ -484,33 +487,63 @@ export class AppController extends BaseScriptComponent {
     }
 
     private pushNowCard(phase: AppState, snap: ConductorSnapshot): void {
+        // Line formats (02 spec section 5): "● PAN · Garlic in cold oil" / "Next · Pot in 0:40".
         let line1 = "";
         let line2 = "";
+        let accent: vec4 = COLOR_TEAL;
         if (phase === "Plating") {
-            line1 = PLATING_LINE;
+            line1 = "● " + PLATING_LINE;
             line2 = "Pinch Plated when served";
+            accent = COLOR_SAFFRON;
         } else if (snap.current) {
-            line1 = snap.current.label;
-            if (snap.next) {
-                line2 = "Next: " + STATION_TITLES[snap.next.station] + " · " + snap.next.label;
-                if (snap.next.inSec > 0) line2 += " in " + formatMmSs(snap.next.inSec);
-            }
+            line1 = "● " + STATION_TITLES[snap.current.station].toUpperCase() + " · " + snap.current.label;
+            line2 = snap.next ? this.nextLine(snap.next.station, snap.next.inSec) : "";
+            accent = this.ringStateColor(snap.stations[snap.current.station].state);
         } else if (snap.next) {
-            line1 = STATION_TITLES[snap.next.station] + " · " + snap.next.label;
-            line2 = snap.next.inSec > 0 ? "Due in " + formatMmSs(snap.next.inSec) : "Due now";
+            line1 = "● " + STATION_TITLES[snap.next.station].toUpperCase() + " · " + snap.next.label;
+            line2 = this.nextLine(snap.next.station, snap.next.inSec);
+            accent = this.ringStateColor(snap.stations[snap.next.station].state);
         } else {
-            line1 = "All on track";
+            line1 = "● All on track";
         }
         if (line1 !== this.lastLine1 || line2 !== this.lastLine2) {
             this.lastLine1 = line1;
             this.lastLine2 = line2;
             this.nowCard.setLines(line1, line2);
         }
+        this.pushAccent(accent);
+    }
+
+    private nextLine(station: StationId, inSec: number): string {
+        return "Next · " + STATION_TITLES[station] + (inSec > 0 ? " in " + formatMmSs(inSec) : " now");
+    }
+
+    private ringStateColor(state: RingState): vec4 {
+        switch (state) {
+            case "soon":
+                return COLOR_AMBER;
+            case "now":
+                return COLOR_CORAL;
+            case "done":
+                return COLOR_SAGE;
+            case "plating":
+                return COLOR_SAFFRON;
+            default:
+                return COLOR_TEAL;
+        }
+    }
+
+    private pushAccent(color: vec4): void {
+        const key = color.toString();
+        if (key === this.lastAccent) return;
+        this.lastAccent = key;
+        this.nowCard.setAccent(color);
     }
 
     private resetCaches(): void {
         this.lastLine1 = "\u0000";
         this.lastLine2 = "\u0000";
+        this.lastAccent = "";
         this.lastLabelTime = {};
         this.lastLabelColor = {};
     }
@@ -555,6 +588,25 @@ export class AppController extends BaseScriptComponent {
 
     getTotalTimeSec(): number {
         return this.totalSec;
+    }
+
+    /** LEAF ring_visual_states: values the ring last pushed to its material + transform. */
+    getRingVisualDebug(id: StationId): RingVisualDebug | null {
+        const ring = this.rings[id];
+        return ring ? ring.getVisualDebug() : null;
+    }
+
+    /**
+     * LEAF ring_visual_states: force one ring's visual state (null releases it back to the
+     * AppController push). Visual only: Conductor, CookClock and app state are untouched.
+     */
+    debugForceRingState(id: StationId, state: RingState | null, paused: boolean = false, progress: number = 1): void {
+        const ring = this.rings[id];
+        if (!ring) {
+            print("AppController: debugForceRingState before onStart or unknown station '" + id + "'");
+            return;
+        }
+        ring.debugSetState(state, paused, progress);
     }
 
     // ---------------------------------------------------------------- debug

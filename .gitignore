@@ -33,3 +33,11 @@ leaf_plugin_settings.json
 # CookLens: macOS AppleDouble files (exFAT drive) and Lens Studio cache
 ._*
 Cache/
+
+# CookLens: build records, agent tooling and preview-tool packages (regenerated locally)
+.clad/
+.virtual-scene.json
+.claude/
+agent/
+Plugins/
+Packages/AiPreviewAgent*

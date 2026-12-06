@@ -4,6 +4,9 @@ import {FlowHappyPathX10Scenario} from "./FlowHappyPathX10Scenario"
 import {ConductorAlignmentScenario} from "./ConductorAlignmentScenario"
 import {SingleDueInvariantScenario} from "./SingleDueInvariantScenario"
 import {PauseResumePreservesTimeScenario} from "./PauseResumePreservesTimeScenario"
+import {RingVisualStatesScenario} from "./RingVisualStatesScenario"
+import {RingGalleryAScenario} from "./RingGalleryAScenario"
+import {RingGalleryBScenario} from "./RingGalleryBScenario"
 
 @component
 export class LeafIndex extends BaseScriptComponent {
@@ -13,5 +16,8 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "conductor_alignment", typename: ConductorAlignmentScenario.getTypeName()},
     {id: "single_due_invariant", typename: SingleDueInvariantScenario.getTypeName()},
     {id: "pause_resume_preserves_time", typename: PauseResumePreservesTimeScenario.getTypeName()},
+    {id: "ring_visual_states", typename: RingVisualStatesScenario.getTypeName()},
+    {id: "ring_gallery_a", typename: RingGalleryAScenario.getTypeName()},
+    {id: "ring_gallery_b", typename: RingGalleryBScenario.getTypeName()},
   ]
 }

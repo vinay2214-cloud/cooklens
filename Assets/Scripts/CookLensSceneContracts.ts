@@ -30,16 +30,21 @@ export const STATION_ROOT_NAMES: Record<StationId, string> = {
     pan: "Station_Pan",
 };
 
-/** Default layout, camera-relative cm (GUESS — tune in Preview). x right, y up, -z forward. */
-export const DEFAULT_LAYOUT_BOARD_X = -35;
-export const DEFAULT_LAYOUT_BOARD_Y = -45;
-export const DEFAULT_LAYOUT_BOARD_Z = -80;
+/**
+ * Default layout, camera-relative cm in the camera's yaw frame (x right, y up, -z forward).
+ * Build 2: one row at y -49 / z -110, x = -23 / 0 / +23 so all three rings sit inside the
+ * Specs preview view (camera pitched 12 deg down, vertical FOV 36.6 deg) with a 3.8 cm gap
+ * between 19.2 cm rings, and every label clears the Now card + Controls strip in screen space.
+ */
+export const DEFAULT_LAYOUT_BOARD_X = -23;
+export const DEFAULT_LAYOUT_BOARD_Y = -49;
+export const DEFAULT_LAYOUT_BOARD_Z = -110;
 export const DEFAULT_LAYOUT_POT_X = 0;
-export const DEFAULT_LAYOUT_POT_Y = -40;
-export const DEFAULT_LAYOUT_POT_Z = -95;
-export const DEFAULT_LAYOUT_PAN_X = 35;
-export const DEFAULT_LAYOUT_PAN_Y = -40;
-export const DEFAULT_LAYOUT_PAN_Z = -90;
+export const DEFAULT_LAYOUT_POT_Y = -49;
+export const DEFAULT_LAYOUT_POT_Z = -110;
+export const DEFAULT_LAYOUT_PAN_X = 23;
+export const DEFAULT_LAYOUT_PAN_Y = -49;
+export const DEFAULT_LAYOUT_PAN_Z = -110;
 
 export function defaultLayout(): Record<StationId, vec3> {
     return {
@@ -49,8 +54,8 @@ export function defaultLayout(): Record<StationId, vec3> {
     };
 }
 
-/** Height of the station label above its ring centre (cm). */
-export const LABEL_OFFSET_Y_CM = 12;
+/** Height of the station label chip centre above its ring centre (cm). Label canvas is ~8.2 cm tall (chip 3.6 + gap 0.6 + digits 4). */
+export const LABEL_OFFSET_Y_CM = 7;
 
 export const SOON_THRESHOLD_SEC = 30;
 export const DEMO_SPEED = 10;
