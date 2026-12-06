@@ -8,7 +8,7 @@
  * Build 3: Placing runs a StationPlacer World Query session (ghost ring, pinch Board -> Pot -> Pan, ripple +
  *          label on lock, "Use default layout" after 5 s with no surface). Re-place reopens Placing mid-cook with
  *          the clock paused and returns to the previous state. Labels follow dragged rings. After 8 s idle on a
- *          due task the Now card shows "Pinch the ring or say done".
+ *          due task the Now card shows "Pinch the ring or Done".
  * Build 4: AudioCues (spatial chimes / tick / pop per ring, repeat every 6 recipe-s while `now`, silent while
  *          paused) and the finish moment: Plated -> Finishing (rings converge into one saffron ring, particle
  *          burst + C-major bloom) -> Done card.
@@ -152,7 +152,7 @@ export class AppController extends BaseScriptComponent {
 
     @input
     @widget(new SliderWidget(3, 30, 1))
-    @hint("Real seconds a task can sit in 'now' before the Now card hints 'Pinch the ring or say done'")
+    @hint("Real seconds a task can sit in 'now' before the Now card hints 'Pinch the ring or Done'")
     idleHintSec: number = 8;
     @ui.group_end
 
@@ -195,7 +195,7 @@ export class AppController extends BaseScriptComponent {
     /** The Placing panel opens where Start was; ignore the same pinch landing on it. */
     private static readonly PLACING_INPUT_GUARD_SEC = 0.6;
     private totalSec = 0;
-    private static readonly IDLE_HINT = "Pinch the ring or say done";
+    private static readonly IDLE_HINT = "Pinch the ring or Done"; // no ASR in this build, so no "say done" (brief)
 
     private rings: Record<StationId, StationRing> = {} as Record<StationId, StationRing>;
     private labels: Record<StationId, StationLabel | null> = {} as Record<StationId, StationLabel | null>;

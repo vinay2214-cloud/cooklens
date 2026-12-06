@@ -40,4 +40,16 @@ Cache/
 .claude/
 agent/
 Plugins/
-Packages/AiPreviewAgent*
+# (Packages/AiPreviewAgent* are committed: the scene's "AiPreviewAgent Handler" references them,
+#  so a fresh clone needs them to open without missing scripts.)
+
+# CookLens: perf traces, video and scratch output (kept local)
+performance_traces/
+*.pftrace
+*.mp4
+*.mov
+*.m4a
+.font_tmp/
+.icon_tmp/
+.codex/
+.cursor/
